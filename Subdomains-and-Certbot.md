@@ -1,4 +1,4 @@
-## Prepare Internet to route to Nginx server
+## DNS, prepare Internet to route to Nginx server
 <details>
   <summary>Goto freenom.com and register your public IP Address to a Domain!</summary>
 
