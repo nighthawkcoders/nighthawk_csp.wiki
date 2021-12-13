@@ -148,15 +148,13 @@ IMPORTANT NOTES:
 This configuration is not typed.  It is provided here to illustrate how SSL is incorporated.   This file is changed by certbot from our  originally typed nginx configuration.  Pure magic!!!
 
 ```
-server { 
-
-    server_name csa.nighthawkcodingsociety.com;
+server {
+    server_name csp.nighthawkcodingsociety.com;
 
     location / {
         include proxy_params;
-        proxy_pass http://localhost:8081;
+        proxy_pass http://unix:/home/pi/nighthawk_csp/nighthawk_csp.sock;
     }
-
 
     listen [::]:443 ssl; # managed by Certbot
     listen 443 ssl; # managed by Certbot
@@ -164,17 +162,17 @@ server {
     ssl_certificate_key /etc/letsencrypt/live/nighthawkcodingsociety.com-0001/privkey.pem; # managed by Certbot
     include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot
     ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot
-}
 
+}
 server {
-    if ($host = csa.nighthawkcodingsociety.com) {
+    if ($host = csp.nighthawkcodingsociety.com) {
         return 301 https://$host$request_uri;
     } # managed by Certbot
 
-    listen 80;
-    listen [::]:80; 
 
-    server_name csa.nighthawkcodingsociety.com;
+    listen 80;
+    listen [::]:80;
+    server_name csp.nighthawkcodingsociety.com;
     return 404; # managed by Certbot
 
 ```
