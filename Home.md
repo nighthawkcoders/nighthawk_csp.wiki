@@ -1,1 +1,1 @@
-Hello
+![Computer Science Principles](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/APCompSciPrinciples.jpeg)
