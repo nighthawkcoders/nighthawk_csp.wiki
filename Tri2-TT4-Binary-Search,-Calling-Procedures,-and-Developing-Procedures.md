@@ -4,7 +4,7 @@
 ### [Python Functions](https://www.w3schools.com/python/python_functions.asp)
 ### [JavaScript Functions](https://www.w3schools.com/js/js_functions.asp)
 ### [Python Databases](https://www.sqlalchemy.org/)
-å
+
 
 # Topics and Purpose
 To assist in understand search and procedures, this Tech Talk will be focused on Database CRUD and Search as used in this CSP course project.
