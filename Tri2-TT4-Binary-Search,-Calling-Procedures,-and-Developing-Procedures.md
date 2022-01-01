@@ -7,12 +7,12 @@
 
 
 # Topics and Purpose
-To assist in understand search and procedures, this Tech Talk will be focused on Database CRUD and Search as used in this CSP course project.
+To assist in understanding search and procedures (Big Idea 3.11, 3.12, 3.13), Tech Talk 4 will now be shared with all.  This talk was formerly shared with Technical Officers.  Between Technical Officers and Teachers it is time to learn this material and to have a Resolute mindset in mastering this material.  TT4 is focused on Database CRUD and Search and is a provided example in this CSP course project.
 <ol> 
-    <li> Python Class, Procedures (aka def) and Objects will be illustrated in Database definition, queries, and search </li>
-    <li> JavaScript Procedures (aka function) will enable pass user input to search, also JavaScript will present return values (JSON) as a result  </li>
-    <li> SQLAlchemy framework and libraries provides standards for Developing Class and Procedures for a Database </li>
-    <li> SQL Query with "Order By" will return ordered lists which can be used to perform binary search </li>
+    <li> Calling and Developing Python Class, Procedures (aka def) and using Objects will be illustrated in the Database definition, queries, and search.  Additionally, each Student needs to understand that a database is a structure that qualifies for one of the College Board Create Task requirements. </li>
+    <li> JavaScript Procedures (aka function) will enable passing user input to search procedures, also JavaScript will receive return values (JSON) as a result  </li>
+    <li> SQLAlchemy framework provides standards for Developing a Database, this is by developing a Class and multiple Procedures to interact with the Database </li>
+    <li> SQL Query with "Order By" enables data to be returned in an ordered lists.   This list will enable us to test a future procedure which performs a binary search </li>
 </ol>
 
 
