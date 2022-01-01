@@ -10,5 +10,10 @@ Use Jekyll programming language, looks very similar to Jinja2, to do many quick 
 # <a href="https://carpentries-incubator.github.io/jekyll-pages-novice/aio/index.html">Jekyll Incubator</a>
 This has all kinds of examples that should look familiar, including HTML layouts.
 
-Challenge 1; Turn your README into a GitHub Hosted site
-Challenge 2: Walk through the Incubator document and show me something cool... Blogging with Code Fragments, Mastering Jekyll _layouts,  tell me Pros and Cons of Wiki vs Markdown/Jekyll
+# Challenges
+## Who?  Teachers suggest Scrum Master and either GitHub Admin or Deployment Admin
+### Challenge 1; Turn your README into a GitHub Hosted site
+### Challenge 2: Walk through the Incubator document and show me something cool... 
+1. Blogging with Code Fragments
+1. Mastering Jekyll _layouts
+1. Pros and Cons of Wiki vs Markdown/Jekyll with examples
