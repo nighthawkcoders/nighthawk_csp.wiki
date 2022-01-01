@@ -14,6 +14,8 @@ This has all kinds of examples that should look familiar, including HTML layouts
 ## Who?  Teachers suggest Scrum Master and either GitHub Admin or Deployment Admin
 ### Challenge 1; Turn your README into a GitHub Hosted site
 ### Challenge 2: Walk through the Incubator document and show me something cool... 
-1. Blogging with Code Fragments
-1. Mastering Jekyll _layouts
-1. Pros and Cons of Wiki vs Markdown/Jekyll with examples
+1. Blogging with Code Fragments, purpose is for Tech Talks
+1. Building automatic "GitHub Activity" for all the students in the class
+1. Through Jekyll _layouts automate building standards on page section with menus
+1. Find ways to embed Scrum Board, Wiki, or Code Fragments
+1. If you can't embed, Pros and Cons of Wiki vs Markdown/Jekyll with real examples
