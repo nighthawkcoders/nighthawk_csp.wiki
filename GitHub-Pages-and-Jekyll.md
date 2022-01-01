@@ -1,5 +1,14 @@
+# From the Jekyll home page "Transform your plain text into static websites and blogs"
+As we build our Website there is an increasing need to share information quickly and easily.  Teachers are looking for student leaders to establish policies within their teams to share information and progress.  Now there are tools and processes built around GitHub pages and Jekyll to make this "potentially" much easier.
+
 # <a href="https://docs.github.com/en/pages/quickstart">Quickstart on Pages</a>
+Use this to essentially "deploy" a WebSite centered around the static content we keep in GitHub.
 
 # <a href="https://jekyllrb.com/">Jekyll.com</a>
+Use Jekyll programming language, looks very similar to Jinja2, to do many quick and unique things using combination of our current learnings on Markup and HTML.
 
-# <a href="https://carpentries-incubator.github.io/jekyll-pages-novice/aio/index.html">Jekyll Example Series</a>
+# <a href="https://carpentries-incubator.github.io/jekyll-pages-novice/aio/index.html">Jekyll Incubator</a>
+This has all kinds of examples that should look familiar, including HTML layouts.
+
+Challenge 1; Turn your README into a GitHub Hosted site
+Challenge 2: Walk through the Incubator document and show me something cool... Blogging with Code Fragments, Mastering Jekyll _layouts,  tell me Pros and Cons of Wiki vs Markdown/Jekyll
