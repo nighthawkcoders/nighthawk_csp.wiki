@@ -17,6 +17,7 @@ This has all kinds of examples that should look familiar, including HTML layouts
 1. Blogging with Code Fragments, purpose is for Tech Talks
 1. Building automatic "GitHub Activity" for all the students in the class
 1. Through Jekyll _layouts automate building standards on page section with menus
+1. Share SCSS between your Web Site and Jekyll Pages (Colors and Fonts)
 1. Find ways to embed Scrum Board, Wiki, or Code Fragments into page (I don't think this is possible)
 1. Find ways to embed GitHub Jekyll page into you web page, while making sure links don't die (I don't think this is possible)
 1. If you can't embed, Pros and Cons of Wiki vs Markdown/Jekyll with real examples
