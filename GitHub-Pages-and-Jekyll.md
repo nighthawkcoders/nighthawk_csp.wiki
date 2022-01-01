@@ -11,7 +11,7 @@ Use Jekyll programming language, looks very similar to Jinja2, to do many quick 
 This has all kinds of examples that should look familiar, including HTML layouts.
 
 # Challenges
-## Who?  Teachers suggest Scrum Master and either GitHub Admin or Deployment Admin
+## Who?  Teachers suggest Web Designer and either GitHub Admin, Deployment Admin.   Scrum Master is the customer and should define requirements and needs.
 ### Challenge 1: Turn your README into a GitHub Hosted site, linked from you Web Site (Required)
 ### Challenge 2: Using Incubator document or internet as a guide, show me something cool (Impress the Teacher)
 1. Blogging with Code Fragments, purpose is for Tech Talks
