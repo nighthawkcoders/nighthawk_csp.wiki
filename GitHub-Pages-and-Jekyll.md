@@ -12,7 +12,11 @@ This has all kinds of examples that should look familiar, including HTML layouts
 
 # Challenges
 ## Who?  Teachers suggest Web Designer and either GitHub Admin, Deployment Admin.   Scrum Master is the customer and should define requirements and needs.
-### Challenge 1: Turn your README into a GitHub Hosted site, linked from you Web Site (Required)
+### Challenge 1: Turn your README into a GitHub Hosted site, linked from you Web Site (Required).  
+1. Start with Settings tab in you project to get Pages going.  
+1. Setup DNS to enable subdomain under your primary website domain.  
+1. Look at this projects index.md, _config.yml, and _layout directory for starters.
+1. Start looking at Incubator document for detail guideance.
 ### Challenge 2: Using Incubator document or internet as a guide, show me something cool (Impress the Teacher)
 1. Blogging with Code Fragments, purpose is for Tech Talks
 1. Building automatic "GitHub Activity" for all the students in the class
