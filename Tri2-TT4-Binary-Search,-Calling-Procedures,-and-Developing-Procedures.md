@@ -1,5 +1,6 @@
 # Vocabulary, Pre-requisite, References:
 ### [Big Idea 3 ](https://apclassroom.collegeboard.org/103/home?unit=3)
+### [SQL Query](https://www.w3schools.com/sql/sql_select.asp)
 ### [Object Oriented Programming - Python Classes and Objects](https://www.w3schools.com/python/python_classes.asp)
 ### [Python Functions](https://www.w3schools.com/python/python_functions.asp)
 ### [JavaScript Functions](https://www.w3schools.com/js/js_functions.asp)
@@ -34,4 +35,11 @@ The CRUD Blueprint is a collection of Python and HTML files.  These files are a 
       <td><a href="https://github.com/nighthawkcoders/nighthawk_csp/blob/master/crud/sql.py" target="_blank">SQL</a></td>
     </tr>
   </table>
+
+
+# Challenges
+1. Spend some time learning Procedures, Parameters, and Return values by working in the sql.py file.  Try to write native SQL select statements in procedures (def) that provide similar inputs (parameters) and outputs (return values) as provided SQL alchemy functions.
+1. Spend some time in JavaScript writing code that formats the results of Search, utilize the other columns in the output.
+1. Develop a procedure that Reorders/Sorts the main listing of the database when clicking on the column heading.  This would require engineer to develop and call procedures that reorder the data.
+1. Look at Bootstrap Navbars, consider adding Search Navbar to your site.  Utilize the provided database and functionality to get Search working.  As more advanced step, produce Database search results that can be used to Navigate elsewhere in the site.
 
