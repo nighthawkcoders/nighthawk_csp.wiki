@@ -20,10 +20,10 @@
 
 ## Dark Mode Example
 * Objective is to preserve session properties
-* Requires Light and Dark design considerations for each page, review "Starters" runtime menu
-* Introduction to Sassy CSS (SCCS), used to support Dark Mode color actions, custom.sccs
-* HTML usage of Bootstrap Colors joke.html
-* Local storage and Java Script
+* Requires Light and Dark design considerations for each page, [review "Starters" runtime menu](https://csp.nighthawkcodingsociety.com/)
+* Introduction to Sassy CSS (SCCS), used to support Dark Mode color actions, [custom.sccs](https://github.com/nighthawkcoders/nighthawk_csp/tree/master/static/scss)
+* HTML usage of Bootstrap Colors [joke.html](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/starter/templates/starter/joke.html)
+* [Local storage and Java Script](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/javascript/navbar.js)
 
 ## Sassy CSS Installation Requirements
 ### Install node.js
