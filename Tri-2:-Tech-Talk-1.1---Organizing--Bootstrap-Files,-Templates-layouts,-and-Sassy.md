@@ -8,15 +8,15 @@
 * [Society templates](https://github.com/nighthawkcoders/nighthawk_csp/tree/master/templates)
 * [Society statics](https://github.com/nighthawkcoders/nighthawk_csp/tree/master/static)
 
-## Benefits to Blueprint, Society algorithms
+## Benefits to Blueprint, [Society algorithms](https://github.com/nighthawkcoders/nighthawk_csp/tree/master/algorithm)
 * The focus is to organizing your files in Python.  
 * A benefit is on grouping py, statics, templates into a local structure and establish clear directory of ownership
 * Helps to avoid merge conflicts
 * Logical means of accessing Functions and Statics with url_for, avoids path confusions
 
 ## Review understanding of Bootstrap
-* Establishing consistent style across HTML, review starter templates
-* Bootstrap has it all:  Containers, Grids , Cards,  Navbars etc
+* Establishing consistent style across HTML, review [starter templates](https://github.com/nighthawkcoders/nighthawk_csp/tree/master/starter/templates/starter)
+* Bootstrap has it all:  [Containers, Grids , Cards,  Navbars etc](https://getbootstrap.com/docs/5.0/layout/containers/)
 
 ## Dark Mode Example
 * Objective is to preserve session properties
