@@ -1,4 +1,4 @@
-Deployment has moved to Wiki and includes updates for the below.
+Deployment has moved to [Wiki](https://github.com/nighthawkcoders/nighthawk_csp/wiki) and includes updates for the below.
 
 Subdomains and multiple APPs
 1.  CNAME records (subdomains) should be added to DNS to support multiple apps on same server.  Alternative is to create a new domain and point to same server.
