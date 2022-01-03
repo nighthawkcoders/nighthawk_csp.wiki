@@ -7,7 +7,7 @@ Tools like Ajax, Fetch, or Axios allow loading information between JavaScript an
 In this example, we will use  and return result from a Search of SQLite data.
 
 Accessing data that is persistent is divided into MVC...
-1. [Model](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/crud/model.py#L158-L165) has a function is where we retrieve data.  [Model Definition] (https://github.com/nighthawkcoders/nighthawk_csp/blob/master/crud/model.py#L25) has a Class where we define and store data in a Table (Python/SQLite).  This includes Filtering and returning dictionary data from the Database.  Details on Model definition will be a future Tech Talk. 
+1. [Model](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/crud/model.py#L158-L165) has a function is where we retrieve data. [Model Definition](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/crud/model.py#L25) has a Class where we define and store data in a Table (Python/SQLite).  This includes Filtering and returning dictionary data from the Database.  Details on Model definition will be a future Tech Talk. 
 2. [View](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/crud/templates/crud/search.html) is where we a form to search the data (HTML/JavaScript).  The Javascript includes a fetch for sending data from User to Backend.  BootStrap infused HTML, JavaScript Fetch, and dynamically building result Container.
 Control is where we set up routes and direct traffic between Model and View.   Receiving request header, formatting response JSON, and handling success/errors are responsibilities of control.
 
