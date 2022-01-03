@@ -16,4 +16,4 @@ Pressing Search button and leaving search box is empty will return all the data.
 Entering a string and pressing Search button will look for partial match in database, filter is looking for result in either  name and email.  
 Result area is under Search Box.  This area is cleared between each search.
 
-Useful tool: Download SQLite3
+Useful tool: [Download Sqlite3](https://www.sqlite.org/download.html)
