@@ -2,7 +2,7 @@
 ## Layout and Design Manager is responsible.
 
 ## Review Jinja2 and Layouts
-* [Bootstrap Starter Template](https://getbootstrap.com/docs/5.0/getting-started/introduction/#starter-template), 
+* [Bootstrap Starter Template](https://getbootstrap.com/docs/5.0/getting-started/introduction/#starter-template)
 * [Society layout.html](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/templates/layout.html)
 * [head, style, script, body](https://padlet.com/jmortensen7/weblayout)
 * [Society templates](https://github.com/nighthawkcoders/nighthawk_csp/tree/master/templates)
