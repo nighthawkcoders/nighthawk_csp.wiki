@@ -26,7 +26,7 @@
 * [Local storage and Java Script](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/javascript/navbar.js)
 
 ## Sassy CSS Installation Requirements
-### Install node.js
+### Install [node.js](https://nodejs.org/en/)
 ### From Terminal in IntelliJ
 * npm install -g sass
 * npm install --global less
