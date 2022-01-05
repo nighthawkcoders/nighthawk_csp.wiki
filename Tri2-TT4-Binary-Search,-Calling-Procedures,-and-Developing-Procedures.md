@@ -42,8 +42,8 @@ The CRUD Blueprint is a collection of Python and HTML files.  These files are a 
 
 # Challenges
 1. Spend some time learning Procedures, Parameters, and Return values by working in the sql.py file.  Try to write native SQL select statements in procedures (def) that provide similar inputs (parameters) and outputs (return values) as provided SQL alchemy functions.
-1. Spend some time in JavaScript writing code that formats the results of Search, utilize the other columns in the output.
 1. Develop a procedure that Reorders/Sorts the main listing of the database when clicking on the column heading.  This would require engineer to develop and call procedures that reorder the data.
+1. Spend some time in JavaScript writing code that formats the results of Search, utilize the other columns in the output.
 1. Look at Bootstrap Navbars, consider adding Search Navbar to your site.  Utilize the provided database and functionality to get Search working.  As more advanced step, produce Database search results that can be used to Navigate elsewhere in the site.
 1. Ultimately you will need to search a single record in a sorted list.  This would be with a binary alogorithm.
 
