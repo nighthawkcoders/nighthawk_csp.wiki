@@ -12,7 +12,7 @@ Accessing data that is persistent is divided into MVC...
 3. [Control](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/crud/app_crud.py) is where we set up routes and direct traffic between Model and View.   Receiving request header, formatting response JSON, and handling success/errors are responsibilities of control.
 
 [Runtime](https://csp.nighthawkcodingsociety.com/crud/search/) is a search box.  
-* Pressing Search button and leaving search box is empty will return all the data.
+* [Pressing](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/crud/templates/crud/crud.html#L76-L77) Search button and leaving search box is empty will return all the data.
 * Entering a string and pressing Search button will look for partial match in database, filter is looking for result in either  name and email.  
 * Result area is under Search Box.  This area is cleared between each search.
 
