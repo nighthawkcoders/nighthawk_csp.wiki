@@ -25,8 +25,7 @@ The CRUD Blueprint is a collection of Python and HTML files.  These files are a 
       <th>Model</th>
       <th>View 1</th>
       <th>View 2</th>
-      <th>Control 1</th>
-      <th>Control 2</th>
+      <th>Control</th>
       <th>Query</th>
     </tr>
     <tr>
@@ -35,8 +34,6 @@ The CRUD Blueprint is a collection of Python and HTML files.  These files are a 
       <td><a href="https://github.com/nighthawkcoders/nighthawk_csp/blob/master/crud/templates/crud/crud.html" target="_blank">CRUD Actions</a></td>
       <td><a href="https://github.com/nighthawkcoders/nighthawk_csp/blob/master/crud/templates/crud/search.html" target="_blank">Search</a></td>
       <td><a href="https://github.com/nighthawkcoders/nighthawk_csp/blob/master/crud/app_crud.py" target="_blank">Routes/HTML</a></td>
-      <td><a href="https://github.com/nighthawkcoders/nighthawk_csp/blob/master/crud/app_crud_api.py
-" target="_blank">API/JSON</a></td>
       <td><a href="https://github.com/nighthawkcoders/nighthawk_csp/blob/master/crud/sql.py" target="_blank">SQL</a></td>
     </tr>
   </table>
