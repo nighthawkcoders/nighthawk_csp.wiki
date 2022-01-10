@@ -1,3 +1,7 @@
+## Lecture Extra Credit
+1. Pull code and get procedures running from Algorithm section via Console
+1. Write a Tester for palindrome.py Class.
+
 ## Hack Challenge Procedure 4/5
 1. Create a procedure given a random number between 1-100 determine if its an even or odd, also determine if it is prime number
 1. Create a procedure given a list of values list of values perform a sort, add a second procedure given a sorted list and an item to search tells you if it is found and how many attempt were made to find the item
