@@ -1,3 +1,11 @@
+## College Board Focused Concepts on Algorithms and Procedures.  Refer to the README for additional resources and details.
+#### This Tech Talk will only focus on Sequence, Procedures, and Object Oriented Programming.
+
+#### [README](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/algorithm/algorithms.md)
+#### [Python Code](https://github.com/nighthawkcoders/nighthawk_csp/tree/master/algorithm)
+#### [Frontend](https://github.com/nighthawkcoders/nighthawk_csp/tree/master/algorithm/templates/algorithm)
+
+
 ## Lecture Extra Credit
 1. Pull code and get procedures running from Algorithm section via Console
 1. Write a Tester for palindrome.py Class.
