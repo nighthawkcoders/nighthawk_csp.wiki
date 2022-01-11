@@ -17,4 +17,4 @@
 1. Pick and get approval to do an algorithm of your choice that meets the CB create task requirements.
 
 ## Hack Challenge 5/5
-* Convert challenge above to a MVC program, to work as part of your Web application(add user input, user input will change pattern or behavior).
+* Convert challenge above to a MVC pattern, to work as part of your Web application(add user input, user input will change pattern or behavior).
