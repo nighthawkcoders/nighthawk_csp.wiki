@@ -3,3 +3,4 @@ Conway's game of life is a simulation invented by the mathematician John Conway 
 
 Short Video on the [Game of Life](https://www.youtube.com/watch?v=ouipbDkwHWA).
 
+![game of life](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/life.gif)
