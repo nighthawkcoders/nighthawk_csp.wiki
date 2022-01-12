@@ -4,3 +4,7 @@ Conway's game of life is a simulation invented by the mathematician John Conway 
 Short Video on the [Game of Life](https://www.youtube.com/watch?v=ouipbDkwHWA).
 
 ![game of life](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/life.gif)
+
+Challenges:
+* Pixel Art Drawing
+  * Maybe use [local storage](https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage) to save the pixel art so the user can come back and work on it
