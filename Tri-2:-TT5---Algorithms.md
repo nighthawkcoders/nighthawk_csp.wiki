@@ -6,7 +6,7 @@
 #### [Frontend](https://github.com/nighthawkcoders/nighthawk_csp/tree/master/algorithm/templates/algorithm)
 
 
-## Lecture Extra Credit
+## Today or Tutorial this week: Lecture Extra Credit .25
 1. Pull code and get procedures running from Algorithm section via Console
 1. Write a Tester for palindrome.py Class.
 
