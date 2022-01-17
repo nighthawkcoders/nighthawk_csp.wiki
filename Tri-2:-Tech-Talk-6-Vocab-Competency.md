@@ -2,10 +2,18 @@ Competency means work and explanation.  Below is a list of things that students 
 
 List of tech terms
 *******************
-Binary/Hexadecimal, Bit, Nibble, Byte, Lossless/Lossy Compression, Metadata
+Binary/Hexadecimal, Bit, Nibble, Byte
+Data, Data Abstraction
+Lossless/Lossy Compression
+Metadata
 Computer Network, Parallel/Distributed computing
 Protocol, TCP/IP, HTTP, GET, POST
-MVC, CRUD, FETCH, Async, REST, API/Library
+API/Library 
+FETCH, Async, Request, Response
+REST
+Blueprints
+MVC
+Code Sequence, Procedures/Functions, Procedural Abstraction
 OOP, Class, Attribute, Method, Object
-Procedures/Functions, Data/procedural Abstraction
-Sort, Search-Linear/Binary, Blueprints
+CRUD 
+Sort, Search-Linear/Binary
