@@ -1,4 +1,4 @@
-## Competency means work and explanation.  Below is a list of things that students should know, be able to define/describe, and show competency with running code from their project.
+### Competency means work and explanation.  Below is a list of things that students should know, be able to define/describe, and show competency with running code from their project.
 
 ### List of tech terms
 *******************
