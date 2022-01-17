@@ -4,7 +4,7 @@
 1. Wikis, Jekyll, or other illustrations showing experience
 1. Running code from within your project
 
-### List of tech terms
+### List of tech terms required to show year-to-date competency
 *******************
 * Binary/Hexadecimal, Bit, Nibble, Byte
 * Data, Data Abstraction
