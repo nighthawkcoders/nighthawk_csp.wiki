@@ -1,8 +1,9 @@
 ### Competency means some or all of the following
 *******************
-1. Vocabulary used in explanations
 1. Wikis, Jekyll, or other illustrations showing experience
 1. Running code from within your project
+1. Correct vocabulary used in explanations
+
 
 ### List of tech terms required to show year-to-date competency
 *******************
