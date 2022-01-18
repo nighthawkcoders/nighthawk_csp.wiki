@@ -13,9 +13,8 @@
 * Metadata
 * Computer Network, Parallel/Distributed computing
 * Protocol, TCP/IP, HTTP, GET, POST
-* API/Library, Dependencies, Import
-* FETCH, Async, Request, Response
-* REST
+* Library, Dependencies, Import
+* Web API, REST, FETCH, Async, Request, Response
 * Blueprints
 * MVC
 * Code Sequence, Procedures/Functions, Procedural Abstraction
