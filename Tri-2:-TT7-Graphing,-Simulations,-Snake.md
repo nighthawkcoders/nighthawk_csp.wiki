@@ -1,7 +1,6 @@
 # Graphing
-This [program](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/frontend/templates/frontend/graph.html) demonstrates the use of Random function.
-Graphing uses the HTML Canvas tag. 
-Create a graph on the canvas and draw 50 random sized squares at [random](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/frontend/templates/frontend/graph.html#L89-L97) co-ordinates
+This graphing [program](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/frontend/templates/frontend/graph.html) demonstrates the use of Random function.
+It uses the HTML Canvas tag, creates a graph on the canvas and draws 50 random sized squares at [random](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/frontend/templates/frontend/graph.html#L89-L97) co-ordinates
 
 ![graphing](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/Graph.png)
 
