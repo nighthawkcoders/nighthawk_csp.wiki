@@ -15,10 +15,9 @@ Challenges:
 * Pixel Art Drawing
   * Maybe use [local storage](https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage) to save the pixel art so the user can come back and work on it
 
-# Snake Game
+# [Snake Game](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/frontend/templates/frontend/snake.html))
 ![Snake Game](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/Snake.png)
 
-The [Snake game](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/frontend/templates/frontend/snake.html). 
 Food is placed at [random](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/frontend/templates/frontend/snake.html#L397-L402) locations. Snake moves automatically, use arrow keys to change the direction of the snake.
 
 * Choose settings for the speed of snake
