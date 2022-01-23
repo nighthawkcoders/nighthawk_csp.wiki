@@ -19,8 +19,9 @@ Challenges:
 ![Snake Game](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/Snake.png)
 
 The [Snake game](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/frontend/templates/frontend/snake.html). 
+Food is placed at [random](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/frontend/templates/frontend/snake.html#L397-L402) locations. Snake moves automatically, use arrow keys to change the direction of the snake.
+
 * Choose settings for the speed of snake
 * Choose from the wall on/off options
+* Scores updated instantly
 
-
-Food is placed at [random](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/frontend/templates/frontend/snake.html#L397-L402) locations. 
