@@ -1,6 +1,6 @@
 # Graphing
-This graphing [program](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/frontend/templates/frontend/graph.html) demonstrates the use of Random function.
-It uses the HTML Canvas tag, creates a graph on the canvas and draws 50 random sized squares at [random](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/frontend/templates/frontend/graph.html#L89-L97) co-ordinates, starting at the center (0,0).
+This graphing [program](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/frontend/templates/frontend/graph.html) demonstrates the use of Random function and Recursion.
+It uses the HTML Canvas tag, creates a graph on the canvas and draws 50 random sized squares [recursively](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/frontend/templates/frontend/graph.html#L83-L97) at random co-ordinates, starting at the center (0,0).
 
 ![graphing](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/Graph.png)
 
@@ -19,4 +19,8 @@ Challenges:
 ![Snake Game](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/Snake.png)
 
 The [Snake game](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/frontend/templates/frontend/snake.html). 
+* Choose settings for the speed of snake
+* Choose from the wall on/off options
+
+
 Food is placed at [random](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/frontend/templates/frontend/snake.html#L397-L402) locations. 
