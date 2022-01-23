@@ -17,4 +17,6 @@ Challenges:
 
 # Snake Game
 ![Snake Game](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/Snake.png)
-The [Snake game](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/frontend/templates/frontend/snake.html). Food is placed at [random](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/frontend/templates/frontend/snake.html#L397-L402) locations. 
+The [Snake game](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/frontend/templates/frontend/snake.html). 
+
+Food is placed at [random](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/frontend/templates/frontend/snake.html#L397-L402) locations. 
