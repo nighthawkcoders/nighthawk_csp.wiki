@@ -1,5 +1,5 @@
 # Graphing
-This graphing [program](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/frontend/templates/frontend/graph.html) demonstrates the use of Random function and Recursion.
+The graphing [program](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/frontend/templates/frontend/graph.html) demonstrates the use of Random function and Recursion.
 It uses the HTML Canvas tag, creates a graph on the canvas and draws 50 random sized squares [recursively](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/frontend/templates/frontend/graph.html#L96-L97) at [random](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/frontend/templates/frontend/graph.html#L89-L90) co-ordinates, starting at the center (0,0).
 
 ![graphing](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/Graph.png)
