@@ -3,7 +3,7 @@
 ## Purpose:
 - This wiki page will contain step-by-step directions that will enable the reader to create a search function that uses the google search engine to look up their deployed project online.  
 ## Resources:
-- [Using Google Search Engines[(https://cse.google.com/all)
+- [Using Google Search Engines](https://cse.google.com/all)
 - [Navigation Bar JavaScript](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/javascript/navbar.js)
 - [Navigation Bar HTML](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/templates/fragments/navbar.html)
 
