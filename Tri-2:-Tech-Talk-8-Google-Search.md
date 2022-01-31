@@ -1,4 +1,4 @@
-# Google Search Guide
+# Adding Search to your Deployed Project
 ## Authors William Cherres, John Mortensen
 ## Purpose:
 - This wiki page will contain step-by-step directions that will enable the reader to create a search function that uses the google search engine to look up their deployed project online.  
