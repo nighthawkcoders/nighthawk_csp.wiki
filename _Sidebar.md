@@ -1,1 +1,0 @@
-[Tri2 TT8 Google Search](https://github.com/nighthawkcoders/nighthawk_csp/wiki/Tri-2:-Tech-Talk-8-Google-Search)
