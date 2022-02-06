@@ -10,7 +10,9 @@ Internet, Word Wide Web, Local Area Network, HTTP, DNS, TCP, UDP, IP.   Discusse
 
     * HTTPS takes care of secure communication between a web server and a web browser.  In our deployment process we used **certbot** to make HTTP communication secure all the time.
 
-    * With TPC/IP, messages (or other data) are broken up into small independent "packets" and sent between computers via the Internet. 
+* TCP/IP - Transmission Control Protocol, Internet Protocol
+
+    * TPC/IP messages are broken up into small independent "packets" and sent between computers via the Internet. 
 
     * IP is responsible for "routing" each packet to the correct destination.  When an IP packet is sent from a computer, it arrives at an IP router. The IP router is responsible for "routing" the packet to the correct destination, directly or via another router.
 
@@ -18,7 +20,9 @@ Internet, Word Wide Web, Local Area Network, HTTP, DNS, TCP, UDP, IP.   Discusse
 #### College Board
 No how to determine if vertex of graph has more than one connection.  This is related to a computing device as not being "Fault Tolerant".  Building "Fault Tolerant" systems makes the network or internet stronger.
 
-#### A Fault Tolerance clarification is a Router is used to connect computers.   Fault tolerant "routing" on the internet is achieved by having multiple routes or routing paths between a computer and its destinations (server).   Networks become stronger because of many routes.
+* A Fault Tolerance clarification is a Router is used to connect computers.   Fault tolerant "routing" on the internet is achieved by having multiple routes or routing paths between a computer and its destinations (server).   Networks become stronger because of many routes.
+
+* The path the TCP/IP packet will follow might be different from other packets, for instance from the same HTTP communication. The routers in the network are responsible for the right addressing, depending on traffic volume, errors in the network, etc.  Since the Internet is Fault Tolerant, there are many paths to a destination, similar to Google Maps providing alternate paths when we travel.
 
 <DNS Picture>
 <Traceroute>
