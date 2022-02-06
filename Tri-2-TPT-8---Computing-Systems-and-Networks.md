@@ -2,9 +2,27 @@
 #### College Board 
 Internet, Word Wide Web, Local Area Network, HTTP, DNS, TCP, UDP, IP.   Discusses focuses on Letters and Jig Saw puzzles as analogy for Source, Destination, Packets.
 
+#### Web browsers and servers use TCP/IP protocols to connect to the Internet. Common TCP/IP protocols are:
+
+* HTTP - Hyper Text Transfer Protocol, HTTPS - Secure HTTP
+
+    * HTTP takes care of the communication between a web server and the clients web browser. HTTP is used for sending **requests** from a web client to receive a **response** from the server.  Response could be HTML or JSON.
+
+    * HTTPS takes care of secure communication between a web server and a web browser.  In our deployment process we used **certbot** to make HTTP communication secure all the time.
+
+    * With TPC/IP, messages (or other data) are broken up into small independent "packets" and sent between computers via the Internet. 
+
+    * IP is responsible for "routing" each packet to the correct destination.  When an IP packet is sent from a computer, it arrives at an IP router. The IP router is responsible for "routing" the packet to the correct destination, directly or via another router.
+
 ## Fault Tolerence
 #### College Board
 No how to determine if vertex of graph has more than one connection.  This is related to a computing device as not being "Fault Tolerant".  Building "Fault Tolerant" systems makes the network or internet stronger.
+
+#### A Fault Tolerance clarification is a Router is used to connect computers.   Fault tolerant "routing" on the internet is achieved by having multiple routes or routing paths between a computer and its destinations (server).   Networks become stronger because of many routes.
+
+<DNS Picture>
+<Traceroute>
+
 
 ## Parallel and Distributed Computing
 
