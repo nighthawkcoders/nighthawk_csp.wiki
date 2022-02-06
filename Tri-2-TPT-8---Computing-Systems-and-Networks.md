@@ -1,5 +1,6 @@
 ## The Internet
-#### Discusses Internet, Word Wide Web, Local Area Network, HTTP, DNS, TCP, UDP, IP.
+#### College Board 
+Internet, Word Wide Web, Local Area Network, HTTP, DNS, TCP, UDP, IP.
 
 ## Fault Tolerence
 #### College Board
