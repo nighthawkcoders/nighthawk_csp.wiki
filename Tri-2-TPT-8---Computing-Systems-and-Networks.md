@@ -16,13 +16,19 @@ Internet, Word Wide Web, Local Area Network, HTTP, DNS, TCP, UDP, IP.   Discusse
 
     * IP is responsible for "routing" each packet to the correct destination.  When an IP packet is sent from a computer, it arrives at an IP router. The IP router is responsible for "routing" the packet to the correct destination, directly or via another router.
 
+![http](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/httpstack.png)
+
+
 ## Fault Tolerence
 #### College Board
-No how to determine if vertex of graph has more than one connection.  This is related to a computing device as not being "Fault Tolerant".  Building "Fault Tolerant" systems makes the network or internet stronger.
+No how to determine if vertex of graph has more than one connection.  Multiple connections, in reference to a computing device, could be  considered "Fault Tolerant".  Building "Fault Tolerant" systems makes the network or internet stronger.
 
-* A Fault Tolerance clarification is a Router is used to connect computers.   Fault tolerant "routing" on the internet is achieved by having multiple routes or routing paths between a computer and its destinations (server).   Networks become stronger because of many routes.
+* A Fault Tolerance clarification, with regards to College Board, is a Router is typically used to connect computers.   Fault tolerant "routing" on the internet is achieved by having multiple routes or routing paths between a computer and its destinations (server).   Networks become stronger because of many routes.
+
+![http](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/httpstack.png)
 
 * The path the TCP/IP packet will follow might be different from other packets, for instance from the same HTTP communication. The routers in the network are responsible for the right addressing, depending on traffic volume, errors in the network, etc.  Since the Internet is Fault Tolerant, there are many paths to a destination, similar to Google Maps providing alternate paths when we travel.
+
 
 <DNS Picture>
 <Traceroute>
