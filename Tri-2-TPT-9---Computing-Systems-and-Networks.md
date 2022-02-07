@@ -1,6 +1,6 @@
 ## The Internet
 #### College Board 
-Internet, Word Wide Web, Local Area Network, HTTP, DNS, TCP, UDP, IP.   Discusses focuses on Letters and Jig Saw puzzles as analogy for Source, Destination, Packets.
+Internet, Word Wide Web, Local Area Network, HTTP, DNS, TCP, UDP, IP.   Discussion focuses on Letters and Jig Saw puzzles as analogy for Source, Destination, and Packets.
 
 #### Web browsers and servers use TCP/IP protocols to connect to the Internet. Common TCP/IP protocols are:
 
