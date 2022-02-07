@@ -75,5 +75,12 @@ traceroute to yahoo.com (74.6.231.20), 64 hops max, 52 byte packets
 ## Parallel and Distributed Computing
 
 #### College Board
-Single Core versus Multiple Cores allows allows parallel computing.  Using multiple Cores allows sequential job to be split up with minimum time being the length of longest job.  What is best time for 30 seconds, 50 seconds, 40 seconds jobs on a two core computer.
+Single Core versus Multiple Cores allows allows parallel computing.  Using multiple Cores allows a sequential job to be split up with minimum time being the length of longest job(s).  What is best time for 30 seconds, 50 seconds, 40 seconds jobs on a two core computer?
+
+* Distributed Computing - Bitcoin mining is an example of distributed computing.  A tough digital computing puzzle illustrates need for CPU/GPU power.  A distributed ledger amongst multiple miners avoids fraud.  The result is a new financial economy.
+
+![http](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/bitcoin.png)
+
+* Parallel Computing - 
+
 
