@@ -25,13 +25,18 @@ Internet, Word Wide Web, Local Area Network, HTTP, DNS, TCP, UDP, IP.   Discusse
 #### College Board
 Know how to determine if vertex of graph has more than one connection.  Multiple connections, in reference to a computing device, could be  considered "Fault Tolerant".  Building "Fault Tolerant" systems makes the network or internet stronger.
 
-* A Fault Tolerance clarification, with regards to College Board, is a Router is typically used to connect computers.   Fault tolerant "routing" on the internet is achieved by having multiple routes or routing paths between a computer and its destinations (server).   Networks become stronger because of many routes.  This illustration is very similar to the key components we have used in this class.
+* Understanding Computer, Routers, Systems, and Purpose are a pre-requisite to understanding Fault Tolerance systems.  Regarding College Board videos, for clarification, a Router is typically used to connect computers.  Here is an illustration that is very similar to the key components we have used in this class and should be familiar to those who have done deployment.
 
 1. As we are at school, using an HTTP client we request a page via LAN or Campus Network.  This Network has a router and an ISP router that directs us to the public internet.
 1. DNS is used to translate https://nighthawkcodinnsociety.com to an IP address.
 1. This targets the Web Server, the request is directed through a router to the Server running Nginx, which intern directs request to Gunicorn application hosting the Flask Website.
 
 ![http](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/internetserver.png)
+
+* Fault tolerant "routing" and "systems" on the internet is achieved by having redundancy in routing paths and computer functions.  Networks and Systems become stronger because of many routes and redundancy of function.  This AWS picture shows load balancing, redundant equipment, and fail over concepts.  This is much more than just having multiple connections.
+
+![http](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/faulttolerant.png)
+
 
 * The path the TCP/IP packet will follow might be different from other packets, for instance from the same HTTP communication. The routers in the network are responsible for the right addressing, depending on traffic volume, errors in the network, etc.  Since the Internet is Fault Tolerant, there are many paths to a destination, similar to Google Maps providing alternate paths when we travel.
 
