@@ -21,9 +21,13 @@ Internet, Word Wide Web, Local Area Network, HTTP, DNS, TCP, UDP, IP.   Discusse
 
 ## Fault Tolerence
 #### College Board
-No how to determine if vertex of graph has more than one connection.  Multiple connections, in reference to a computing device, could be  considered "Fault Tolerant".  Building "Fault Tolerant" systems makes the network or internet stronger.
+Know how to determine if vertex of graph has more than one connection.  Multiple connections, in reference to a computing device, could be  considered "Fault Tolerant".  Building "Fault Tolerant" systems makes the network or internet stronger.
 
-* A Fault Tolerance clarification, with regards to College Board, is a Router is typically used to connect computers.   Fault tolerant "routing" on the internet is achieved by having multiple routes or routing paths between a computer and its destinations (server).   Networks become stronger because of many routes.
+* A Fault Tolerance clarification, with regards to College Board, is a Router is typically used to connect computers.   Fault tolerant "routing" on the internet is achieved by having multiple routes or routing paths between a computer and its destinations (server).   Networks become stronger because of many routes.  This illustration is very similar to the key components we have used in this class.
+
+1. As we are at school, using an HTTP client we request a page via LAN or Campus Network.  This Network has a router and an ISP router that directs us to the public internet.
+1. DNS is used to translate https://nighthawkcodinnsociety.com to an IP address.
+1. This targets the Web Server, the request is directed through a router to the Server running Nginx, which intern directs request to Gunicorn application hosting the Flask Website.
 
 ![http](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/internetserver.png)
 
