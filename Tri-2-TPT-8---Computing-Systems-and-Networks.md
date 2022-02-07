@@ -25,7 +25,7 @@ No how to determine if vertex of graph has more than one connection.  Multiple c
 
 * A Fault Tolerance clarification, with regards to College Board, is a Router is typically used to connect computers.   Fault tolerant "routing" on the internet is achieved by having multiple routes or routing paths between a computer and its destinations (server).   Networks become stronger because of many routes.
 
-![http](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/httpstack.png)
+![http](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/internetserver.png)
 
 * The path the TCP/IP packet will follow might be different from other packets, for instance from the same HTTP communication. The routers in the network are responsible for the right addressing, depending on traffic volume, errors in the network, etc.  Since the Internet is Fault Tolerant, there are many paths to a destination, similar to Google Maps providing alternate paths when we travel.
 
