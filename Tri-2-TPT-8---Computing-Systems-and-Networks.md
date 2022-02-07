@@ -81,6 +81,8 @@ Single Core versus Multiple Cores allows allows parallel computing.  Using multi
 
 ![http](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/bitcoin.png)
 
-* Parallel Computing - 
+* Parallel Computing - Chrome, the browser most of us use to run our Web Application is a great example of a multi process archeticture.
+
+![http](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/chrome.png)
 
 
