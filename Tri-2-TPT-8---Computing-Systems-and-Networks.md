@@ -81,7 +81,11 @@ Single Core versus Multiple Cores allows allows parallel computing.  Using multi
 
 ![http](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/bitcoin.png)
 
-* Parallel Computing - Chrome, the browser most of us use to run our Web Application is a great example of a multi process archeticture.
+* Parallel Computing - Chrome, the browser most of us use to run our Web Application is a great example of a multi process architecture.  There are two primary types of processes in Chromium : the browser process and the render process.
+
+    * Browser process interacts with information from internet. This has multiple functions: Webcontents represents a tab within the browser.  IPC (Inter Process Communication) is all the HTTP actions.
+
+    * Render process is responsible for constructing a web page.  Webkit is the engine and contains WebCore which constructs DOM (layout) and the JavaScript interpreter.
 
 ![http](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/chrome.png)
 
