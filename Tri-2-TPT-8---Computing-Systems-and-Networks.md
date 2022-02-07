@@ -16,6 +16,8 @@ Internet, Word Wide Web, Local Area Network, HTTP, DNS, TCP, UDP, IP.   Discusse
 
     * IP is responsible for "routing" each packet to the correct destination.  When an IP packet is sent from a computer, it arrives at an IP router. The IP router is responsible for "routing" the packet to the correct destination, directly or via another router.
 
+* Network Layer - The wireless and physical layers that move bits and bytes "11010001" across the internet.
+
 ![http](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/httpstack.png)
 
 
