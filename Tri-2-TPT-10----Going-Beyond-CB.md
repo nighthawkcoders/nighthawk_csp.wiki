@@ -15,5 +15,16 @@ Algorithms can be written using different paradigms. Imperative Programming Para
 In computer science, imperative programming is a programming paradigm that uses statements that change a program's state. An imperative program consists of commands for the computer to perform. Imperative programming focuses on describing "how" a program operates.
 Procedural programming is a type of imperative programming in which the program is built from one or more procedures (also termed subroutines or functions). Structured programming and modular programming in general have been promoted as techniques to improve the maintainability and overall quality of imperative programs. The concepts behind object-oriented programming attempt to extend this approach.
 
+## Python:
+Python allows programming in Procedural and Object-Oriented paradigms.
+Python is a versatile programming language with many user-defined data structures and algorithms.
+Some examples of Common Data Structures and Algorithms: 
+Data Structures
+Lists, Dictionaries, Sets 
+Algorithms
+Sort, Search
+For example, Algorithm for SORT: How do we accomplish this? We take an input through a function and transform it to an output through a series of steps. In this case, we use a Python while loop to go through each value and shift it to a lower position if it is lower in value into a subselection of the list until every element in the array is dealt with.
+
+
 
 
