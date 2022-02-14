@@ -23,11 +23,15 @@ Procedural programming is a type of imperative programming in which the program 
 ## Python:
 Python allows programming in Procedural and Object-Oriented paradigms.
 Python is a versatile programming language with many user-defined data structures and algorithms.
+
 Some examples of Common Data Structures and Algorithms: 
+
 Data Structures:
 Lists, Dictionaries, Sets 
+
 Algorithms:
 Sort, Search
+
 For example, Algorithm for SORT: How do we accomplish this? We take an input through a function and transform it to an output through a series of steps. In this case, we use a Python while/for loop to go through each value and shift it to a lower position if it is lower in value into a sub-selection of the list until every element in the array is dealt with.
 
 Future learning considerations(Many of these concepts should be in your final Create Task):
@@ -44,6 +48,7 @@ Future learning considerations(Many of these concepts should be in your final Cr
 
 2. Write a python program to print a 3x3 formatted matrix using lists and a for loop. 
 Make note of 2d array, loop/iteration and zero based counting.
+
 
 Be ready for more code code code :-)
 
