@@ -27,6 +27,16 @@ Algorithms
 Sort, Search
 For example, Algorithm for SORT: How do we accomplish this? We take an input through a function and transform it to an output through a series of steps. In this case, we use a Python while loop to go through each value and shift it to a lower position if it is lower in value into a sub-selection of the list until every element in the array is dealt with.
 
+# Challenges
+1. Write a python function to swap two numbers.  Identify variable assignment in your code.   
+
+2. Write a python program to print a matrix like shown below using lists and a for loop. Make note of iteration and zero based counting 
+1 2 3
+4 5 6
+7 8 9
+
+
+
 
 
 
