@@ -12,7 +12,7 @@ There are many algorithms for different purposes and they interact with differen
 Together, data structures and algorithms combine and allow programmers to build whatever computer programs they’d like. Well managed data structures and algorithms ensures well-optimized and efficient code.
 
 ## Programming Paradigms:
-Algorithms can be written using different paradigms. Imperative Programming Paradigm has two paradigms called Procedural Programming Paradigm and OOP, which we are learning in Python. Python is versatile and can be used for many programming paradigms.
+Algorithms can be written using different paradigms. Imperative Programming Paradigm has paradigms called Procedural Programming Paradigm and OOP, which we are learning in Python. Python is versatile and can be used for many programming paradigms.
 
 In computer science, imperative programming is a programming paradigm that uses statements that change a program's state. An imperative program consists of commands for the computer to perform. Imperative programming focuses on describing "how" a program operates.
 Procedural programming is a type of imperative programming in which the program is built from one or more procedures (also termed subroutines or functions). Structured programming and modular programming in general have been promoted as techniques to improve the maintainability and overall quality of imperative programs. The concepts behind object-oriented programming attempt to extend this approach.
@@ -21,27 +21,28 @@ Procedural programming is a type of imperative programming in which the program 
 Python allows programming in Procedural and Object-Oriented paradigms.
 Python is a versatile programming language with many user-defined data structures and algorithms.
 Some examples of Common Data Structures and Algorithms: 
-Data Structures
+Data Structures:
 Lists, Dictionaries, Sets 
-Algorithms
+Algorithms:
 Sort, Search
-For example, Algorithm for SORT: How do we accomplish this? We take an input through a function and transform it to an output through a series of steps. In this case, we use a Python while loop to go through each value and shift it to a lower position if it is lower in value into a sub-selection of the list until every element in the array is dealt with.
+For example, Algorithm for SORT: How do we accomplish this? We take an input through a function and transform it to an output through a series of steps. In this case, we use a Python while/for loop to go through each value and shift it to a lower position if it is lower in value into a sub-selection of the list until every element in the array is dealt with.
 
 Future learning considerations(Many of these concepts should be in your final Create Task):
 * A. Observe variable assignments
 * B. Study loops and zero based counting
-* C. Study two-dimensional (2D) arrays
+* C. Study lists, two-dimensional (2D) lists, dictionaries and operations on these
 * D. Build a class diagram on a sample class/object versus two-dimensional array
 * E. Describe Imperative and Procedural Programming and OOP.
 
 **Note: All your code should be on replit for easy view.  You must have version control connected and have history showing individual work. This is REQUIRED.
 
-## Do these exercises now:
+## Do these exercises now(in pairs/trios):
 1. Write a python function to swap two numbers.  Identify variable assignment in your code.   
 
 2. Write a python program to print a 3x3 formatted matrix using lists and a for loop. 
 Make note of 2d array, loop/iteration and zero based counting.
 
+Be ready for more code code code :-)
 
 
 
