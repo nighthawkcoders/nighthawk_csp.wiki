@@ -28,11 +28,11 @@ Sort, Search
 For example, Algorithm for SORT: How do we accomplish this? We take an input through a function and transform it to an output through a series of steps. In this case, we use a Python while loop to go through each value and shift it to a lower position if it is lower in value into a sub-selection of the list until every element in the array is dealt with.
 
 Future learning considerations:
-A. Observe variable assignments
-B. Study loops and zero based counting
-C. Study two-dimensional (2D) arrays
-D. Build a class diagram on a sample class/object versus two-dimensional array
-E. Describe Imperative and Procedural Programming and OOP.
+> A. Observe variable assignments
+> B. Study loops and zero based counting
+> C. Study two-dimensional (2D) arrays
+> D. Build a class diagram on a sample class/object versus two-dimensional array
+> E. Describe Imperative and Procedural Programming and OOP.
 
 
 
