@@ -30,10 +30,10 @@ For example, Algorithm for SORT: How do we accomplish this? We take an input thr
 # Challenges
 1. Write a python function to swap two numbers.  Identify variable assignment in your code.   
 
-2. Write a python program to print a matrix like shown below using lists and a for loop. Make note of iteration and zero based counting 
-* 1 2 3
-* 4 5 6
-* 7 8 9
+2. Write a python program to print a 3x3 matrix like shown below using lists and a for loop. Make note of iteration and zero based counting 
+1 2 3
+4 5 6
+7 8 9
 
 
 
