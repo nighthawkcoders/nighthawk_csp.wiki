@@ -53,7 +53,7 @@ Make note of 2d array, loop/iteration and zero based counting.
 4  5  6  
 7  8  9   
 
-3. Make a dictionary of makes and models of cars and print them.
+3. Make a dictionary of your family members and print them.
 
 
 Be ready for more code code code :-)
