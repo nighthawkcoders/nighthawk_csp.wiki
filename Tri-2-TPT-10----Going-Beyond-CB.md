@@ -36,7 +36,7 @@ Future learning considerations(Many of these concepts should be in your final Cr
 
 **Note: All your code should be on replit for easy view.  You must have version control connected and have history showing individual work. This is REQUIRED.
 
-## In class exercises:
+## Do these exercises now:
 1. Write a python function to swap two numbers.  Identify variable assignment in your code.   
 
 2. Write a python program to print a 3x3 formatted matrix using lists and a for loop. 
