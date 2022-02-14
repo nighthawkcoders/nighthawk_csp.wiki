@@ -11,8 +11,9 @@ An algorithm is a sequence of steps executed by a computer that takes an input a
 There are many algorithms for different purposes and they interact with different data structures. Think of algorithms as dynamic underlying pieces that interact with data structures.
 Together, data structures and algorithms combine and allow programmers to build whatever computer programs they’d like. Well managed data structures and algorithms ensures well-optimized and efficient code.
 
-## Algorithms:
-Algorithms can be written using different paradigms. Imperative Programming Paradigm has two paradigms called Procedural Programming Paradigm and OOP which we are learning in Python. Python is good because it’s versatile and can be used for many programming paradigms.
+## Programming Paradigms:
+Algorithms can be written using different paradigms. Imperative Programming Paradigm has two paradigms called Procedural Programming Paradigm and OOP, which we are learning in Python. Python is versatile and can be used for many programming paradigms.
+
 In computer science, imperative programming is a programming paradigm that uses statements that change a program's state. An imperative program consists of commands for the computer to perform. Imperative programming focuses on describing "how" a program operates.
 Procedural programming is a type of imperative programming in which the program is built from one or more procedures (also termed subroutines or functions). Structured programming and modular programming in general have been promoted as techniques to improve the maintainability and overall quality of imperative programs. The concepts behind object-oriented programming attempt to extend this approach.
 
@@ -24,7 +25,7 @@ Data Structures
 Lists, Dictionaries, Sets 
 Algorithms
 Sort, Search
-For example, Algorithm for SORT: How do we accomplish this? We take an input through a function and transform it to an output through a series of steps. In this case, we use a Python while loop to go through each value and shift it to a lower position if it is lower in value into a subselection of the list until every element in the array is dealt with.
+For example, Algorithm for SORT: How do we accomplish this? We take an input through a function and transform it to an output through a series of steps. In this case, we use a Python while loop to go through each value and shift it to a lower position if it is lower in value into a sub-selection of the list until every element in the array is dealt with.
 
 
 
