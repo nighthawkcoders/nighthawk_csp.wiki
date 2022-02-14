@@ -12,7 +12,8 @@ There are many algorithms for different purposes and they interact with differen
 Together, data structures and algorithms combine and allow programmers to build whatever computer programs they’d like. Well managed data structures and algorithms ensures well-optimized and efficient code.
 
 ## Programming Paradigms:
-Algorithms can be written using different paradigms. Imperative Programming Paradigm has paradigms called Procedural Programming Paradigm and OOP(both of which we are learning in Python. Python is versatile and can be used for many programming paradigms.
+Algorithms can be written using different paradigms. A paradigm is an approach or a methodology or a strategy.
+Imperative Programming Paradigm has paradigms called Procedural Programming Paradigm and OOP(both of which we are learning in Python. Python is versatile and can be used for many programming paradigms.
 
 In computer science, imperative programming is a programming paradigm that uses statements that change a program's state. An imperative program consists of commands for the computer to perform. Imperative programming focuses on describing "how" a program operates.
 Procedural programming is a type of imperative programming in which the program is built from one or more procedures (also termed subroutines or functions). Structured programming and modular programming in general have been promoted as techniques to improve the maintainability and overall quality of imperative programs. The concepts behind object-oriented programming attempt to extend this approach.
