@@ -1,3 +1,5 @@
+# "Going Beyond CB and making students Algorithmic ready for CSA or College"
+
 ## Data structures and algorithms are a critical part of a computer science education.
 
 ### What Are Data Structures and Algorithms?
