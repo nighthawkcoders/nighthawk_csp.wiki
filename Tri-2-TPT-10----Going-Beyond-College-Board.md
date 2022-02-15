@@ -20,7 +20,7 @@ There are many algorithms for different purposes and they interact with differen
 Together, data structures and algorithms combine and allow programmers to build whatever computer programs they’d like. Well managed data structures and algorithms ensures well-optimized and efficient code.  
 
 ## Programming Paradigms:
-Data Structures and Algorithms can be written using different paradigms. A paradigm is an approach or a methodology or a strategy.
+Data Structures and Algorithms can be written using different paradigms. A paradigm is an approach or a methodology or a strategy to be followed for writing software applications.
 
 In computer science, imperative programming is a programming paradigm that uses statements that change a program's state. An imperative program consists of commands for the computer to perform to achieve a result. Imperative programming focuses on describing "how" a program code works.
 
