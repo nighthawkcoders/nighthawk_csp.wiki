@@ -1,18 +1,19 @@
 # "Going Beyond CB and making students Algorithmic ready for CSA or College"
 
-## Data structures and algorithms are a critical part of a computer science education.
+## Tri3 is a Data Structures class. 
 
-### Tri3 is a Data Structures class. 
 In APCSP 1-2, in the first two Tris, we focused on CB Big Ideas 1-5. These are the high level aspects of Creative Development/Social computing, Data, Algorithms and Programming, Computer Systems and Networks, Impact of Computing.
 
 ![APCSP](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/CSP-Big-deas-and-Skills.jpg)
 
+## Data Structures and Algorithms are a critical part of computer science education.  
 
 ### What is Data Structures?
 A data structure is a method of organizing data. Think of a variable holding a single integer value or sequences of numbers, tables of data, or databases: these are all well-defined data structures. Data Structures and organizing data will require students to become more algorithmic in coding.   
 ![DS](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/DataStrucs.jpg)  
 
 ### Do Data Structures and Algorithms Work Together?  
+
 ![program](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/Algo-plus-DS-program.jpg)   
 
 There are many algorithms for different purposes and they interact with different data structures. Think of algorithms as dynamic underlying pieces that interact with data structures.
