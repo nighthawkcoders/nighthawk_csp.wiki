@@ -3,10 +3,9 @@
 ## Data structures and algorithms are a critical part of a computer science education.
 
 ### Tri3 is a Data Structures class. 
-In APCSP 1-2, in the first two Tris, we focused on CB Big Ideas 1-5 (Big Idea 1....). These are the high level aspects of Social computing, Data, Programming/Algorithms, Computer Systems and Impacts of computing.  
+In APCSP 1-2, in the first two Tris, we focused on CB Big Ideas 1-5. These are the high level aspects of Creative Development/Social computing, Data, Algorithms and Programming, Computer Systems and Networks, Impact of Computing.
 
 ![APCSP](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/CSP-Big-deas-and-Skills.jpg)
-
 
 
 ### What is Data Structures?
