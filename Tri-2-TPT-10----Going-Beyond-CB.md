@@ -15,7 +15,7 @@ A data structure is a method of organizing data. Think of a variable holding a s
 There are many algorithms for different purposes and they interact with different data structures. Think of algorithms as dynamic underlying pieces that interact with data structures.
 Together, data structures and algorithms combine and allow programmers to build whatever computer programs they’d like. Well managed data structures and algorithms ensures well-optimized and efficient code.  
 
-![DS](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/datastruc-plus-algo.jpg)
+![DS](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/Algo-plus-DS-program.jpg)
 
 
 ## Programming Paradigms:
