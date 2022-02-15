@@ -1,4 +1,4 @@
-# "Going Beyond CB and making students Algorithmic ready for CSA or College"
+# "Going beyond CB and making students algorithmic ready for CSA or College"
 
 ## Tri3 is a Data Structures class. 
 
