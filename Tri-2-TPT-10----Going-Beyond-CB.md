@@ -2,26 +2,22 @@
 
 ## Data structures and algorithms are a critical part of a computer science education.
 
-### What Are Data Structures and Algorithms?
+### Tri3 is a Data Structures class. What is Data Structures?
 A data structure is a method of organizing data. Think of a variable holding a single integer value or sequences of numbers, or tables of data: these are all well-defined data structures.
  
-An algorithm is a sequence of steps executed by a computer that takes an input and transforms it into a target output.
-
 ### Do Data Structures and Algorithms Work Together?
 There are many algorithms for different purposes and they interact with different data structures. Think of algorithms as dynamic underlying pieces that interact with data structures.
 Together, data structures and algorithms combine and allow programmers to build whatever computer programs they’d like. Well managed data structures and algorithms ensures well-optimized and efficient code.
 
 ## Programming Paradigms:
-Algorithms can be written using different paradigms. A paradigm is an approach or a methodology or a strategy.
+Data Structures and Algorithms can be written using different paradigms. A paradigm is an approach or a methodology or a strategy.
 
-In computer science, imperative programming is a programming paradigm that uses statements that change a program's state. An imperative program consists of commands for the computer to perform. Imperative programming focuses on describing "how" a program operates.
+In computer science, imperative programming is a programming paradigm that uses statements that change a program's state. An imperative program consists of commands for the computer to perform to achieve a result. Imperative programming focuses on describing "how" a program code works.
 
-Imperative Programming Paradigm has paradigms called Procedural Programming Paradigm and OOP(both of which we are learning in Python). Python is versatile and can be used for many programming paradigms.
-
-Procedural programming is a type of imperative programming in which the program is built from one or more procedures (also termed subroutines or functions). Structured programming and modular programming in general have been promoted as techniques to improve the maintainability and overall quality of imperative programs. The concepts behind object-oriented programming attempt to extend this approach.
+Procedural programming is a type of imperative programming in which the program is built from one or more procedures (also termed subroutines or functions). Structured programming and modular programming in general have been promoted as techniques to improve the maintainability and overall quality of imperative programs.
 
 ## Python:
-Python allows programming in Procedural and Object-Oriented paradigms.
+Python allows programming in Procedural paradigm.
 Python is a versatile programming language with many user-defined data structures and algorithms.
 
 Some examples of Common Data Structures and Algorithms: 
@@ -31,14 +27,14 @@ Lists (example:  numbers = [1,2,3,4,5])
 Dictionaries (example: personDict = {"name": "Jake", "Age": 26})
 
 Algorithms:  
-Sort, Search
-
 For example, Algorithm for SORT: How do we accomplish this? We take an input through a function and transform it to an output through a series of steps. In this case, we use a Python while/for loop to go through each value and shift it to a lower position if it is lower in value into a sub-selection of the list until every element in the array is dealt with.
 
-Today's learning considerations(All of these concepts should be familiar and in your final Create Task):
+Today's learning considerations will focus on the following(All of these concepts should be familiar and in your final Create Task):
 * A. Observe variable assignments
 * B. Study selection/if, iteration/loops and zero based counting
 * C. Study lists, two-dimensional (2D) lists
+* D. Do the above using the procedural paradigm using Python functions(def)
+
 
 ## Do these exercises now in Intellij, in pairs/trios, later we will be adding it to replit with menu similar to [Nighthawk Replit Console Project](https://csp.nighthawkcodingsociety.com/y2022/replit):
 1. Write a python function to swap two numbers.  Identify variable assignment in your code.  
