@@ -2,8 +2,11 @@
 
 ## Data structures and algorithms are a critical part of a computer science education.
 
-### Tri3 is a Data Structures class. What is Data Structures?
-A data structure is a method of organizing data. Think of a variable holding a single integer value or sequences of numbers, or tables of data: these are all well-defined data structures.
+### Tri3 is a Data Structures class. 
+In APCSP 1-2, in the first two Tris, we focused on CB Big Ideas 1-5 (Big Idea 1....). These are the high level aspects of Social computing, Data, Programming/Algorithms, Computer Systems and Impacts of computing.
+
+### What is Data Structures?
+A data structure is a method of organizing data. Think of a variable holding a single integer value or sequences of numbers, tables of data, or databases: these are all well-defined data structures. Data Structures and organizing data will require students to become more algorithmic in coding.
  
 ### Do Data Structures and Algorithms Work Together?
 There are many algorithms for different purposes and they interact with different data structures. Think of algorithms as dynamic underlying pieces that interact with data structures.
