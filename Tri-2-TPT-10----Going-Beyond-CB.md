@@ -39,7 +39,7 @@ Today's learning considerations will focus on the following(All of these concept
 * D. Do the above using the procedural paradigm using Python functions(def)
 
 
-## Do these exercises now in Intellij, in pairs/trios, later we will be adding it to replit with menu similar to [Nighthawk Replit Console Project](https://csp.nighthawkcodingsociety.com/y2022/replit):
+#Do these exercises now in Intellij, in pairs/trios, later we will be adding it to replit with menu similar to [Nighthawk Replit Console Project](https://csp.nighthawkcodingsociety.com/y2022/replit):
 1. Write a python function to swap two numbers.  Identify variable assignment in your code.  
  For example: age1 = 21  
               age2 = 16  
@@ -49,8 +49,8 @@ Today's learning considerations will focus on the following(All of these concept
 
 2. Write a python program to print a 3x3 formatted matrix as shown below, using lists and nested loops.      
 Make note of 2d array, loop/iteration and zero based counting.  
-matrix = [[1,2,3],[4,5,6],[7,8,9]]
-# write a function to output the formatted matrix :
+matrix =  [ [1,2,3],[4,5,6],[7,8,9] ]
+#write a function to output the formatted matrix :  
 1  2  3  
 4  5  6  
 7  8  9   
