@@ -4,6 +4,8 @@
 
 ### Tri3 is a Data Structures class. 
 In APCSP 1-2, in the first two Tris, we focused on CB Big Ideas 1-5 (Big Idea 1....). These are the high level aspects of Social computing, Data, Programming/Algorithms, Computer Systems and Impacts of computing.
+![APCSP](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/CSP-Big-deas-and-Skills.jpg)
+
 
 
 ### What is Data Structures?
