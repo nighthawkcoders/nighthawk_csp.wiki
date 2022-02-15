@@ -10,11 +10,14 @@ In APCSP 1-2, in the first two Tris, we focused on CB Big Ideas 1-5. These are t
 
 ### What is Data Structures?
 A data structure is a method of organizing data. Think of a variable holding a single integer value or sequences of numbers, tables of data, or databases: these are all well-defined data structures. Data Structures and organizing data will require students to become more algorithmic in coding.   
-![DS](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/DataStrucs.jpg)
-### Do Data Structures and Algorithms Work Together?
+![DS](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/DataStrucs.jpg)  
+
+### Do Data Structures and Algorithms Work Together?  
+![program](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/Algo-plus-DS-program.jpg)   
+
 There are many algorithms for different purposes and they interact with different data structures. Think of algorithms as dynamic underlying pieces that interact with data structures.
 Together, data structures and algorithms combine and allow programmers to build whatever computer programs they’d like. Well managed data structures and algorithms ensures well-optimized and efficient code.  
-![program](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/Algo-plus-DS-program.jpg)
+
 ## Programming Paradigms:
 Data Structures and Algorithms can be written using different paradigms. A paradigm is an approach or a methodology or a strategy.
 
