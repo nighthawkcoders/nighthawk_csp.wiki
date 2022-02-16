@@ -33,7 +33,7 @@ Some examples of Common Data Structures and Algorithms:
 
 Data Structures:  
 Lists (example:  numbers = [1,2,3,4,5])  
-Dictionaries (example: personDict = {"name": "Jake", "Age": 26})
+Dictionaries (example: personDict = {"name": "Tim Peters", "Age": 26})
 
 Algorithms:  
 For example, Algorithm for SORT: How do we accomplish this? We take an input through a function and transform it to an output through a series of steps. In this case, we use a Python while/for loop to go through each value and shift it to a lower position if it is lower in value into a sub-selection of the list until every element in the array is dealt with.
