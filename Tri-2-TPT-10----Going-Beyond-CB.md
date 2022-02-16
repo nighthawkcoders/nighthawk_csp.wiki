@@ -23,7 +23,7 @@ Data Structures and Algorithms can be written using different paradigms. A parad
 
 In computer science, imperative programming is a programming paradigm that uses statements that change a program's state. An imperative program consists of commands for the computer to perform to achieve a result. Imperative programming focuses on describing "how" a program code works.
 
-Procedural programming is a type of imperative programming in which the program is built from one or more procedures (also termed subroutines or functions). Structured programming and modular programming in general have been promoted as techniques to improve the maintainability and overall quality of imperative programs.
+Procedural programming is a type of imperative programming in which the program is built from one or more procedures (also termed subroutines or functions). Structured programming or modular programming in general have been promoted as techniques to improve the maintainability and overall quality of imperative programs.
 
 ## Python:
 Python allows programming in Procedural paradigm.
