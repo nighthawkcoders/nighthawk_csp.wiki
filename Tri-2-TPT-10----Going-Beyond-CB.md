@@ -32,7 +32,7 @@ Python is a versatile programming language with many user-defined data structure
 Some examples of Common Data Structures and Algorithms: 
 
 Data Structures:  
-Lists (example:  numbers = [1,2,3,4,5])
+Lists (example:  numbers = [1,2,3,4,5])  
 Dictionaries (example: personDict = {"name": "Jake", "Age": 26})
 
 Algorithms:  
