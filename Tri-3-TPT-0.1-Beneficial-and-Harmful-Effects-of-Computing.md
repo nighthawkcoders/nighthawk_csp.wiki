@@ -7,3 +7,6 @@
     * For Rosner, gaming was detrimental. His grades suffered, he missed assignments, and he almost failed to complete his first year of college. After turning away from the game, Rosner found other sources of pleasure. He joined a gym, started DJing at his university, and became much more active socially. "I couldn't believe what I had been missing," he says.  Ironically, World of Warcraft led Rosner to achieve his dream of making films. His documentary, IRL — In Real Life, chronicles his adventures and how he learned to break free from gaming. More than 1 million people worldwide have viewed his film, which can be seen on YouTube. It has been featured at film festivals, on TV, and in newspapers and magazines.
 
 1. Automated telephone trees were designed to save employers money, but also save hold time for customers.  Innovations in phone trees, voice recognition, or keypads often enables customers to get common answers.  However, they do not guarantee that you will get to correct department or receive a human response when required.  What are innovation you would like to see in phone tree?
+
+<img src="https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/flowchart.jpeg" height="400">
+
