@@ -8,5 +8,5 @@
 
 1. Automated telephone trees were designed to save employers money, but also save hold time for customers.  Innovations in phone trees, voice recognition, or keypads often enables customers to get common answers.  However, they do not guarantee that you will get to correct department or receive a human response when required.  What are innovation you would like to see in phone tree?
 
-<img src="https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/flowchart.jpeg" height="400">
+<img src="https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/flowchart.png" height="400">
 
