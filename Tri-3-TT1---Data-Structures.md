@@ -7,7 +7,8 @@ Dictionary is a hashed structure of key and value pairs.
 Space-Time Trade-Off  
 It is more efficient to use a dictionary for lookup 
 of elements because it takes less time to traverse in the dictionary than a list.
-
+It takes more time for fetching a single element in a list than that of a dictionary because dictionary uses hash table for implementing the arrangement.
+ 
 The list() Constructor  
 It is also possible to use the list() constructor when creating a new list.
 thislist = list(("Jake", "Jim", "Drew")) # note the double round-brackets
