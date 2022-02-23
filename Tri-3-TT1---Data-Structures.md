@@ -1,7 +1,7 @@
 ## Python Lists, Dictionaries, Iteration
 
-Python Lists Vs Dictionaries (classes)
-List is a collection of index values pairs as that of array in say JS.	
+Python Lists Vs Dictionaries (classes)  
+List is a collection of index values pairs as that of array in JS.	
 Dictionary is a hashed structure of key and value pairs.  
 
 Space-Time Trade-Off  
