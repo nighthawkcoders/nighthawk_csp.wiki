@@ -1,4 +1,6 @@
-TT0 Python Menu<Python menu code here>, Replit, GitHub
+TT0 Python Menu, Replit, GitHub
+
+--Python menu code here
 
 **Note: All your code should be on replit for easy view. You must have version control connected and have history showing individual work. This is MANDATORY.  
 ![Replit](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/Replit-GitHubRepo.jpg)
