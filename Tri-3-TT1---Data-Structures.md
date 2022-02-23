@@ -9,9 +9,9 @@ It is more efficient to use a dictionary for lookup
 of elements because it takes less time to traverse in the dictionary than a list.
 It takes more time for fetching a single element in a list than that of a dictionary because dictionary uses hash table for implementing the arrangement.
  
-The list() Constructor  
-It is also possible to use the list() constructor when creating a new list.
-thislist = list(("Jake", "Jim", "Drew")) # note the double round-brackets
+The list() Constructor:  
+It is also possible to use the list() constructor when creating a new list.  
+thislist = list(("Jake", "Jim", "Drew")) # note the double round-brackets  
 
 Dictionaries:  
 The values in dictionary items can be of any data type:
@@ -23,7 +23,7 @@ thisdict = {
   "year": 1964,  
   "colors": ["red", "white", "blue"]  
 }  
-x = thisdict["brand"] note the double square-brackets   
+x = thisdict["brand"] # note the double square-brackets   
 There is also a method called get() that will give you the same result:  
 x = thisdict.get("model") # note the round-brackets  
 
