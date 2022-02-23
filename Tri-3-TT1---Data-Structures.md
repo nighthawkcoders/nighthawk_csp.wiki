@@ -1,4 +1,4 @@
-## Python [Lists](https://docs.python.org/3/tutorial/datastructures.html), Dictionaries, Iteration
+## Python [Lists](https://docs.python.org/3/tutorial/datastructures.html#more-on-lists), [Dictionaries](https://docs.python.org/3/tutorial/datastructures.html#dictionaries), Iteration
 
 Python Lists Vs Dictionaries (classes)  
 List is a collection of index values pairs as that of array in JS.	
