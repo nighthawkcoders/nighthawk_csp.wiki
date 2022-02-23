@@ -17,13 +17,13 @@ Dictionaries:
 The values in dictionary items can be of any data type:
 String, int, boolean, and list data types:
 
-thisdict = {
-  "brand": "Ford",
-  "electric": False,
-  "year": 1964,
-  "colors": ["red", "white", "blue"]
-}
-x = thisdict["brand"] note the double square-brackets  
+thisdict = {  
+  "brand": "Ford",  
+  "electric": False,  
+  "year": 1964,  
+  "colors": ["red", "white", "blue"]  
+}  
+x = thisdict["brand"] note the double square-brackets   
 There is also a method called get() that will give you the same result:  
 x = thisdict.get("model") # note the round-brackets  
 
