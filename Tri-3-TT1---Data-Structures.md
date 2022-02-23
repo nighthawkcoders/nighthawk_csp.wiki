@@ -17,6 +17,19 @@ Dictionaries:
 The values in dictionary items can be of any data type:
 String, int, boolean, and list data types:
 
+# LIST with dictionary records  
+# Dictionary Records placed in a list
+InfoDb = []
+
+InfoDb.append({  
+               "FirstName": "John",  
+               "LastName": "Mortensen",  
+               "DOB": "October 21",  
+               "Residence": "San Diego",  
+               "Email": "jmortensen@powayusd.com",  
+               "cars":[a,b,c,d]  
+              })  
+
 thisdict = {  
   "brand": "Ford",  
   "electric": False,  
