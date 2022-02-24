@@ -6,3 +6,4 @@
 * Individual may have less access to latest updates, thus may be working on older generations of computers
 * Religious groups like the Amish choose not to use technology
 * San Diego county has regional distinction in many categories between Northern and Southern population, usually indicated by Interstate 8.
+* Sunnyvale CA has been know as technology hub of influence for the entirety of the United States.
