@@ -1,5 +1,5 @@
 # Crowdsourcing
-The more you crowdsource, the more you reach beyond your own community, the more you will reduce Computer Bias.  Crowdsourcing provides the ability to share information and participate in distributed computing.
+The more you crowdsource, the more you reach beyond your own community, the more you will reduce Computer Bias.  Crowdsourcing provides the ability to obtain shared information, share information, and participate in distributed computing.
 
 ### Evidence of Crowd Sourcing
 * Wikipedia has a ton of information.  It can have inaccuracies, but when it does it often is corrected though a self-policing community.  Reviews and many authors have made this, according to many, better than "official" information.
