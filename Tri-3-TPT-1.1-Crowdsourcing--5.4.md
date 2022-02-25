@@ -1,6 +1,9 @@
 # Crowdsourcing
 The more you crowdsource, the more you reach beyond your own community, the more you will reduce Computer Bias.  Crowdsourcing provides the ability to obtain shared information, share information, and participate in distributed computing.
 
+<img src="https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/crowdsourcing.jpeg" height="400">
+
+
 ### Evidence of Crowd Sourcing
 * Wikipedia has a ton of information.  It can have inaccuracies, but when it does it often is corrected though a self-policing community.  Reviews and many authors have made this, according to many, better than "official" information.
 * Crypto currency and associated block chain.  All exchanges of money are validated at least 3-times by independent miners.  If there is a flaw in the independent calculations the process is checked and performed again.  Innovation of crpto crowdsourcing have impacting how governments think about currency.   Additionally, block chain algorithms are being considered for many other crowdsourcing most private data (ie medical records).
