@@ -23,4 +23,4 @@
 * How does someone empower themself in a digital world?
 * How does someone that is empowered help someone that is not empowered?
 * Are there barriers at Del Norte?  Elsewhere?
-<img src="https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/digitaldivide.jpeg" height="400">
+<img src="https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/digitaldivide2.png" height="400">
