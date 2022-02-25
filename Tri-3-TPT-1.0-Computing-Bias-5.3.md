@@ -3,6 +3,9 @@ Earlier we talked about beneficial and harmful effects of computing.  Such conve
 
 As programmers, you now have the possibility of creating algorithms.  It has been said, "Humans are error-prone and biased".  So, does that mean algorithms and the computers they run on are better?
 
+<img src="https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/computerbias.jpeg" height="400">
+
+
 ### Intentional or Purposeful bias
 * Facebook vs TikTok, is there purposeful exclusion?  Is it harmful?  Should it be corrected?  Is it good business?
 * Amazon, Alexa Google, Apple Siri original had flaws in detecting accents or young voices, was this purposeful?  Is it harmful?  Should it be corrected?  Is it good business?
