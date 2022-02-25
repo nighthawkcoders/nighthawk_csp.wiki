@@ -3,7 +3,7 @@ Earlier we talked about beneficial and harmful effects of computing.  Such conve
 
 As programmers, you now have the possibility of creating algorithms.  It has been said, "Humans are error-prone and biased".  So, does that mean algorithms and the computers they run on are better?
 
-<img src="https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/computerbias.jpeg" height="400">
+<img src="https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/computerbias.webp" height="400">
 
 
 ### Intentional or Purposeful bias
