@@ -16,4 +16,8 @@
 
 ### In education equity requires school to provide materials like Computers or Chrome books.  Here is some counter thinking.
 * In our environment, Del Norte CS preference is that you have your own computer so that you can work away from school.
-* In classroom, internet blockers and lack of password can cause issues.   Can you enumerate?
+* In our classroom, internet blockers at router and lack of admin password can make school computer less productive than personally owned computer.   
+
+### Digital Empowerment
+* How does someone empower themself in a digital world?
+* How does someone that is empowered help someone that is not empowered?
