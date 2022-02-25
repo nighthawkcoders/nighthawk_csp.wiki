@@ -27,14 +27,14 @@ InfoDb.append({
                "DOB": "October 21",  
                "Residence": "San Diego",  
                "Email": "jmortensen@powayusd.com",  
-               "ownscars":["A","B","C","D"]  
+               "Owns_Cars":["A","B","C","D"]  
               })  
 
-How do we print car B from the ownscars list  
-x = InfoDb[0]["ownscars"][1] # Gives "B"
+How do we print car B from the Owns_Cars list  
+x = InfoDb[0]["Owns_Cars"][1] # Gives "B"
 
 There is also a method called get() on the Dictionary(InfoDb[0]) that will give you the same result:  
-x = InfoDb[0].get("ownscars")[1]
+x = InfoDb[0].get("Owns_Cars")[1]
 
 ## Iteration:  
 Python Loops
