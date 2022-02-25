@@ -9,6 +9,11 @@
 * San Diego county has regional distinction in many categories between Northern and Southern population, usually indicated by Interstate 8.
 * Sunnyvale CA has been know as technology hub of influence for the entirety of the United States.
 
+
+### At the start of pandemic 90,000 school children in New Jersey did not have access to computers capable of distance learning.
+<img src="https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/drones.jpeg" height="400">
+
+
 ### In education equity requires school to provide materials like Computers or Chrome books.  Here is some counter thinking.
 * In our environment, Del Norte CS preference is that you have your own computer so that you can work away from school.
 * In classroom, internet blockers and lack of password can cause issues.   Can you enumerate?
