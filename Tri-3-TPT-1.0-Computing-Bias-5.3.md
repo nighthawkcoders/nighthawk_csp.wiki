@@ -1,8 +1,10 @@
 # Computer Bias
 Earlier we talked about beneficial and harmful effects of computing.  Such conversation often lead to conversations on computer bias, particularly when bias creates a harmful effect.
 
-### Intentional or Purposeful exclusion
-* Facebook vs TikTok, is there purposeful excluding?  Is it harmful?  Should it be corrected?
+As programmers, you now have the possibility of creating algorithms which could have bias.  
+
+### Intentional or Purposeful bias
+* Facebook vs TikTok, is there purposeful exclusion?  Is it harmful?  Should it be corrected?
 * Amazon, Alexa Google, Apple Siri original had flaws in detecting accents or young voices, was this purposeful?  Is it harmful?  Should it be corrected?
 * Netflix, do their algorithm purposely bias certain content to certain watchers?  Is it harmful?
 
