@@ -11,7 +11,7 @@
 
 
 ### At the start of pandemic 90,000 school children in New Jersey did not have access to computers capable of distance learning.
-<img src="https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/drones.jpeg" height="400">
+<img src="https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/digitaldivide.jpeg" height="400">
 
 
 ### In education equity requires school to provide materials like Computers or Chrome books.  Here is some counter thinking.
