@@ -7,8 +7,8 @@ Earlier we talked about beneficial and harmful effects of computing.  Such conve
 * Netflix, do their algorithm purposely bias certain content to certain watchers?  Is it harmful?
 
 ### Break out into Discussion Groups of 2 or 3
-* What this video [HP computers are racist](https://www.youtube.com/watch?v=t4DT3tQqgRM)
-* Come up with some thoughts on the video and be ready to discuss them as I call on you.  Here are some ideas?
+* Watch the video... [HP computers are racist](https://www.youtube.com/watch?v=t4DT3tQqgRM)
+* Come up with some thoughts on the video and be ready to discuss them as I call on you.  Here are some ideas...
     * Does the owner of the computer think this was intentional?
     * If yes or no, justify you conclusion.
     * How do you think this happened?
