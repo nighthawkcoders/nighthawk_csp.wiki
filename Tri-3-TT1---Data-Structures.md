@@ -37,3 +37,16 @@ There is also a method called get() on the Dictionary(InfoDb[0]) that will give 
 x = InfoDb[0].get("ownscars")[1]
 
 ## Iteration:  
+Python Loops
+Python has two primitive loop commands:  
+* while loops
+* for loops  
+While Loop -  With the while loop we can execute a set of statements as long as a condition is true or false.  
+i = 0  
+while i < 6:  
+  i += 1  
+  if i == 3:  
+    Continue/break  
+  print(i)  
+else:  
+   print("i is no longer less than 6")  
