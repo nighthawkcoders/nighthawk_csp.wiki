@@ -52,5 +52,6 @@ This is less like the for keyword in other programming languages, and **works mo
 With the for loop we can execute a set of statements, once for each item in a list, tuple, set etc.  
 The range() Function:  
 To **loop through a set of code a specified number of times**, we can use the range() function,  
-The range() function returns a sequence of numbers, starting from 0 by default, and increments by 1 (by default), and ends at a specified number.
+The range() function returns a sequence of numbers, starting from 0 by default, and increments by 1 (by default), and ends at a specified number.  
+
 ![for](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/py-for-loop.jpg)
