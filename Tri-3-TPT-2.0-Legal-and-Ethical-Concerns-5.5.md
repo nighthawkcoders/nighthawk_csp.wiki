@@ -24,7 +24,7 @@ This license in friendly to someone like Qualcomm!  They simply need to give cre
 ### Open Source GPL License
 This license requires that you share ALL source code associated with the GPL.  
 
-For a company like Qualcomm, they are required to institute many practices to deliver their code in parts.  Isolating their patent and secret code, far away from the GPL Creative Commons code.  In fact, a company that is protecting their patents may need to division engineers, split distribution code, etc.   Even though, the customer ends up needing all the code to make it work.
+For a company like Qualcomm, they are required to institute many practices to deliver their code in parts.  Isolating their patent and secret code, far away from the GPL Creative Commons code.  In fact, a company that is protecting their patents may need to division engineers, split distribution code, etc.   Even though, the customer of the derivative work is required to put the code back together again to make it work.
 
 
 ### Legal and Ethically
