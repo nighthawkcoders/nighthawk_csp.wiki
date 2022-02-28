@@ -22,7 +22,7 @@ This may sound like a simple problem, but think about the **Students of Today**,
 This license in friendly to someone like Qualcomm!  They simply need to give credit, but do not need to share usage.  For this type of license, you will see a README with a EULA (End User License Agreement) section that discloses all Creative Commons works.
 
 ### Open Source GPL License
-This license requires that you share ALL source code associated with the GPBL.  
+This license requires that you share ALL source code associated with the GPL.  
 
 For a company like Qualcomm, they are required to institute many practices to deliver their code in parts.  Isolating their patent and secret code, far away from the GPL Creative Commons code.  In fact, a company that is protecting their patents may need to division engineers, split distribution code, etc.   Even though, the customer ends up needing all the code to make it work.
 
