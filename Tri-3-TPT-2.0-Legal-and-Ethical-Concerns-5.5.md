@@ -4,7 +4,7 @@ Free Software Licensing is the primary topic of this section.
 ### Cost of Free
 In my most recent years in industry, there were many Lawyers making a profession on Patents and how they can be impacted on General Public Licensing (GPL).  
 
-Qualcomm makes its **money on patents**, if you use GPL software you could be voiding your write to charge for patents.  **Open Source** by nature, specifically GPL, says any derivative work is free.   Qualcomm wants all derivative work to **require a royalty payment**.
+Qualcomm makes its **money on patents**, if you use GPL software you could be voiding your writes to charge for software and patents.  **Open Source** by nature, specifically GPL, says any derivative work is free and code should be shared.   Qualcomm wants all derivative work to **require a royalty payment** payment, also anyone who uses the idea/patent pays royalty.
 
 <img src="https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/blackduck.png" height="400">
 
