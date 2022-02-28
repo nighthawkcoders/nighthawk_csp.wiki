@@ -28,12 +28,12 @@ For a company like Qualcomm, they are required to institute many practices to de
 
 
 ### Legal and Ethically
-We need to comply with the terms of licenses.
+We need to comply with the terms of licenses.  We need to cite sources.  (I am particularly bad with internet pictures. However, in the picture of the Black Duck above I am actually advertising the Company).
 
-As consumers, we have become aware that Music and Movie companies own content.  These companies build DRM (Digital Rights Management) software to protect, play, and/or distribute content.
+As consumers, we have become aware that Music and Movie companies own content.  These companies build DRM (Digital Rights Management) software to protect, play, and/or distribute content.  Most of us buy subscriptions to services.  However, some figure out ways to bypass systems and allow download.  Often we will see these sites disappear, as they are illegal.
 
-In software, it can be more complicated to understand all the Creative Commons licenses and its impact to ideas and businesses.   Mostly, if we use things in class, there is no problem as it is educational use.   Creative Commons has created amazing innovation as we are able to do so much for free.  However, Companies are required to figure out techniques and business models in order to use Open Source.  Long ago, I remember being amazed that Red Hat was not selling Linux, they were giving away the software.   However, as an early pioneer in Linux distributions, they were establishing business model around buying their support agreement.  Many, many vendors have joined in after Red Hat in building distribution and establish unique business models.
+In software, it can be more complicated to understand all the Creative Commons licenses and its impact to our own ideas and businesses.   Mostly, if we use things in class, there is no problem with Open Source as it is considered educational use.   Creative Commons software has enabled amazing innovation as we are able to do so much for free, as we have done in this class.  However, Individuals and Companies are required to figure out techniques and business models in order to use Open Source software according to terms of license.  
 
-Creative Commons, Open Source are free terminologies!  However, businesses will not last without income.  And today, businesses won't last without their engineers pulling Open Source software.
+Long ago, I remember being amazed that Red Hat was not selling its Linux distribution, they were giving away the software.  They had to as the terms of the license were GPL.   However, as an early pioneers in Linux distributions, they established a business model around buying their support agreement.  They rose in fortune, became a public company, and had an amazing Initial Public Offering (IPO).  Many, many vendors have followed the Red Hat model in building free distributions and establish unique business models.  Qualcomm figured out how to mix Patent and GPL businesses and have flourished since abandoning all proprietary, to include Android in its very complicated business model.
 
-
+Creative Commons, Open Source are free terminologies!  However, businesses will not last without income.  And today, businesses won't last without engineers pulling Open Source software.
