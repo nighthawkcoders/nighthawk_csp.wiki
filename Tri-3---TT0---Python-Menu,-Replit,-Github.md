@@ -1,11 +1,13 @@
 TT0 Python Menu, Replit, GitHub
 
+## [Python Menu](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/hacks/printmenu.py)   
+
+
 ### Exception Handling - Python Try-Except-Finally
 When an error occurs, or exception as we call it, Python will normally stop and generate an error message.
 These exceptions can be handled using the try statement:
 ![Exceptions](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/Py-try-finally.jpg)
 
-## [Python Menu](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/hacks/printmenu.py)   
 
 **Note: All your code should be on replit for easy view. You must have version control connected and have history showing individual work. This is MANDATORY.  
 ![Replit](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/Replit-GitHubRepo.jpg)
