@@ -76,5 +76,6 @@ However, when written correctly recursion can be a very efficient and mathematic
 ![recursion](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/recursion_fibonacci.jpg)  
 
 ## Challenges:
-Build your own list(length > 3) with similar properties as the example above and print values from the lists in three different ways
+* Build your own list(length > 3) with similar properties as the example above and print values from the lists in three different ways  
+* Write a recursive program to print factorial of a given positive number
 
