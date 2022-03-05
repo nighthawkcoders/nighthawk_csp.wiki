@@ -73,8 +73,8 @@ if __name__=='__main__':
 ```
 
 ### Exception Handling - Python Try-Except-Finally
-When an error occurs, or exception as we call it, Python will normally stop and generate an error message.
-These exceptions can be handled using the try statement:
+When an error occurs, or "**except**"ion as we call it, Python will normally stop and generate an error message.  
+These exceptions can be handled using the try statement:  
 ![Exceptions](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/Py-try-finally.jpg)
 
 
