@@ -240,7 +240,6 @@ You will need to checkout on Python on several concepts like
  * D. More...
 
 You can substitute checkouts, if you follow guidelines with your own ORIGINAL code, we will need to verify ORIGINALITY    
-Project Focus: Animated Monkey Jumpers - Build a class diagram on a monkey as an object versus two-dimensional array  
 
 ##  
 ### Moving these concepts into MVC is considered 'A' work by Mr. Mortensen.  Such students will be amazing candidates for CSA.   
