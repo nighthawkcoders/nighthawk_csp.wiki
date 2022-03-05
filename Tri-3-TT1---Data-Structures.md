@@ -30,11 +30,22 @@ InfoDb.append({
                "Owns_Cars":["2015 Fusion","2011 Ranger","2003 Excursion","1997 F-350", "1969 Cadillac"]  
               })  
 
+InfoDb.append({  
+               "FirstName": "Sunny",  
+               "LastName": "Naidu",  
+               "DOB": "August 2",  
+               "Residence": "San Diego",  
+               "Email": "snaidu@powayusd.com",  
+               "Owns_Cars":["A","B","C"]  
+              })  
+
 How do we print car B from the Owns_Cars list  
 x = InfoDb[0]["Owns_Cars"][1] # Gives "2011 Ranger"
 
 There is also a method called get() on the Dictionary(InfoDb[0]) that will give you the same result:  
 x = InfoDb[0].get("Owns_Cars")[1]
+
+Hack: Build your own list with similar properties.  Exchange lists with your study partner.  Have at least three lists.
 
 ## Iteration:  
 ### Python Loops:    
