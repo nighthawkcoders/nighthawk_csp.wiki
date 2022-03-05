@@ -241,7 +241,7 @@ You will need to checkout on Python on several concepts like
       More...
 
 ## Challenges  
-* Build you own menu and sub-menu with files and functions (like stringy and patterns), you can hook up your former challenges.
+* Build your own menu and sub-menu with files and functions (like stringy and patterns), you can hook up your former challenges.
 * For patterns, build a Christmas tree with *s or a pattern of your choice
 <img width="147" alt="image" src="https://user-images.githubusercontent.com/88572244/156895395-6bbf72be-605f-4bca-a376-b9ee985b5786.png">
 
