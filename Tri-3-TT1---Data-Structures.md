@@ -50,7 +50,7 @@ x = InfoDb[0].get("Owns_Cars")[1]
 
 Here is a function designed to print content from InfoDB
 ```python
-# given and index this will print InfoDb content
+# given an index this will print InfoDb content
 def print_data(n):
     print(InfoDb[n]["FirstName"], InfoDb[n]["LastName"])  # using comma puts space between values
     print("\t", "Cars: ", end="")  # \t is a tab indent, end="" make sure no return occurs
@@ -73,19 +73,37 @@ The range() Function:
 To **loop through a set of code a specified number of times**, we can use the range() function,  
 The range() function returns a sequence of numbers, starting from 0 by default, and increments by 1 (by default), and ends at a specified number.  
      
-<img width="245" alt="image" src="https://user-images.githubusercontent.com/88572244/156896443-11eda617-9a22-4153-bd0e-ca6f0a124b4d.png">
-
+```python
+# for loop iterates on length of InfoDb
+def for_loop():
+    for n in range(len(InfoDb)):
+        print_data(n)
+```
 ### While Loop:  
 With the while loop we can execute a set of statements as long as a condition is true or false.  
 
-<img width="250" alt="image" src="https://user-images.githubusercontent.com/88572244/156896747-4c886afd-fdd4-4a40-804d-b91bdb1d8abd.png">  
+```python
+# while loop contains an initial n and an index incrementing statement (n += 1)
+def while_loop(n):
+    while n < len(InfoDb):
+        print_data(n)
+        n += 1
+    return
+```
 
 ## Recursion:  
 Recursion means a defined function can call itself.  
 The developer should be very careful with recursion as it can be quite easy to slip into writing a function which never terminates, or one that uses excess amounts of memory or processor power. There must be a **termination/exit condition** that allows the function to exit without calling itself. This condition allows the recursion to stop - that is, without it the function would call itself over and over again, resulting in an error.
 However, when written correctly recursion can be a very efficient and mathematically-elegant approach to programming.
 
-![recursion](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/recursion_fibonacci.jpg)  
+```python
+# recursion simulates loop incrementing on each call (n + 1) until exit condition is met
+def recursive_loop(n):
+    if n < len(InfoDb):
+        print_data(n)
+        recursive_loop(n + 1)
+    return
+```
 
 ## Challenges:
 * Build your own list(length > 3) with similar properties as the example above and print values from the lists in three different ways  
