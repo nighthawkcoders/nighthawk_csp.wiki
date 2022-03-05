@@ -243,11 +243,10 @@ You will need to checkout on Python on several concepts like
 ## Menu Challenge 
 1. Build your own menu and sub-menu
 2. Add swap and keypad from Tri 2 Week 10, to your project and menu.  
-3. Add below to get ready for animations.
-4. For additional challenge and review, build a Christmas tree with *s or a pattern of your choice
+3. For additional challenge and review, build a Christmas tree with *s or a pattern of your choice
 <img width="147" alt="image" src="https://user-images.githubusercontent.com/88572244/156895395-6bbf72be-605f-4bca-a376-b9ee985b5786.png">
-* More Patterns:  
-Here's an example of a ship pattern. Implement it in your project and make your own pattern following the example.  
+4. Add two items below to get ready for animations
+* Here's an example of a ship pattern. Implement it in your project and make your own pattern following the example.  
 
 ```
 import time
@@ -486,7 +485,7 @@ os.system("clr")
 
 ```  
 
-The following, you will agree, is a more efficient way of using functions to achieve the same results as above.  
+* The following, hopefully you will agree, is a more efficient way of using functions to achieve the same results as above.  
 
 ```
 import time
