@@ -50,11 +50,7 @@ x = InfoDb[0].get("Owns_Cars")[1]
 ## Iteration:  
 ### Python Loops:    
 Python has two primitive loop commands:  
-* while loops, for loops  
-### While Loop:  
-With the while loop we can execute a set of statements as long as a condition is true or false.  
-Note: The else is for the "while statement" and not the "if statement"  
-
+* for loops, while loops  
 
 ### For loops:     
 Python For Loops  
@@ -64,9 +60,11 @@ With the for loop we can execute a set of statements, once for each item in a li
 The range() Function:  
 To **loop through a set of code a specified number of times**, we can use the range() function,  
 The range() function returns a sequence of numbers, starting from 0 by default, and increments by 1 (by default), and ends at a specified number.  
-Note: The else is for the "for statement" and not the "if statement"  
      
 <img width="245" alt="image" src="https://user-images.githubusercontent.com/88572244/156896443-11eda617-9a22-4153-bd0e-ca6f0a124b4d.png">
+
+### While Loop:  
+With the while loop we can execute a set of statements as long as a condition is true or false.  
 
 
 ## Recursion:  
