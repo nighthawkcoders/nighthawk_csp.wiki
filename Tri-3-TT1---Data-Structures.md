@@ -66,6 +66,7 @@ The range() function returns a sequence of numbers, starting from 0 by default, 
 ### While Loop:  
 With the while loop we can execute a set of statements as long as a condition is true or false.  
 
+<img width="250" alt="image" src="https://user-images.githubusercontent.com/88572244/156896747-4c886afd-fdd4-4a40-804d-b91bdb1d8abd.png">  
 
 ## Recursion:  
 Recursion means a defined function can call itself.  
