@@ -42,7 +42,7 @@ Python has two primitive loop commands:
 * while loops, for loops  
 ### While Loop:  
 With the while loop we can execute a set of statements as long as a condition is true or false.  
-Note: The else is for the while statement and not if statement   
+Note: The else is for the "while statement" and not the "if statement"  
 
 ![while](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/py-while-loop.jpg)
 
@@ -54,7 +54,7 @@ With the for loop we can execute a set of statements, once for each item in a li
 The range() Function:  
 To **loop through a set of code a specified number of times**, we can use the range() function,  
 The range() function returns a sequence of numbers, starting from 0 by default, and increments by 1 (by default), and ends at a specified number.  
-Note: The else is for the for statement and not if statement   
+Note: The else is for the "for statement" and not the "if statement"     
 
 ![for](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/py-for-loop.jpg)
 
