@@ -31,7 +31,7 @@ InfoDb.append({
               })  
 
 How do we print car B from the Owns_Cars list  
-x = InfoDb[0]["Owns_Cars"][1] # Gives "Ranger"
+x = InfoDb[0]["Owns_Cars"][1] # Gives "2011 Ranger"
 
 There is also a method called get() on the Dictionary(InfoDb[0]) that will give you the same result:  
 x = InfoDb[0].get("Owns_Cars")[1]
