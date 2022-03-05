@@ -535,6 +535,6 @@ def ship():
 ```
  
 ##  
-** Moving these concepts into MVC is considered 'A' work by Mr. Mortensen.  Such students will be amazing candidates for CSA.   **
+**Moving these concepts into MVC is considered 'A' work by Mr. Mortensen.  Such students will be amazing candidates for CSA.**
 
 
