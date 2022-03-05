@@ -235,9 +235,10 @@ Many of the following concepts should be in your final Create Task
   
 You will need to checkout on Python on several concepts like  
  * A. Variable assignments
- * B. Loops and zero based counting  * Note: Loopy (Imperative Programming Style)    
+ * B. Loops and zero based counting     
  * C. Dictionaries, Lists, Two-dimensional (2D) lists(arrays)
- * D. More...
+ * D. Python Classes  
+      More...
 
 ## Challenges  
 * Build you own menu and sub-menu with files and functions (like stringy and patterns), you can hook up your former challenges.
