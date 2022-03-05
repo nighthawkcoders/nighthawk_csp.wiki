@@ -18,7 +18,7 @@ Dictionaries:
 The values in dictionary items can be of any data type:
 String, int, boolean, and list data types:
 
-LIST:
+## List with embedded Dictionary, very similar to all the JSON work we have done 
 
 ```python   
 InfoDb = []
@@ -41,6 +41,8 @@ InfoDb.append({
                "Owns_Cars":["A","B","C"]  
               })  
 ```
+
+## Accessing and Printing Data
 
 How do we print car B from the Owns_Cars list  
 x = InfoDb[0]["Owns_Cars"][1] # Gives "2011 Ranger"
@@ -104,6 +106,8 @@ def recursive_loop(n):
         recursive_loop(n + 1)
     return
 ```
+
+## Tester:  
 
 When building terminal or backend code you should always build a 
 
