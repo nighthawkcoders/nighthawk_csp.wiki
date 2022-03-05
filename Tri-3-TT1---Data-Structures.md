@@ -105,7 +105,7 @@ def recursive_loop(n):
     if n < len(InfoDb):
         print_data(n)
         recursive_loop(n + 1)
-    return
+    return # exit condition
 ```
 
 ## Tester:  
