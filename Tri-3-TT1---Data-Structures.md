@@ -27,7 +27,7 @@ InfoDb.append({
                "DOB": "October 21",  
                "Residence": "San Diego",  
                "Email": "jmortensen@powayusd.com",  
-               "Owns_Cars":["Fusion","Ranger","Excursion","F-350", "Cadillac"]  
+               "Owns_Cars":["2015 Fusion","2011 Ranger","2003 Excursion","1997 F-350", "1969 Cadillac"]  
               })  
 
 How do we print car B from the Owns_Cars list  
