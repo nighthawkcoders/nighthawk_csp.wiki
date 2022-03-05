@@ -237,6 +237,7 @@ You will need to checkout on Python on several concepts like
  * A. Variable assignments
  * B. Loops and zero based counting  * Note: Loopy (Imperative Programming Style)    
  * C. Dictionaries, Lists, Two-dimensional (2D) lists(arrays)
+ * D. More...
 
 You can substitute checkouts, if you follow guidelines with your own ORIGINAL code, we will need to verify ORIGINALITY    
 Project Focus: Animated Monkey Jumpers - Build a class diagram on a monkey as an object versus two-dimensional array  
