@@ -119,6 +119,7 @@ if __name__ == "__main__":
 ``` 
 
 ## Challenges:
-* Build your own list(length > 3) with similar properties as the example above and print values from the lists in three different ways  
-* Write a recursive program to print factorial of a given positive number
+* Build your own list(length > 3) with unique properties.   
+* Print values from the lists using three different ways: for, while, recursion
+* Write a new recursive program to perform fibonacci or factorial
 
