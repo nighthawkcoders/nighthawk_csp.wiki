@@ -1,7 +1,7 @@
 # Safe Computing
 
 ### Personal Identifiable Information (PII)
-As we create Web Site and post information we are adding to Searchable PII.  However, there is a dichotomy as a site **like LinedIn is a place where we want to be know for our accomplishments.  But beware, the person that looks at your LinkedIn will, **most likely**, look at things like Instagram or Facebook.  
+As we create Web Site and post information we are adding to Searchable PII.  However, there is a dichotomy as a site **like LinkedIn is a place where we want to be know for our accomplishments.  But beware, the person that looks at your LinkedIn will, **most likely**, look at things like Instagram or Facebook.  
 
 ### PII considerations
 
