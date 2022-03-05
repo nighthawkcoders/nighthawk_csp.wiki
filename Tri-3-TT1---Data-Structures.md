@@ -105,6 +105,19 @@ def recursive_loop(n):
     return
 ```
 
+When building terminal or backend code you should always build a 
+
+```python
+# this is test driver or code that plays when executed directly, versus import which will not run these statements
+if __name__ == "__main__":
+    print("For loop")
+    for_loop()
+    print("While loop")
+    while_loop(0)  # requires initial index to start while
+    print("Recursive loop")
+    recursive_loop(0)  # requires initial index to start recursion
+``` 
+
 ## Challenges:
 * Build your own list(length > 3) with similar properties as the example above and print values from the lists in three different ways  
 * Write a recursive program to print factorial of a given positive number
