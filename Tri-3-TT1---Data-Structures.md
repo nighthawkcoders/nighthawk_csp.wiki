@@ -18,7 +18,8 @@ Dictionaries:
 The values in dictionary items can be of any data type:
 String, int, boolean, and list data types:
 
-LIST:   
+LIST:
+'''python   
 InfoDb = []
 List with dictionary records placed in a list  
 InfoDb.append({  
@@ -38,6 +39,7 @@ InfoDb.append({
                "Email": "snaidu@powayusd.com",  
                "Owns_Cars":["A","B","C"]  
               })  
+```
 
 How do we print car B from the Owns_Cars list  
 x = InfoDb[0]["Owns_Cars"][1] # Gives "2011 Ranger"
