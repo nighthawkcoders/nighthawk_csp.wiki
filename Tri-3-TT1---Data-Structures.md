@@ -22,7 +22,7 @@ LIST:
 
 ```python   
 InfoDb = []
-List with dictionary records placed in a list  
+# List with dictionary records placed in a list  
 InfoDb.append({  
                "FirstName": "John",  
                "LastName": "Mortensen",  
