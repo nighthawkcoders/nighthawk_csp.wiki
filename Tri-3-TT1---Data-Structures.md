@@ -19,7 +19,8 @@ The values in dictionary items can be of any data type:
 String, int, boolean, and list data types:
 
 LIST:
-'''python   
+
+```python   
 InfoDb = []
 List with dictionary records placed in a list  
 InfoDb.append({  
