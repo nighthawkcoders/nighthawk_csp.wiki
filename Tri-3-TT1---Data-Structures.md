@@ -18,7 +18,8 @@ Dictionaries:
 The values in dictionary items can be of any data type:
 String, int, boolean, and list data types:
 
-## List with embedded Dictionary, very similar to all the JSON work we have done 
+## List Elements with embedded Dictionary
+Very similar to all the JSON work we have done 
 
 ```python   
 InfoDb = []
