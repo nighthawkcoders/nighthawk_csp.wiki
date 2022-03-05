@@ -74,4 +74,6 @@ Recursion means a defined function can call itself.
 The developer should be very careful with recursion as it can be quite easy to slip into writing a function which never terminates, or one that uses excess amounts of memory or processor power. There must be a **termination/exit condition** that allows the function to exit without calling itself. This condition allows the recursion to stop - that is, without it the function would call itself over and over again, resulting in an error.
 However, when written correctly recursion can be a very efficient and mathematically-elegant approach to programming.
 
-![recursion](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/recursion_fibonacci.jpg)
+![recursion](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/recursion_fibonacci.jpg)  
+
+## Challenges:
