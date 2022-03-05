@@ -48,7 +48,16 @@ x = InfoDb[0]["Owns_Cars"][1] # Gives "2011 Ranger"
 There is also a method called get() on the Dictionary(InfoDb[0]) that will give you the same result:  
 x = InfoDb[0].get("Owns_Cars")[1]
 
-**Hack**: Build your own list with similar properties.  Exchange lists with your study partner.  Have at least three rows in list.
+Here is a function designed to print content from InfoDB
+```python
+# given and index this will print InfoDb content
+def print_data(n):
+    print(InfoDb[n]["FirstName"], InfoDb[n]["LastName"])  # using comma puts space between values
+    print("\t", "Cars: ", end="")  # \t is a tab indent, end="" make sure no return occurs
+    print(", ".join(InfoDb[n]["Owns_Cars"]))  # join allows printing a string list with separator
+    print()
+```
+
 
 ## Iteration:  
 ### Python Loops:    
