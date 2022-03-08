@@ -24,3 +24,8 @@
 * How does someone that is empowered help someone that is not empowered?
 * Is paper or red tape blocking digital empowerment?  Are there such barriers at Del Norte?  Elsewhere?
 <img src="https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/digitaldivide2.png" height="400">
+
+## GitHub pages action
+1. Describe a Digital Divide you have observed
+1. Describe Digital Divide in Del Norte HS, how would you overcome it?  
+
