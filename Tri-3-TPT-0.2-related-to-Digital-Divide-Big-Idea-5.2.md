@@ -19,13 +19,10 @@
 * In our classroom, internet blockers at router and lack of admin password can make school computer less productive than personally owned computer.
 * Education is often concerned about cyberbullying, sexting, or student privacy.  What do you think of investments being made in protection versus investments being made in technology education?  Are digital fears expanding digital divide?
 
-### Digital Empowerment
+### GitHub pages action -- Digital Empowerment
 * How does someone empower themself in a digital world?
-* How does someone that is empowered help someone that is not empowered?
+* How does someone that is empowered help someone that is not empowered?  Describe something you could do at Del Norte HS.
 * Is paper or red tape blocking digital empowerment?  Are there such barriers at Del Norte?  Elsewhere?
 <img src="https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/digitaldivide2.png" height="400">
 
-## GitHub pages action
-1. Describe a Digital Divide you have observed
-1. Describe Digital Divide in Del Norte HS, how would you overcome it?  
 
