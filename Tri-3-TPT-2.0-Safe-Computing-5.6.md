@@ -25,7 +25,7 @@ As we create Web Site and post information we are adding to Searchable PII.  How
 * Virus or Malware are opposite of Increasing Security
 * Phishing is a way to get a Virus on your machine, or a way to get you to input PII
 
-## GitHub Pages requirement
+## GitHub Pages actions:
 1. Describe PII you have seen on project in CompSci Principles.   
 1. What are your feelings about PII and your exposure?
 1. Describe good and bad passwords?  What is another step that is used to assist in authentication.
