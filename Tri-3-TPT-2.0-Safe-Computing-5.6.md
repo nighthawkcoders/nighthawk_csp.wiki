@@ -17,11 +17,13 @@ As we create Web Site and post information we are adding to Searchable PII.  How
 ### Factors to Increase Security of System (**recommend** Watch 5.6 Video 2)
 * Most of my financials or critical system use **Multi Factor authentication**
 * Biometrics is something that is used secure systems, fingerprints or facial recognition
-* Virus or Malware are opposite of Increasing Security
 * Symmetric encryption is a type of encryption where only one key (a secret key) is used to both encrypt and decrypt electronic information.
 * Asymmetric cryptography, also known as public-key cryptography, is a process that uses a pair of related keys -- one public key and one private key -- to encrypt and decrypt a message and protect it from unauthorized access or use.
 * SSL Uses both Asymmetric and Symmetric Encryption
 
+### Nefarious Uses of Internet
+* Virus or Malware are opposite of Increasing Security
+* Phishing is a way to get a Virus on your machine, or a way to get you to input PII
 
 ## GitHub Pages requirement
 1. Describe PII you have seen on project in CompSci Principles.   
@@ -29,3 +31,4 @@ As we create Web Site and post information we are adding to Searchable PII.  How
 1. Describe good and bad passwords?  What is another step that is used to assist in authentication.
 1. Try to describe Symmetric and Asymmetric encryption.  
 1. Provide and example of encryption we used in deployment.
+1. Describe a phishing scheme you have learned about the hard way.  Describe some other phishing techniques.
