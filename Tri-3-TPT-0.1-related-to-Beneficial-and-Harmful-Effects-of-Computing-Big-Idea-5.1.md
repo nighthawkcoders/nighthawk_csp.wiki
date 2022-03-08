@@ -11,6 +11,7 @@
 <img src="https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/flowchart.png" height="400">
 
 ## GitHub pages action
-1. Come up with three Beneficial and corresponding Harmful Effects of Computing solution
+1. Come up with three of your own Beneficial and corresponding Harmful Effects of Computing
+1. Talk about dopamine issues above.  Real?  Parent conspiracy?  Anything that is impacting your personal study and success in High Schole?
 
 
