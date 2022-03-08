@@ -14,6 +14,18 @@ As we create Web Site and post information we are adding to Searchable PII.  How
 * Malware is often sent in attachments to things in email.  Often they request you to click on an attachment and it starts the process of adding a virus to your computer.
 * Phishing is where unknown sources try to entice you into a response, like click here and receive $500.  Often such systems impersonate someone like Amazon asking for login information.
 
+### Factors to Increase Security of System
+* Most of my financials or critical system use **Multi Factor authentication**
+* Biometrics is something that is used secure systems, fingerprints or facial recognition
+* Virus or Malware are opposite of Increasing Security
+* Symmetric encryption is a type of encryption where only one key (a secret key) is used to both encrypt and decrypt electronic information.
+* Asymmetric cryptography, also known as public-key cryptography, is a process that uses a pair of related keys -- one public key and one private key -- to encrypt and decrypt a message and protect it from unauthorized access or use.
+* SSL Uses both Asymmetric and Symmetric Encryption
+
+
 ## GitHub Pages requirement
 1. Describe PII you have seen on project in CompSci Principles.   
-1. What are your feelings about PII and your exposure?   
+1. What are your feelings about PII and your exposure?
+1. Describe good and bad passwords?  What is another step that is used to assist in authentication.
+1. Try to describe Symmetric and Asymmetric encryption.  
+1. Provide and example of encryption we used in deployment.
