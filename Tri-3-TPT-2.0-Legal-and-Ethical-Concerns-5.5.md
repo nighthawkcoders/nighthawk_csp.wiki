@@ -37,3 +37,7 @@ In software, it can be more complicated to understand all the Creative Commons l
 Long ago, I remember being amazed that Red Hat was not selling its Linux distribution, they were giving away the software.  They had to as the terms of the license were GPL.   However, as an early pioneers in Linux distributions, they established a business model around buying their support agreement.  They rose in fortune, became a public company, and had an amazing Initial Public Offering (IPO).  Many, many vendors have followed the Red Hat model in building free distributions and establish unique business models.  Qualcomm figured out how to mix Patent and GPL businesses and have flourished since abandoning all proprietary, to include Android in its very complicated business model.
 
 Creative Commons, Open Source are free terminologies!  However, businesses will not last without income.  And today, businesses won't last without engineers pulling Open Source software.
+
+## GitHub pages requirement
+1. When you create a GitHub repository it requests a license type.  Review the license types in relationship to this Tech Talk and make some notes in GitHub pages.
+1. Make a license for your personal and Team project.  Document license you picked and why.
