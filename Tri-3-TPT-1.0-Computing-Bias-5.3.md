@@ -11,7 +11,7 @@ As programmers, you now have the possibility of creating algorithms.  It has bee
 * Amazon, Alexa Google, Apple Siri original had flaws in detecting accents or young voices, was this purposeful?  Is it harmful?  Should it be corrected?  Is it good business?
 * Netflix, do their algorithm purposely bias certain content to certain watchers?  Is it harmful?  Is it good business?
 
-### Break out into Discussion Groups of 2 or 3
+### GitHub Pages Challenge.  Break out into Study Groups of 2 or 3
 * Watch the video... [HP computers are racist](https://www.youtube.com/watch?v=t4DT3tQqgRM)
 * Come up with some thoughts on the video and be ready to discuss them as I call on you.  Here are some ideas...
     * Does the owner of the computer think this was intentional?
