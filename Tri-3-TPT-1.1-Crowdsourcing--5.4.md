@@ -12,3 +12,7 @@ The more you crowdsource, the more you reach beyond your own community, the more
 ### Obtaining Data via Crowdsourcing
 * We have all experienced Crowdsourcing by using external data through API's, namely RapidAPI.  This data has influenced how we code and shown possibilities in obtaining and analyzing data.
 * Additionally, we have all participated in code Crowdsourcing by using GitHub.  Many of you have forked from the Teacher repository, or exchanged code with fellow students.  Not only can we analyze GitHub code, but we can obtain profiles and history about the persons coding history.  The Teacher presenting these videos recommends Kaggle for code and science exploration.  Then of course, once we have an idea what to "Learn", the avenue of crowdsource youtube or google searched articles make the word our Teacher.  
+
+### GitHub pages activity
+* CompSci has 150 principles students.  Describe a crowdsource idea and how you might initiate it in our environment?  
+* What about Del Norte crowdsourcing?  Could your final project be better with crowdsourcing?
