@@ -13,3 +13,7 @@ As we create Web Site and post information we are adding to Searchable PII.  How
 * Multi-factor authentication often requires you to enter a code that has been texted or emailed to you.   Other types of authentication are biometrics (finger print or facial recognition).
 * Malware is often sent in attachments to things in email.  Often they request you to click on an attachment and it starts the process of adding a virus to your computer.
 * Phishing is where unknown sources try to entice you into a response, like click here and receive $500.  Often such systems impersonate someone like Amazon asking for login information.
+
+## GitHub Pages requirement
+1. Describe PII you have seen on project in CompSci Principles.   
+1. What are your feelings about PII and your exposure?   
