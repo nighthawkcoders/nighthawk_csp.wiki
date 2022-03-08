@@ -14,7 +14,7 @@ As we create Web Site and post information we are adding to Searchable PII.  How
 * Malware is often sent in attachments to things in email.  Often they request you to click on an attachment and it starts the process of adding a virus to your computer.
 * Phishing is where unknown sources try to entice you into a response, like click here and receive $500.  Often such systems impersonate someone like Amazon asking for login information.
 
-### Factors to Increase Security of System
+### Factors to Increase Security of System (**recommend** Watch 5.6 Video 2)
 * Most of my financials or critical system use **Multi Factor authentication**
 * Biometrics is something that is used secure systems, fingerprints or facial recognition
 * Virus or Malware are opposite of Increasing Security
