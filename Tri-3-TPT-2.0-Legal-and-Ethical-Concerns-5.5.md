@@ -38,6 +38,6 @@ Long ago, I remember being amazed that Red Hat was not selling its Linux distrib
 
 Creative Commons, Open Source are free terminologies!  However, businesses will not last without income.  And today, businesses won't last without engineers pulling Open Source software.
 
-## GitHub pages requirement
+## GitHub pages actions:
 1. When you create a GitHub repository it requests a license type.  Review the license types in relationship to this Tech Talk and make some notes in GitHub pages.
 1. Make a license for your personal and Team project.  Document license you picked and why.
