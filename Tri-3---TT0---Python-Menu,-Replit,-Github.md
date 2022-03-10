@@ -85,9 +85,6 @@ Creating a Python menu with data structures and try/except statements - the lazy
 # menuy.py - function style menu
 # Imports typically listed at top
 # each import enables us to use logic that has been abstracted to other files and folders
-import patterns
-import stringy
-import listy
 import loopy
 import mathpy
 from mody import advy
@@ -135,23 +132,6 @@ def menuc():
     menu_list.append(["Patterns", patterns_submenuc])
     m = questy.Menu(title, menu_list)
     m.menu()  # method and data reside in object
-
-
-# def submenuc
-# using sub_menu list:
-# submenuc works similarly to menuc
-def submenuc():
-    title = "Class Submenu" + banner
-    m = questy.Menu(title, sub_menu)
-    m.menu()
-
-# def patterns_submenuc
-# using patterns_sub_menu list:
-# patterns_submenuc works similarly to menuc
-def patterns_submenuc():
-    title = "Class Submenu" + banner
-    m = questy.Menu(title, patterns_sub_menu)
-    m.menu()
 
 
 # def menu
@@ -223,7 +203,6 @@ def buildMenu(banner, options):
 
 if __name__ == "__main__":
     menu()
-    #menuc()
 
 ```
 
