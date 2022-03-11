@@ -124,16 +124,6 @@ patterns_sub_menu = [
 border = "=" * 25
 banner = f"\n{border}\nPlease Select An Option\n{border}"
 
-
-def menuc():
-    title = "Class Menu" + banner
-    menu_list = main_menu.copy()
-    menu_list.append(["Math", submenuc])
-    menu_list.append(["Patterns", patterns_submenuc])
-    m = questy.Menu(title, menu_list)
-    m.menu()  # method and data reside in object
-
-
 # def menu
 # using main_menu list:
 # 1. main menu and submenu reference are created [Prompts, Actions]
