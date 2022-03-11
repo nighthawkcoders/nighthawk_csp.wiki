@@ -88,7 +88,6 @@ Creating a Python menu with data structures and try/except statements - the lazy
 import loopy
 import mathpy
 import funcy
-import prefuncy
 import patterns
 
 
