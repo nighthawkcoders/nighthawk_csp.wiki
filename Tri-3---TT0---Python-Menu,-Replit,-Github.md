@@ -220,6 +220,7 @@ You will need to checkout on Python on several concepts like
 * Here's an example of a ship pattern. Implement it in your project and make your own pattern following the example.  
 
 ```
+#prefuncy.py
 import time
 import os
 
@@ -459,6 +460,8 @@ os.system("cls")
 * The following, hopefully you will agree, is a more efficient way of using functions to achieve the same results as above.  
 
 ```
+
+#funcy.py
 import time
 
 # terminal print commands
