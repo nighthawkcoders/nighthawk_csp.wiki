@@ -87,11 +87,8 @@ Creating a Python menu with data structures and try/except statements - the lazy
 # each import enables us to use logic that has been abstracted to other files and folders
 import loopy
 import mathpy
-from mody import advy
-# abstracted files in a folder (aka module)
-from mody import questy
-from wipy import funcy
-from wipy import prefuncy
+import funcy
+import prefuncy
 import patterns
 
 
@@ -116,7 +113,7 @@ sub_menu = [
 
 patterns_sub_menu = [
     ["Patterns", "patterns.py"],
-    ["PreFuncy", "wipy/prefuncy.py"],
+    ["PreFuncy", "prefuncy.py"],
     ["Funcy", funcy.ship],
 ]
 
