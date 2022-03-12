@@ -110,7 +110,7 @@ def recursive_loop(n):
 
 ## Tester:  
 
-When building terminal or backend code you should always build a 
+When building terminal or backend code you should always build a tester
 
 ```python
 # this is test driver or code that plays when executed directly, versus import which will not run these statements
