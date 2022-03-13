@@ -140,7 +140,7 @@ if __name__ == "__main__":
 ``` 
 
 ## Challenges:
-* Build your own list(length > 3) with unique properties.   
+* Build your own list(length > 3) with unique properties   
 * Print values from the lists using three different ways: for, while, recursion
-* Write a new recursive program to perform fibonacci or factorial
+* Write a recursive program to create a fibonacci sequence
 
