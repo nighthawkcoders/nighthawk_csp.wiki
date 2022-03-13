@@ -12,17 +12,20 @@ From synopsis.com, "Black Duck® software composition analysis (SCA) helps teams
 
 This may sound like a simple problem, but think about the **Students of Today**, often they are given an assignment and instead of developing their own algorithm they opt to copy something off the internet.   Well, don't think the **Workers of Today** are entirely different.  In summary, it is important to **know the type of software license you are copying**, it could impact billions of dollars in business.
 
-### Creative Commons
-* Not really a license, more of a path to a license.  A licensor needs to determine the path to choosing a license.  This may result in asking...
-1. Do I want to allow commercial use or not?
+### [License Communities](https://choosealicense.com/community/), License Types [Guide](https://choosealicense.com/)
+* Adding and selecting a license [GitHub instructions](https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/adding-a-license-to-a-repository).  An author, a licensor, needs to determine a license.  This may result in asking...
+1. Do I want to waive default copyright in reuse?
 2. Do I want to allow derivative works or not?
-3. Do I want to require all code to be shared?
+3. Do I want to require all derivative code to be shared?
 
-### Open Source MIT License
-This license in friendly to someone like Qualcomm!  They simply need to give credit, but do not need to share usage.  For this type of license, you will see a README with a EULA (End User License Agreement) section that discloses all Creative Commons works.
+#### Creative Commons Zero v1.0 Universal
+The Creative Commons CC0 Public Domain Dedication waives copyright interest in a work you've created and dedicates it to the world-wide public domain.
 
-### Open Source GPL License
-This license requires that you share ALL source code associated with the GPL.  
+#### Open Source [MIT License](https://choosealicense.com/licenses/mit/)
+This license in friendly to someone like Qualcomm!  This allows using code freely and making and distributing **closed source versions**.
+
+#### Open Source GPL License
+The GNU GPLv3 also lets people do almost anything they want with your project, **except** distributing closed source versions.
 
 For a company like Qualcomm, they are required to institute many practices to deliver their code in parts.  Isolating their patent and secret code, far away from the GPL Creative Commons code.  In fact, a company that is protecting their patents may need to division engineers, split distribution code, etc.   Even though, the customer of the derivative work is required to put the code back together again to make it work.
 
