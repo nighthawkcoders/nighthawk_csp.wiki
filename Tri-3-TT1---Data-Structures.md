@@ -23,7 +23,7 @@ Very similar to all the JSON work we have done
 
 ```python   
 
-* Hack 1: InfoDB lists.  Build your own/personalized InfoDb with a list length > 3,  create list within a list as illustrated with Owns_Cars
+# Hack 1: InfoDB lists.  Build your own/personalized InfoDb with a list length > 3,  create list within a list as illustrated with Owns_Cars
 
 InfoDb = []
 # List with dictionary records placed in a list  
