@@ -22,6 +22,9 @@ String, int, boolean, and list data types:
 Very similar to all the JSON work we have done 
 
 ```python   
+
+* Hack 1: InfoDB lists.  Build your own/personalized InfoDb with a list length > 3,  create list within a list as illustrated with Owns_Cars
+
 InfoDb = []
 # List with dictionary records placed in a list  
 InfoDb.append({  
@@ -60,6 +63,10 @@ def print_data(n):
     print(", ".join(InfoDb[n]["Owns_Cars"]))  # join allows printing a string list with separator
     print()
 
+# Hack 2: InfoDB loops. Print values from the lists using three different ways: for, while, recursion
+## hack 2a: def for_loop()
+## hack 2b: def while_loop(0)
+## hack 2c : def recursive_loop(0)
 
 def tester():
     print("For loop")
@@ -137,10 +144,12 @@ def tester():
         print("Sorry, factorial does not exist for negative numbers")
     else:
         print("The factorial of", num, "is", recur_factorial(num))
+
+# Hack 3: Fibonacci.  Write a recursive program to create a fibonacci sequence including error handling for invalid input
 ``` 
 
-## Challenges:
-* Build your own list(length > 3) with unique properties   
-* Print values from the lists using three different ways: for, while, recursion
-* Write a recursive program to create a fibonacci sequence including error handling for invalid input
 
+## Challenges:
+* See hack 1 above, InfoDB lists
+* See hack 2 above, InfoDB loops
+* See hack 3 above, Fibonacci
