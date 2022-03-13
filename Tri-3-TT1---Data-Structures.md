@@ -59,6 +59,15 @@ def print_data(n):
     print("\t", "Cars: ", end="")  # \t is a tab indent, end="" make sure no return occurs
     print(", ".join(InfoDb[n]["Owns_Cars"]))  # join allows printing a string list with separator
     print()
+
+
+def driver():
+    print("For loop")
+    for_loop()
+    print("While loop")
+    while_loop(0)  # requires initial index to start while
+    print("Recursive loop")
+    recursive_loop(0)  # requires initial index to start recursion
 ```
 
 
