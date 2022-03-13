@@ -61,7 +61,7 @@ def print_data(n):
     print()
 
 
-def driver():
+def tester():
     print("For loop")
     for_loop()
     print("While loop")
@@ -130,13 +130,13 @@ When building terminal or backend code you should always build a tester
 
 ```python
 # this is test driver or code that plays when executed directly, versus import which will not run these statements
-if __name__ == "__main__":
-    print("For loop")
-    for_loop()
-    print("While loop")
-    while_loop(0)  # requires initial index to start while
-    print("Recursive loop")
-    recursive_loop(0)  # requires initial index to start recursion
+def tester():
+    num = int(input("Enter a number for factorial: "))
+    # check if the number is negative
+    if num < 0:
+        print("Sorry, factorial does not exist for negative numbers")
+    else:
+        print("The factorial of", num, "is", recur_factorial(num))
 ``` 
 
 ## Challenges:
