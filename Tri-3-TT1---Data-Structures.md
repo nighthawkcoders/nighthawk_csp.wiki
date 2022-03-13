@@ -142,5 +142,5 @@ def tester():
 ## Challenges:
 * Build your own list(length > 3) with unique properties   
 * Print values from the lists using three different ways: for, while, recursion
-* Write a recursive program to create a fibonacci sequence
+* Write a recursive program to create a fibonacci sequence including error handling for invalid input
 
