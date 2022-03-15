@@ -6,7 +6,7 @@ The more you crowdsource, the more you reach beyond your own community, the more
 
 ### Evidence of Crowdsourcing
 * Wikipedia has a ton of information from crowdsourcing, see [Wikipedia definition on crowdsourcing](https://en.wikipedia.org/wiki/Crowdsourcing).  It can have inaccuracies, but when it does it often is corrected through a self-policing community.  Reviews and many authors have made this, according to many, better than "official" information.
-* Crypto currency and associated block chain.  All exchanges of money are validated at least 3-times by independent miners.  If there is a flaw in the independent calculations the process is checked and performed again.  Innovation of crypto crowdsourcing have impacting how governments think about currency.   Additionally, block chain algorithms are being considered for many other crowdsourcing most private data (ie medical records).
+* Crypto currency and associated block chain.  All exchanges of money are validated at least 3-times by independent miners.  If there is a flaw in the independent calculations the process is checked and performed again.  Innovation of crypto crowdsourcing has impacted how governments think about currency.   Additionally, block chain algorithms are being considered for many other crowdsourcing most private data (ie medical records).
 * COVID data, it is easy to recognize areas that are contributing and not contributing.   This data has impacted all our lives and decision we make on attending public events, flying on planes, or wearing masks.  The community of data and analysts will spawn many new ways of thinking about data that impacts lives.  
 
 ### Obtaining Data via Crowdsourcing
