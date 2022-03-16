@@ -145,7 +145,7 @@ def tester():
     else:
         print("The factorial of", num, "is", recur_factorial(num))
 
-# Hack 3: Fibonacci.  Write a recursive program to create a fibonacci sequence including error handling for invalid input
+# Hack 3: Fibonacci.  Write a recursive program to create a fibonacci sequence including error handling(with try/except) for invalid input
 ``` 
 
 
