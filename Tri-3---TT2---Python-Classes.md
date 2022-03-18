@@ -12,7 +12,7 @@ Use the __init__() function to assign values to object properties, or other oper
 Object Methods
 Objects can also contain methods. Methods in objects are functions that belong to the object.
 
-'''
+```
 
 class Person:  
   def __init__(self, name, age):  
@@ -25,4 +25,5 @@ class Person:
 p1 = Person("Adam", 36)  
 p1.sayHello()
 
-'''
+```
+
