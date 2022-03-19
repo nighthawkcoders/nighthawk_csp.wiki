@@ -184,4 +184,6 @@ class Menu(Prompts):
         Prompts.__init__(self, options)
         self.set_recurse(True)
         self.set_banner(banner)
-```
+```  
+
+## Challenges:
