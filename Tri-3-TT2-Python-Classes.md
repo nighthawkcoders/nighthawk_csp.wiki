@@ -41,7 +41,7 @@ Area of Green circle is:  314.0
 
 ```
 
-**## Class Menu  **   
+## **Class Menu  **  
 ```
 """
 questy.py - class style questions
