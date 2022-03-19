@@ -1,3 +1,4 @@
+
 Object-oriented programming (OOP) is a programming paradigm that allows you to package together data states and functionality to modify those data states, while keeping the details hidden away. As a result, code with OOP design is flexible, modular, and abstract.
 
 Python Classes/Objects  
@@ -5,7 +6,7 @@ Python is an object oriented programming language.
 Almost everything in Python is an object, with its properties and methods.  
 A Class is like an object constructor, or a "blueprint" for creating objects.  
 
-###  __init__() Function  
+###  __init__() Function - the constrcutor
 All classes have a function called __init__(), which is always executed when the class is being initiated.  
 Use the __init__() function to assign values to object properties, or other operations that are necessary to do when the object is being created.  
 
@@ -19,6 +20,7 @@ Objects can also contain methods. Methods in objects are functions that belong t
 ```
 
 class Circle:
+    # constructor
     def __init__(self, r, color):
         self.radius = r
         self.color = color
@@ -34,7 +36,12 @@ class Circle:
         # or  return 3.14 * self.Radius ** 2
 
 # make a new green circle object of circle class of radius 10.
-newCircleObject = Circle(10, "Green")
+# You call the constructor by the name of the _class_, even though its name inside the class definition is __init__.
+# Constructors do not return any value. A constructor is called one time per object, at the time it is created.
+# when you call the constructor,  you are asking for an "instance" of the class which is an object  
+
+newCircleObject = Circle(10, "Green")  
+
 print( "Area of " + newCircleObject.getColor() + " circle is: ",  newCircleObject.Area())  
 
 Area of Green circle is:  314.0
