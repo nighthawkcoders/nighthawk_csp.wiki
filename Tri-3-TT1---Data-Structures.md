@@ -152,4 +152,6 @@ def tester():
 ## Challenges:
 * See hack 1 above, InfoDB lists
 * See hack 2 above, InfoDB loops
-* See hack 3 above, Fibonacci
+* See hack 3 above, Fibonacci(For Fibonacci(n)  print complete list 0 - n  and not just the nth term)
+
+
