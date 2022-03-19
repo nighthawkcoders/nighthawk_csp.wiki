@@ -1,9 +1,9 @@
 Object-oriented programming (OOP) is a programming paradigm that allows you to package together data states and functionality to modify those data states, while keeping the details hidden away. As a result, code with OOP design is flexible, modular, and abstract.
 
-Python Classes/Objects
-Python is an object oriented programming language.
-Almost everything in Python is an object, with its properties and methods.
-A Class is like an object constructor, or a "blueprint" for creating objects.
+Python Classes/Objects  
+Python is an object oriented programming language.  
+Almost everything in Python is an object, with its properties and methods.  
+A Class is like an object constructor, or a "blueprint" for creating objects.  
 
 The __init__() Function
 All classes have a function called __init__(), which is always executed when the class is being initiated.
