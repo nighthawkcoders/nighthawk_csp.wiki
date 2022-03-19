@@ -33,7 +33,7 @@ class Circle:
         return 3.14 * self.radius * self.radius
         # or  return 3.14 * self.Radius ** 2
 
-
+# make a new green circle object of circle class of radius 10.
 newCircleObject = Circle(10, "Green")
 print( "Area of " + newCircleObject.getColor() + " circle is: ",  newCircleObject.Area())  
 
