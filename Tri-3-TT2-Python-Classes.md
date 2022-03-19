@@ -47,7 +47,7 @@ Area of Green circle is:  314.0
 
 ```
 
-## **Class Menu  **  
+## Class Menu
 ```
 """
 questy.py - class style questions
@@ -211,4 +211,4 @@ Object-oriented programming is ultimately about taking a huge problem and breaki
 ## Challenges:
 1. Make a student class and print name and grade
 2. Make your own menu using classes.
-3. Quiz 
+3. (Quiz)
