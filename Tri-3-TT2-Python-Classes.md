@@ -12,18 +12,31 @@ Use the __init__() function to assign values to object properties, or other oper
 ### Object Methods   
 Objects can also contain methods. Methods in objects are functions that belong to the object.  
 
+<img width="536" alt="image" src="https://user-images.githubusercontent.com/88572244/159127119-c96684d5-19de-4c63-87ce-3c8fde7ef6a2.png">
+
+
+
 ```
 
-class Person:  
-  def __init__(self, name, age):  
-    self.name = name  
-    self.age = age  
+class Circle:
+    def __init__(self, r, color):
+        self.radius = r
+        self.color = color
 
-  def sayHello(self):   
-    print("Hello my name is " + self.name)  
+    def getRadius(self):
+        return self.radius
 
-p1 = Person("Adam", 36)  
-p1.sayHello()
+    def getColor(self):
+        return self.color
+
+    def Area(self):
+        return 3.14 * self.radius * self.radius
+        # or  return 3.14 * self.Radius ** 2
+
+newCircle = Circle(10, "Green")
+print( "Area of " + newCircle.getColor() + " circle is: ",  newCircle.Area())  
+
+Area of Green circle is:  314.0
 
 ```
 
