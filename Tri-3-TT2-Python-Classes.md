@@ -47,6 +47,38 @@ Area of Green circle is:  314.0
 
 ```
 
+
+## Fibonacci Sequence using classes:
+
+```
+# fibonacci_class.py
+
+class Fibonacci:
+    def __init__(self):
+        self.fiboseq = [0, 1]
+
+    #__call__ is a special function in Python that, when implemented inside a class,
+    # gives its instances (objects) the ability to behave like a function.
+    # It means after implementing __call__ method inside the Python class,
+    # we can invoke its instances like a function
+    def __call__(self, n):
+        # Validate the value of n
+        #The isinstance() function in Python returns true or false if a variable matches a
+        # specified data type. isinstance(variable_to_check, data_type)
+        if not (isinstance(n, int) and n >= 0):
+                raise ValueError
+        if n < len(self.fiboseq):
+            return self.fiboseq[n]
+        else:
+            # Compute and cache the requested Fibonacci number
+            fib_number = self(n - 1) + self(n - 2)
+            self.fiboseq.append(fib_number)
+            return self.fiboseq[n]
+```
+
+
+
+
 ## Class Menu
 ```
 """
