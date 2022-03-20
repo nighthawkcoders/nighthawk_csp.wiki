@@ -86,6 +86,6 @@ print([fibo_of(i) for i in range(0,n)])
     * Evaluate complex algorithms eliminating spaces, case and special characters. "A man, a plan, a canal -- Panama!"
     * Use Test data, not input
     * Illustrate failure
-4. Organize files, directories and menus for the first 3 weeks.  Use our example
+4. Organize files, directories and menus for the first 3 weeks.  Use Teacher implementation as an example
 
 
