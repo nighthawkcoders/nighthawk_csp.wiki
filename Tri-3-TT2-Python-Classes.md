@@ -75,3 +75,10 @@ fibo_of = Fibonacci()
 print([fibo_of(i) for i in range(0,n)])  
 
 ```
+
+## Challenges
+1. Write Factorial function using classes
+2. Write palindrome function using classes
+3. Math functions using classes
+
+
