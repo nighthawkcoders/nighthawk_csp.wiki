@@ -42,7 +42,9 @@ class Fibonacci:
 ```
 
 ### __call__() Function 
-The __call__ function/method is a special to Python, when implemented inside a class, this gives its instance (or object) the ability to behave like a function. The __call__ method inside the  Python class allows instance to invoke this method using the object like a function. Here is the Fibonacci example method:
+The __call__ function/method is a special to Python, when implemented inside a class, this gives its instance (or object) the ability to behave like a function. 
+
+Definition of __call__.  The __call__ method  is defined inside the Python class.  The method allows the object instance to invoke this method using a function like notation. Here is the Fibonacci example method:
 
 ```python
     def __call__(self, n):
@@ -55,7 +57,7 @@ The __call__ function/method is a special to Python, when implemented inside a c
         return self.fiboSeq[n]
 ``` 
 
-Usage, Step one is to make a variable that becomes an object of the class Fibonacci.  The second step is to use "fibo_of" like a function and passing the parameter 5.  This will perform the __call__ function and since it is inside print it will output the 5 number in fibonacci sequence.
+Usage. Step one is to make an object/instance of the class Fibonacci, fibo_of is that object.  The second step is to use "fibo_of" like a function and passing it the parameter 5.  This will perform the __call__ method and since it run inside the print it's return value will be output: 3.  This is from the fibonacci sequence (0,1,1,2,3).
 ```python
 fibo_of = Fibonacci()
 print(fibo_of(5))
