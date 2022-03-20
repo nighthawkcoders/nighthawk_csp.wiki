@@ -67,9 +67,10 @@ class Fibonacci:
         else:
             # Compute the requested Fibonacci number
             fib_number = self(n - 1) + self(n - 2)
-            self.fiboSeq.append(fib_number)
+            self.fiboSeq.append(fib_number)  
         return self.fiboSeq[n]
 
+# write a tester to run the program  
 fibo_of = Fibonacci()  
 print([fibo_of(i) for i in range(0,n)])  
 
