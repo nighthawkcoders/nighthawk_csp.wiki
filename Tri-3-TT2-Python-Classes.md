@@ -3,7 +3,7 @@ Object-oriented programming (OOP) is a programming paradigm that allows you to p
 
 Python Classes/Objects  
 Python is an object oriented programming language.  
-Almost everything in Python is an object, with its **properties(attributes) and methods(functions).**    
+Almost everything in Python is an object, with its  **attributes(properties) and methods(functions).**    
 A Class is like an object constructor, or a "blueprint" for creating objects.  
 
 ###  __init__() Function - the Constructor
