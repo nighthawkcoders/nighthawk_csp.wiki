@@ -23,6 +23,7 @@ Main Menu
 Type your choice> 
 ```
 
+Note: Data and Math should be familiar.  Adventure has been added to show that a menu could be used in different fashion, as a Menu is simply a question (title) and a response (options).
 
 ### OOP Introduction   
 
