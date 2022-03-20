@@ -67,19 +67,67 @@ print(fibo_of(5))
     
 
 ### Object Methods   
-Objects can have a lot more data and contain many methods. Methods in objects are functions that belong to the object.  Illustrated are some examples.  
-
-<img width="278" alt="image" src="https://user-images.githubusercontent.com/88572244/159189174-53bffd9c-78c4-41d3-90b8-225616c82085.png">
-
+Objects can have a lot more data and contain many methods. Methods in objects are functions that belong to the object.  Illustrated is an example of  the CRUD operations(methods) on the database table Users(Class).
 
 ```
+class Users(db.Model):
+    # define the Users schema
+    userID = db.Column(db.Integer, primary_key=True)
+    name = db.Column(db.String(255), unique=False, nullable=False)
+    email = db.Column(db.String(255), unique=True, nullable=False)
+    password = db.Column(db.String(255), unique=False, nullable=False)
+    phone = db.Column(db.String(255), unique=False, nullable=False)
 
+    # constructor of a User object, initializes of instance variables within object
+    def __init__(self, name, email, password, phone):
+        self.name = name
+        self.email = email
+        self.password = password
+        self.phone = phone
 
-```
+    # CRUD create/add a new record to the table
+    # returns self or None on error
+    def create(self):
+        try:
+            # creates a person object from Users(db.Model) class, passes initializers
+            db.session.add(self)  # add prepares to persist person object to Users table
+            db.session.commit()  # SqlAlchemy "unit of work pattern" requires a manual commit
+            return self
+        except IntegrityError:
+            db.session.remove()
+            return None
 
+    # CRUD read converts self to dictionary
+    # returns dictionary
+    def read(self):
+        return {
+            "userID": self.userID,
+            "name": self.name,
+            "email": self.email,
+            "password": self.password,
+            "phone": self.phone,
+            "query": "by_alc"  # This is for fun, a little watermark
+        }
 
-```
+    # CRUD update: updates users name, password, phone
+    # returns self
+    def update(self, name, password="", phone=""):
+        """only updates values with length"""
+        if len(name) > 0:
+            self.name = name
+        if len(password) > 0:
+            self.password = password
+        if len(phone) > 0:
+            self.phone = phone
+        db.session.commit()
+        return self
 
+    # CRUD delete: remove self
+    # None
+    def delete(self):
+        db.session.delete(self)
+        db.session.commit()
+        return None
 
 ```
 
