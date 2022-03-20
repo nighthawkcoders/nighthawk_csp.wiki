@@ -29,13 +29,13 @@ Note: Data and Math should be familiar.  Adventure has been added to show that a
 
 Object-oriented programming (OOP) is a programming paradigm that allows you to package together data states and functionality to modify those data states, while keeping the details hidden away. As a result, code with OOP design is flexible, modular, and abstract.
 
-Python Classes/Objects  
+### Python Classes/Objects  
 Python is an object oriented programming language.  
 Almost everything in Python is an object, with its  **attributes(properties) and methods(functions).**    
 A Class is like an object constructor, or a "blueprint" for creating objects.  
 
 ###  __init__() Function - the Constructor
-All classes have a function called __init__(), which is always executed when the class is being initiated.  Define an __init__() function to assign values to object properties.
+All classes have a function called __init__(), which is always executed when the class is being initiated.  Define an __init__() function to assign values to object properties.  
 ```python
 class Fibonacci:
     def __init__(self):
@@ -131,7 +131,7 @@ class Users(db.Model):
     #Example: Tester data for table
     u1 = Users(name='Thomas Edison', email='tedison@example.com', password='123toby', phone="1111111111")
     u2 = Users(name='Nicholas Tesla', email='ntesla@example.com', password='123niko', phone="1111112222")
-    **u1, u2 are objects of the class Users.**  
+    **u1, u2 are objects of the class Users and methods Create, Read, Update, Delete methods are available to both the objects u1 and u2**  
 ```
 
 ## Challenges
