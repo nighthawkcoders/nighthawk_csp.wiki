@@ -64,8 +64,6 @@ fibo_of = Fibonacci()
 print(fibo_of(5))
 ```
 
-    
-
 ### Object Methods   
 Objects can have a lot more data and contain many methods. Methods in objects are functions that belong to the object.  Illustrated is an example of  the CRUD operations(methods) on the database table Users(Class).
 
@@ -129,6 +127,11 @@ class Users(db.Model):
         db.session.commit()
         return None
 
+
+    #Example: Tester data for table
+    u1 = Users(name='Thomas Edison', email='tedison@example.com', password='123toby', phone="1111111111")
+    u2 = Users(name='Nicholas Tesla', email='ntesla@example.com', password='123niko', phone="1111112222")
+    **u1, u2 are objects of the class Users.**  
 ```
 
 ## Challenges
