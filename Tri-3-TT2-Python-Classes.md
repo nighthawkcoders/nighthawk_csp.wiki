@@ -77,8 +77,15 @@ print([fibo_of(i) for i in range(0,n)])
 ```
 
 ## Challenges
-1. Write Factorial function using classes
-2. Write palindrome function using classes
-3. Math functions using classes
+1. Write Factorial function using classes, providing implementation of __call__.  
+    * Print final number
+    * Print sequence
+2. Select your own Math function.  Write in Imperative and OOP form.
+3. Write Palindrome function using classes, providing implementation of __call__.  
+    * Evaluate if it is a palindrome
+    * Evaluate complex algorithms eliminating spaces, case and special characters. "A man, a plan, a canal -- Panama!"
+    * Use Test data, not input
+    * Illustrate failure
+4. Organize files, directories and menus for the first 3 weeks.  Use our example
 
 
