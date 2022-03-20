@@ -75,61 +75,12 @@ Objects can have a lot more data and contain many methods. Methods in objects ar
 
 ```
 
-class Circle:
-    # constructor
-    def __init__(self, r, color):
-        self.radius = r
-        self.color = color
-
-    def getRadius(self):
-        return self.radius
-
-    def getColor(self):
-        return self.color
-
-    def Area(self):
-        return 3.14 * self.radius * self.radius
-        # or  return 3.14 * self.Radius ** 2
-
-# Below you are making a new green circle object of circle class of radius 10.
-# You call the constructor by the name of the _class_, even though its name inside the class definition is __init__.
-# Constructors do not return a value, they return an Object.  A constructor is called one time per Object. 
-# Each time you call the constructor,  you are asking for an "instance" of the class which is an object  
-
-newCircleObject = Circle(10, "Green")  
-
-print( "Area of " + newCircleObject.getColor() + " circle is: ",  newCircleObject.Area())  
-
-Area of Green circle is:  314.0
 
 ```
 
 
-## Example of the Fibonacci Sequence using a class:
-
 ```
-# fibonacci_class.py
 
-class Fibonacci:
-    def __init__(self):
-        self.fiboSeq = [0,1]
-
-    #__call__ is a special function in Python that, when implemented inside a class,
-    # gives its instances (objects) the ability to behave like a function.
-    # It means after implementing __call__ method inside the Python class,
-    # we can invoke its instances like a function
-    def __call__(self, n):
-        if n < len(self.fiboSeq):
-            return self.fiboSeq[n]
-        else:
-            # Compute the requested Fibonacci number
-            fib_number = self(n - 1) + self(n - 2)
-            self.fiboSeq.append(fib_number)  
-        return self.fiboSeq[n]
-
-# write a tester to run the program  
-fibo_of = Fibonacci()  
-print([fibo_of(i) for i in range(0,n)])  
 
 ```
 
