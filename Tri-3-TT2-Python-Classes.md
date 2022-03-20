@@ -64,7 +64,7 @@ print(fibo_of(5))
     
 
 ### Object Methods   
-Objects can have a lot more data and contain many methods. Methods in objects are functions that belong to the object.  
+Objects can have a lot more data and contain many methods. Methods in objects are functions that belong to the object.  Illustrated are many examples.
 
 <img width="536" alt="image" src="https://user-images.githubusercontent.com/88572244/159127119-c96684d5-19de-4c63-87ce-3c8fde7ef6a2.png">
 
@@ -88,10 +88,10 @@ class Circle:
         return 3.14 * self.radius * self.radius
         # or  return 3.14 * self.Radius ** 2
 
-# make a new green circle object of circle class of radius 10.
+# Below you are making a new green circle object of circle class of radius 10.
 # You call the constructor by the name of the _class_, even though its name inside the class definition is __init__.
-# Constructors do not return any value. A constructor is called one time per object, at the time it is created.
-# when you call the constructor,  you are asking for an "instance" of the class which is an object  
+# Constructors do not return a value, they return an Object.  A constructor is called one time per Object. 
+# Each time you call the constructor,  you are asking for an "instance" of the class which is an object  
 
 newCircleObject = Circle(10, "Green")  
 
@@ -102,7 +102,7 @@ Area of Green circle is:  314.0
 ```
 
 
-## Fibonacci Sequence using classes:
+## Example of the Fibonacci Sequence using a class:
 
 ```
 # fibonacci_class.py
@@ -131,15 +131,15 @@ print([fibo_of(i) for i in range(0,n)])
 ```
 
 ## Challenges
-1. Write Factorial function using classes, providing implementation of __call__.  
+1. Organize files, directories and menus for the first 3 weeks.  Use Teacher implementation as an example.  Make sure that work is organized so it is easy to illustrate this weeks assignments.
+2. Write Factorial function using classes, providing implementation of __call__.  
     * Print final number
     * Print sequence
-2. Select your own Math function.  Write in Imperative and OOP form.
-3. Write Palindrome function using classes, providing implementation of __call__.  
+3. Select your own Math function.  Write it in Imperative and OOP form.  Some Math functions have been provided.  Think about inputs and outputs to present to Teacher.  It is preferred to have Test data, not input to illustrate code.
+4. Write Palindrome function using classes, providing implementation of __call__.  
     * Evaluate if it is a palindrome
     * Evaluate complex algorithms eliminating spaces, case and special characters. "A man, a plan, a canal -- Panama!"
     * Use Test data, not input
     * Illustrate failure
-4. Organize files, directories and menus for the first 3 weeks.  Use Teacher implementation as an example
 
 
