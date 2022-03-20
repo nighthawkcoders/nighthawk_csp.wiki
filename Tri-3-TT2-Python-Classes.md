@@ -67,10 +67,9 @@ print(fibo_of(5))
     
 
 ### Object Methods   
-Objects can have a lot more data and contain many methods. Methods in objects are functions that belong to the object.  Illustrated are many examples.
+Objects can have a lot more data and contain many methods. Methods in objects are functions that belong to the object.  Illustrated are some examples.  
 
-<img width="536" alt="image" src="https://user-images.githubusercontent.com/88572244/159127119-c96684d5-19de-4c63-87ce-3c8fde7ef6a2.png">
-
+<img width="278" alt="image" src="https://user-images.githubusercontent.com/88572244/159189174-53bffd9c-78c4-41d3-90b8-225616c82085.png">
 
 
 ```
