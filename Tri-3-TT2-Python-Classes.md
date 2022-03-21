@@ -11,7 +11,8 @@ src\
    week1\
    week2\
 ```
-3. Organizing your menu.  Often how you present things does not match your internal organization.  Our learning may not match how we think about the elements.
+3. Organizing your menu.  Often how you present things does not match your internal organization.  Our weekly lessons may not match how we think about the elements.  
+Note: Data and Math should be familiar.  Adventure has been added to show that a menu could be used in different fashion, as a Menu is simply a question (title) and a response (options).
 ```
 =========================
 Main Menu
@@ -23,7 +24,7 @@ Main Menu
 Type your choice> 
 ```
 
-Note: Data and Math should be familiar.  Adventure has been added to show that a menu could be used in different fashion, as a Menu is simply a question (title) and a response (options).
+4. Verify your code runs on both IntelliJ and Replit.
 
 ## Learning: OOP and Creating a Class   
 Object-oriented programming (OOP) is a programming paradigm that allows you to package together data states and functionality to modify those data states, while keeping the details hidden away. As a result, code with OOP design is flexible and abstracts complexity.  Creating a "class" in Python starts OOP.
