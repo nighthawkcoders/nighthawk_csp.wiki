@@ -64,9 +64,9 @@ print(fibo_of(5)) # object running __call__ method
 ```
 
 ## Vision: 2nd OOP example  
-Classes can have a lot more data and contain many methods. Methods in objects are functions that belong to the object.  Illustrated is an example of "class Users" with the database table attributes and the CRUD methods.  Notice this contains the __init__ method sets up the attributes for a row in the table.  The methods provide the ability to perform CRUD actions on a table row.
+Classes can have a lot more data and contain many methods. Methods in objects are functions that belong to the object.  Illustrated is an example of "class Users" with the database table attributes and the CRUD methods.  Notice this contains the __init__ method which sets up the attributes for a row in the table.  The methods provide the ability to perform CRUD actions on a table row.
 
-The "class Users(db.Model):" shows the advanced usage of inheritance.  This is adding an external library functionality to the instantiated object created from Users.  When constructing an object, this class expects many parameters, "def __init__(self, name, email, password, phone):".  Throughout the class you will see the usage ofthe "self" keyword ("userID": self.userID), this is always referring to data within the object.
+The "class Users(db.Model):" shows the advanced usage of inheritance.  This is adding an external library functionality to the instantiated object created from Users.  When constructing an object, this class expects many parameters, "def __init__(self, name, email, password, phone):".  Throughout the class you will see the usage of the "self" keyword ("userID": self.userID), this is always referring to data within the object.
 
 ```
 class Users(db.Model):
