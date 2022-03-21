@@ -27,7 +27,7 @@ Note: Data and Math should be familiar.  Adventure has been added to show that a
 
 ### OOP Introduction   
 
-Object-oriented programming (OOP) is a programming paradigm that allows you to package together data states and functionality to modify those data states, while keeping the details hidden away. As a result, code with OOP design is flexible, modular, and abstract.
+Object-oriented programming (OOP) is a programming paradigm that allows you to package together data states and functionality to modify those data states, while keeping the details hidden away. As a result, code with OOP design is flexible and abstracts complexity.
 
 ### Python Classes/Objects  
 Python is an object oriented programming language.  
