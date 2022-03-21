@@ -132,7 +132,8 @@ class Users(db.Model):
     #Example: Tester data for table
     u1 = Users(name='Thomas Edison', email='tedison@example.com', password='123toby', phone="1111111111")
     u2 = Users(name='Nicholas Tesla', email='ntesla@example.com', password='123niko', phone="1111112222")
-    **u1, u2 are objects of the class Users and methods Create, Read, Update, Delete methods are available to both the objects u1 and u2**  
+    u1, u2 are objects of the class Users and methods Create, Read, Update, Delete methods are available to both the objects u1 and u2
+
 ```
 
 ## Coding: Challenges
