@@ -1,4 +1,4 @@
-### Organization and Cleaning
+## Organization and Cleaning
 As development continues, we need to consider cleaning up our repository, runtime, and deployment on Replit.  Here are considerations required before turning in your next assignment.
 1. Time box method in README for looking at week-over-week accomplishments is a standard.  README can cover time box and purpose.
     * Week 0 Menu, Tree, Matrix, Swap
@@ -25,27 +25,24 @@ Type your choice>
 
 Note: Data and Math should be familiar.  Adventure has been added to show that a menu could be used in different fashion, as a Menu is simply a question (title) and a response (options).
 
-### OOP Introduction   
+## Learning: OOP and Creating a Class   
+Object-oriented programming (OOP) is a programming paradigm that allows you to package together data states and functionality to modify those data states, while keeping the details hidden away. As a result, code with OOP design is flexible and abstracts complexity.  Creating a "class" in Python starts OOP.
 
-Object-oriented programming (OOP) is a programming paradigm that allows you to package together data states and functionality to modify those data states, while keeping the details hidden away. As a result, code with OOP design is flexible and abstracts complexity.
+### Python Class Definition  
+Python is an object oriented programming language. Most of the language elements (constructs) we use in Python are objects, this includes its  **variables(attributes) and functions(methods).**    A Class is like a "blueprint" or "template" for constructing(instantiating) objects.   The "class" is used to construct the "object" in OOP. 
 
-### Python Classes/Objects  
-Python is an object oriented programming language.  
-Almost everything in Python is an object, with its  **attributes(properties) and methods(functions).**    
-A Class is like an object constructor, or a "blueprint" for creating objects.  
-
-###  __init__() Function - the Constructor
-All classes have a function called __init__(), which is always executed when the class is being initiated.  Define an __init__() function to assign values to object properties.  
+###  __init__() definition - the Object constructor
+All Python classes have a function called __init__(), which is always executed when the class is called and the resulting object is constructed.  Below is an __init__() function to assign initial values for the Fibonacci sequence [0, 1]. 
 ```python
 class Fibonacci:
     def __init__(self):
         self.fiboSeq = [0, 1]
 ```
 
-### __call__() Function 
-The __call__ function/method is a special to Python, when implemented inside a class, this gives its instance (or object) the ability to behave like a function. 
+### __call__() definition - the default Object method
+The __call__ function/method is a special to Python, when implemented inside a class, this gives its object the ability to behave like a regular Python function. 
 
-Definition of __call__.  The __call__ method  is defined inside the Python class.  The method allows the object instance to invoke this method using a function like notation. Here is the Fibonacci example method:
+Definition of __call__.  The __call__ method  is defined inside the Python class.  The method allows the construct object to invoke this method using a "object_name()" notation. The "def __call__(self, n):" has keyword "self" in the parameter list, this means that the object itself is part of this functions properties.  The parameter "n" means it is expecting a value to be passed, in Fibonacci case it is the nth number in the Fibonacci sequence.
 
 ```python
     def __call__(self, n):
@@ -58,14 +55,17 @@ Definition of __call__.  The __call__ method  is defined inside the Python class
         return self.fiboSeq[n]
 ``` 
 
-Usage. Step one is to make an object/instance of the class Fibonacci, fibo_of is that object.  The second step is to use "fibo_of" like a function and passing it the parameter 5.  This will perform the __call__ method and since it run inside the print it's return value will be output: 3.  This is from the fibonacci sequence (0,1,1,2,3).
+### Learning: Constructing and Using and Object
+Step one is to make an object/instance of the class Fibonacci, fibo_of is that object.  The second step is to use "fibo_of" like a function and passing it the parameter 5.  This will perform the __call__ method and since it run inside the print it's return value will be output: 3.  This is from the fibonacci sequence (0,1,1,2,3).
 ```python
-fibo_of = Fibonacci()
-print(fibo_of(5))
+fibo_of = Fibonacci() # object instantiation and run __init__ method
+print(fibo_of(5)) # object running __call__ method
 ```
 
-### Object Methods   
-Objects can have a lot more data and contain many methods. Methods in objects are functions that belong to the object.  Illustrated is an example of  the CRUD operations(methods) on the database table Users(Class).
+## Vision: 2nd OOP example  
+Classes can have a lot more data and contain many methods. Methods in objects are functions that belong to the object.  Illustrated is an example of "class Users" with the database table attributes and the CRUD methods.  Notice this contains the __init__ method sets up the attributes for a row in the table.  The methods provide the ability to perform CRUD actions on a table row.
+
+The "class Users(db.Model):" shows the advanced usage of inheritance.  This is adding an external library functionality to the instantiated object created from Users.  When constructing an object, this class expects many parameters, "def __init__(self, name, email, password, phone):".  Throughout the class you will see the usage ofthe "self" keyword ("userID": self.userID), this is always referring to data within the object.
 
 ```
 class Users(db.Model):
@@ -134,13 +134,13 @@ class Users(db.Model):
     **u1, u2 are objects of the class Users and methods Create, Read, Update, Delete methods are available to both the objects u1 and u2**  
 ```
 
-## Challenges
-1. Organize files, directories and menus for the first 3 weeks.  Use Teacher implementation as an example.  Make sure that work is organized so it is easy to illustrate this weeks assignments.
-2. Write Factorial function using classes, providing implementation of __call__.  
+## Coding: Challenges
+* Hack 1: Organize files, directories and menus for the first 3 weeks.  Use Teacher implementation as an example.  Make sure that work is organized so it is easy to illustrate this weeks assignments.
+* Hack 2: Write Factorial function using classes, providing implementation of __call__.  
     * Print final number
     * Print sequence
-3. Select your own Math function.  Write it in Imperative and OOP form.  Some Math functions have been provided.  Think about inputs and outputs to present to Teacher.  It is preferred to have Test data, not input to illustrate code.
-4. Write Palindrome function using classes, providing implementation of __call__.  
+* Hack 3: Select your own Math function.  Write it in Imperative and OOP form.  Some Math functions have been provided.  Think about inputs and outputs to present to Teacher.  It is preferred to have Test data, not input to illustrate code.
+* Hack 4: Write Palindrome function using classes, providing implementation of __call__.  
     * Evaluate if it is a palindrome
     * Evaluate complex algorithms eliminating spaces, case and special characters. "A man, a plan, a canal -- Panama!"
     * Use Test data, not input
