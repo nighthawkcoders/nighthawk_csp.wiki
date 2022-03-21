@@ -1,4 +1,4 @@
-## Organization and Cleaning
+## Learning: Organization and Management
 As development continues, we need to consider cleaning up our repository, runtime, and deployment on Replit.  Here are considerations required before turning in your next assignment.
 1. Time box method in README for looking at week-over-week accomplishments is a standard.  README can cover time box and purpose.
     * Week 0 Menu, Tree, Matrix, Swap
