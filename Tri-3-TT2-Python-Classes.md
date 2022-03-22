@@ -68,7 +68,7 @@ Classes can have a lot more data and contain many methods. Methods in objects ar
 
 The "class Users(db.Model):" shows the advanced usage of inheritance.  This is adding an external library functionality to the instantiated object created from Users.  When constructing an object, this class expects many parameters, "def __init__(self, name, email, password, phone):".  Throughout the class you will see the usage of the "self" keyword ("userID": self.userID), this is always referring to data within the object.
 
-```
+```python
 class Users(db.Model):
     # define the Users schema
     userID = db.Column(db.Integer, primary_key=True)
