@@ -140,7 +140,6 @@ class Users(db.Model):
 * Hack 1: Organize files, directories and menus for the first 3 weeks.  Use Teacher implementation as an example.  Make sure that work is organized so it is easy to illustrate this weeks assignments.
 * Hack 2: Write Factorial function using classes, providing implementation of __call__.  
     * Print final number
-    * Print sequence
 * Hack 3: Select your own Math function.  Write it in Imperative and OOP form.  Some [Math functions](https://replit.com/@jmort1021/pagespython#src/week2/mathy.py) have been provided.  Think about inputs and outputs to present to Teacher.  It is preferred to have Test data, not input to illustrate code.
 * Hack 4: Extra Credit. Write Palindrome function using classes, providing implementation of __call__.  
     * Evaluate if it is a palindrome
