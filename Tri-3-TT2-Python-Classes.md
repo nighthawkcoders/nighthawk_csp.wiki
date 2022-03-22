@@ -51,8 +51,8 @@ Definition of __call__.  The __call__ method  is defined inside the Python class
             return self.fiboSeq[n]
         else:
             # Compute the requested Fibonacci number
-            fib_number = self(n - 1) + self(n - 2)
-            self.fiboSeq.append(fib_number)
+            fib_number = self(n - 1) + self(n - 2) # two recursive calls to self (__call__(self, n))
+            self.fiboSeq.append(fib_number) # builds list, with most nested of the calculations 1st... may hurt your head
         return self.fiboSeq[n]
 ``` 
 
