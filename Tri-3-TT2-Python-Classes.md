@@ -3,7 +3,7 @@ As development continues, we need to consider cleaning up our repository, runtim
 1. Time box method in README for looking at week-over-week accomplishments is a standard.  README can cover time box and purpose.
     * Week 0 Menu, Tree, Matrix, Swap
     * Week 1 Car List, Fibonacci
-    * Week 2 Fibonacci Class, Math Class, Adventure File
+    * Week 2 Factorial Class, Math imperative and Class, Palindrome imperative and class
 2. Directory structure for finding code.  Since these are short subjects, you could organize by when you implemented them or it would be equally fine to organize by subject.
 ```
 src\
