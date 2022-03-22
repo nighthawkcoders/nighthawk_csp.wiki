@@ -142,7 +142,7 @@ class Users(db.Model):
     * Print final number
     * Print sequence
 * Hack 3: Select your own Math function.  Write it in Imperative and OOP form.  Some Math functions have been provided.  Think about inputs and outputs to present to Teacher.  It is preferred to have Test data, not input to illustrate code.
-* Hack 4: Write Palindrome function using classes, providing implementation of __call__.  
+* Hack 4: Extra Credit. Write Palindrome function using classes, providing implementation of __call__.  
     * Evaluate if it is a palindrome
     * Evaluate complex algorithms eliminating spaces, case and special characters. "A man, a plan, a canal -- Panama!"
     * Use Test data, not input
