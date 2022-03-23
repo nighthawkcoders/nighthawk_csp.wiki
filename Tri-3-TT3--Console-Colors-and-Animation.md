@@ -3,7 +3,7 @@
 
 
 ## Class Menu
-```
+```python
 """
 questy.py - class style questions
 """
