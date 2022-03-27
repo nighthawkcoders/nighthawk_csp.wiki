@@ -14,6 +14,6 @@
 * Check for completion of all TT challenges (weeks0/1/2) and TPT GitHub pages actions(5.1 - 5.6) to meet the finals requirements of [Individual Coding](https://poway.instructure.com/courses/112335/assignments/2077246).
 
 **Thu-Fri**
-* CCC/PBL  
-* PBL/CCC and Prepare for [Finals/Video](https://poway.instructure.com/courses/112335/assignments/2077246) (Due Fri at 11:59pm??)
+* CCC,PBL  
+* CCC, PBL and Prepare for [Finals/Video](https://poway.instructure.com/courses/112335/assignments/2077246) (Due Fri at 11:59pm??)
 
