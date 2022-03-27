@@ -9,9 +9,9 @@
    * Select your own Math function. Write it in Imperative and OOP form.
    * Extra Credit(1 point).  Write Palindrome function using classes, must provide implementation of call.  Must indicate where error occurs on front and back comparison. 
 
-INDIVIDUAL to send Indi score/3 + Team Score  
+INDIVIDUAL to send Indi score/3 (incl. name of grader next to score)   + Team Score/2 
 DMs for Mortensen, Team Channel for Naidu to contain the following:
-* Review ticket with total score, include teams score from Friday (n/5) and name of grader next to score.  
+* Review ticket with total score (n/5) 
 * GitHub pages
 
 **Tue-Wed Crossover coding**
