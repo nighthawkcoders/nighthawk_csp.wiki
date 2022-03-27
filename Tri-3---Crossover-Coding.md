@@ -15,5 +15,5 @@
 
 **Thu-Fri**
 * CCC,PBL  
-* CCC, PBL and Prepare for [Finals/Video](https://poway.instructure.com/courses/112335/assignments/2077246) (Due Fri at 11:59pm??)
+* Prepare for [Finals/Video](https://poway.instructure.com/courses/112335/assignments/2077246) (Due Fri at 11:59pm??)
 
