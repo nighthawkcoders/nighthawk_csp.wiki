@@ -7,11 +7,12 @@
    * Organize files, directories and menus for the first 3 weeks.
    * Write Factorial function using classes, providing implementation of call.
    * Select your own Math function. Write it in Imperative and OOP form.
-   * Extra Credit(1 point).  Write Palindrome function using classes, must provide implementation of call.  Must indicate where error occurs on front and back comparison.  
-INDIVIDUAL to send Indi score/3 + Team Score
-Two DMs for Mortensen, Team Channel for Naidu
-Review ticket with total score, include teams score from Friday (n/5) and name of grader next to score.
-GitHub pages
+   * Extra Credit(1 point).  Write Palindrome function using classes, must provide implementation of call.  Must indicate where error occurs on front and back comparison. 
+
+INDIVIDUAL to send Indi score/3 + Team Score  
+DMs for Mortensen, Team Channel for Naidu to contain the following:
+* Review ticket with total score, include teams score from Friday (n/5) and name of grader next to score.  
+* GitHub pages
 
 **Tue-Wed Crossover coding**
 * Pick a crossover partner from a group other than your study group.  
