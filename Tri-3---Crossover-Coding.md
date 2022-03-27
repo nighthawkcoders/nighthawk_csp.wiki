@@ -8,8 +8,7 @@
    * Write Factorial function using classes, providing implementation of call.
    * Select your own Math function. Write it in Imperative and OOP form.
    * Extra Credit(1 point).  Write Palindrome function using classes, must provide implementation of call.  Must indicate where error occurs on front and back comparison.  
-1- One check: 
-INDIVIDUAL to send (Indi score: Checks/11 = score/3) + Team Score
+INDIVIDUAL to send Indi score/3 + Team Score
 Two DMs for Mortensen, Team Channel for Naidu
 Review ticket with total score, include teams score from Friday (n/5) and name of grader next to score.
 GitHub pages
