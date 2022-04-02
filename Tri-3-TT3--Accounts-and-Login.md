@@ -23,3 +23,30 @@ from werkzeug.security import generate_password_hash, check_password_hash
         result = check_password_hash(self.password, password)
         return result
 ```
+
+## Flask_ Login
+Flask-Login provides user session management for Flask. It handles the common tasks of logging in, logging out, and remembering your users’ sessions over extended periods of time.  
+
+```python
+
+from flask_login import UserMixin, LoginManager
+from __init__ import app, db
+
+# The most important part of an application that uses Flask-Login is the LoginManager class. You should create one for your application like this:  
+
+login_manager = LoginManager()
+
+# The login manager contains the code that lets your application and Flask-Login work together, such as how to load a user from an ID, where to send users when they need to log in, and the like.  
+Once the actual application object has been created, you can configure it for login with:
+
+login_manager.init_app(app)
+
+# this function is needed for Flask-Login to work.
+@login_manager.user_loader
+def model_user_loader(user_id):
+    """Check if user is logged-in on every page load."""
+    if user_id is not None:
+        return Users.query.get(user_id)
+    return None
+
+```
