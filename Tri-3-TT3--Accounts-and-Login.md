@@ -55,3 +55,49 @@ def model_user_loader(user_id):
     return None
 
 ```
+```python
+
+from flask_login import current_user, login_user, logout_user
+
+# check for user in database
+def is_user(email, password):
+    # query email and return user record
+    user_record = user_by_email(email)
+    # if user record found, check if password is correct
+    return user_record and Users.is_password_match(user_record, password)
+
+
+# if login url, show phones table only
+def login(email, password):
+    # Bypass if user is logged in
+    if current_user.is_authenticated:
+        return True
+    # Login evaluation
+    if is_user(email, password):
+        login_user(user_by_email(email))  # set flask login user
+        return True
+    else:
+        return False
+
+
+# Authorise new user requires user_name, email, password
+def authorize(name, email, password):
+    if is_user(email, password):
+        return False
+    else:
+        auth_user = Users(
+            name=name,
+            email=email,
+            password=password,
+            phone="1234567890"
+        )
+        # encrypt their password and add it to the auth_user object
+        auth_user.create()
+        return True
+
+
+# logout user
+def logout():
+    logout_user()  # remove flask login user
+
+```
