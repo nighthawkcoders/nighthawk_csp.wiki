@@ -1,10 +1,11 @@
+# 
 ## Hashing Passwords With Werkzeug
 
 Any time you want to login to a website/app, you need a password. It's very important not to store passwords as-is in a database; you need to do something called hashing which converts the password into a hash which is a big long string of text and characters.
 
 Hashing is a one-way function to scramble data — it takes readable text and transforms it into a completely different string of characters with a set length. However, unlike other encryption algorithms that transform data, hashing is nearly impossible to revert. So if hackers get a hold of a database with hashed passwords, hash decoding is a futile task.  
 
-### werkzeug.security methods generate_password_hash to create a hashed password and, check_password_hash to check the hashed password
+### werkzeug.security methods generate_password_hash to create a hashed/encrypted password and, check_password_hash to check the hashed password
 
 [model.py](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/crud/model.py#L76-L85)
 
@@ -24,8 +25,9 @@ from werkzeug.security import generate_password_hash, check_password_hash
         return result
 ```
 
+# 
 ## Flask_ Login
-Flask-Login provides user session management for Flask. It handles the common tasks of logging in, logging out, and remembering your users’ sessions over extended periods of time.  
+### Flask-Login provides user session management for Flask. It handles the common tasks of logging in, logging out, and remembering your users’ sessions over extended periods of time.  
 
 ```python
 
@@ -36,7 +38,8 @@ from __init__ import app, db
 
 login_manager = LoginManager()
 
-# The login manager contains the code that lets your application and Flask-Login work together, such as how to load a user from an ID, where to send users when they need to log in, and the like.  
+# The login manager contains the code that lets your application and Flask-Login work together, such as how to load a user from an ID,  
+where to send users when they need to log in, and the like.  
 Once the actual application object has been created, you can configure it for login with:
 
 login_manager.init_app(app)
