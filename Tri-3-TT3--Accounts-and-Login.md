@@ -1,8 +1,9 @@
 
+[model.py](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/crud/model.py#L76-L85)
+
+```python
 
 from werkzeug.security import generate_password_hash, check_password_hash
-
-'''  python
 
  # set password method is used to create encrypted password
     def set_password(self, password):
@@ -14,5 +15,4 @@ from werkzeug.security import generate_password_hash, check_password_hash
         """Check hashed password."""
         result = check_password_hash(self.password, password)
         return result
-
-'''
+```
