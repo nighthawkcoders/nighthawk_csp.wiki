@@ -32,7 +32,9 @@ from werkzeug.security import generate_password_hash, check_password_hash
 ```python
 
 from flask_login import UserMixin, LoginManager
+# from flask_login import current_user, login_user, logout_user
 from __init__ import app, db
+
 
 # The most important part of an application that uses Flask-Login is the LoginManager class. You should create one for your application like this:  
 
