@@ -112,3 +112,5 @@ def logout():
     logout_user()  # remove flask login user
 
 ```
+
+### TT3 Challenges/Hacks:
