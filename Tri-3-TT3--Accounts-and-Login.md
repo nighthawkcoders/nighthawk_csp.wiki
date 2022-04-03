@@ -9,7 +9,7 @@ Hashing is the process of scrambling raw information to the extent that it canno
 
 The Secure Hash Algorithm(SHA) with a digest size of 256 bits, or the SHA 256 algorithm, is one of the most widely used hash algorithms. While there are other variants, SHA 256 has been at the forefront of real-world applications.
 
-### Werkzeug is a comprehensive WSGI web application library. It is a WSGI toolkit that implements requests, response objects, and utility functions. This enables a web frame to be built on it. The Flask framework uses Werkzeug as one of its bases.
+**Werkzeug is a comprehensive WSGI web application library. It is a WSGI toolkit that implements requests, response objects, and utility functions. This enables a web frame to be built on it. The Flask framework uses Werkzeug as one of its bases.**
 
 werkzeug.security methods generate_password_hash to create a hashed/encrypted password and, check_password_hash to check the hashed password
 
@@ -76,9 +76,12 @@ def is_user(email, password):
 # if login url, show phones table only
 def login(email, password):
     # Bypass if user is logged in
+    # The property is_authenticated should return True if the user is authenticated, i.e. they have provided valid credentials. 
+    # (Only authenticated users will fulfill the criteria of login_required).
     if current_user.is_authenticated:
         return True
     # Login evaluation
+    # Once a user has authenticated, you log them in with the login_user function.
     if is_user(email, password):
         login_user(user_by_email(email))  # set flask login user
         return True
@@ -103,6 +106,7 @@ def authorize(name, email, password):
 
 
 # logout user
+# User will be logged out, and any cookies for user's session will be cleaned up.
 def logout():
     logout_user()  # remove flask login user
 
