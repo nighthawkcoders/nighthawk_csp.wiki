@@ -13,8 +13,7 @@ The Secure Hash Algorithm(SHA) with a digest size of 256 bits, or the SHA 256 al
 
 werkzeug.security methods generate_password_hash to create a hashed/encrypted password and, check_password_hash to check the hashed password
 
-[model.py](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/crud/model.py#L76-L85)
-
+[model.py](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/cruddy/model.py#L74-L83)
 ```python
 
 from werkzeug.security import generate_password_hash, check_password_hash
