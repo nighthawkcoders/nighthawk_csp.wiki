@@ -113,4 +113,8 @@ def logout():
 
 ```
 
-### TT3 Challenges/Hacks:
+### TT3 Challenges/Hacks:  
+Hack #1 Add Phone Number to Sign Up screen
+Hack #2 Add logout to CRUD screen
+Hack #3 Add login_required to another portion of project
+ 
