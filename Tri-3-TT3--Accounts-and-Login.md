@@ -131,11 +131,13 @@ def authorize(name, email, password):
 
 
 # logout user
+Hack #2 Add logout to CRUD screen  
 def logout():
     logout_user()  # removes login state of user from session
 ```
 
 ```HTML
+# login.html
             <div class="p-5 mb-4 bg-light text-dark rounded-3">
                 <form method="POST" ID="login" action={{url_for('crud.crud_login')}}>
                     <table>
@@ -143,6 +145,7 @@ def logout():
                         <tr><td><input type="email" id='email' name="email" size="20" required></td></tr>
                         <tr><th><label for="password">Password</label></th></tr>
                         <tr><td><input type="password" id="password" name="password" size="20" required></td></tr>
+                        Hack #1 
                         <tr><th><input type="submit" value="Submit"></th></tr>
                         <tr><td><a href={{url_for('crud.crud_authorize')}}>Sign Up</a></td></tr>
 ```
