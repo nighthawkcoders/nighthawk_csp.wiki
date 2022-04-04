@@ -1,13 +1,14 @@
 # Preparing for the Finish Line
 
 * Steve Jobs Founder of Apple Computer 2 minutes: [Thinker Doer](https://www.google.com/search?q=Steve+Jobs+Thinker+Doers&oq=Steve+Jobs+Thinker+Doers&aqs=chrome..69i57.16126j0j7&sourceid=chrome&ie=UTF-8#kpvalbx=_kTZKYoe0KoKckPIPlJWX-Aw20).   What is your takeaway?
-* Something happened to me last Thursday.
+
 <p>
-I was tagged as having said something inappropriate.  This put in state of depression.  I even spent big portions of Friday crying.  Praying, listening and soul searching during this weekend I have learned that I can’t quit or linger in depression or in stay in self pity because of something that was said about me.  No matter how much it hurts me inside. Also, I won't be able to make it go away.
+Something happened to me last Thursday. I was tagged as having said something inappropriate.  This put in state of depression.  I even spent big portions of Friday crying.  Praying, listening and soul searching during this weekend I have learned that I can’t quit or linger in depression or in stay in self pity because of something that was said about me.  No matter how much it hurts me inside. Also, I won't be able to make it go away.
 
-I have learned this weekend that just because I have tried to be good and dedicate a second career to others, this in itself does not entitle me to be isolated from criticism and dislike.  I am now willing to accept that internal pain and go forward with a renewed positive and spirited momentum.  A speaker I listened it to riding a bicycle, don't look back or at the peddles.  Look at the road ahead.
+I have learned this weekend that just because I have tried to be good and dedicate a second career to others, this in itself does not entitle me to be isolated from criticism and dislike.  I am now willing to accept that internal pain and go forward with a renewed positive and spirited momentum.  I am comfortable in what I have said or not said.  I listened to a speaker who spoke about riding a bicycle, don't look back or at the peddles.  Look at the road ahead.  This is the way to enjoy the ride.
 
-Also, remember that I have my faults!  These faults, perhaps,  have contributed to a system that puts pressure on you as students.  A pressure that makes my students feel a need to copy versus do their own work, or attempt to place fault in me as a Teacher, or even represent that this Teacher is a root of certain students faults and problems.  I can see how you, as a student, might view me as a Teacher as an obstacle to get points and a grade.  The student may even calculate that a Teacher and getting points desired points is in the only way to meet your personal  goals.  I want you to ask your forgiveness if you think I am that person.
+Also, students please remember that I have my faults!  These faults, perhaps,  have contributed to a system that puts pressure on you as students.  A pressure that makes my students feel a need to copy versus do their own work, or attempt to place fault in me as a Teacher, or even represent that this Teacher is a root of certain students faults and problems.  I can see how you, as a student, might view me as a Teacher as an obstacle to get points and a grade.  The student may even calculate that a Teacher and getting points desired points is in the only way to meet your personal  goals.  I want you to ask your forgiveness if you think I am that person.  Perhaps you can look forward on the remainder of our ride these next seven weeks.
+
 </p>
 
 ```
