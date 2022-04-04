@@ -32,7 +32,7 @@ from werkzeug.security import generate_password_hash, check_password_hash
 ```
 
 # 
-## Flask_ Login
+## Flask_Login
 ### Flask-Login provides user session management for Flask. It handles the common tasks of logging in, logging out, and remembering your users’ sessions over extended periods of time. 
  
 ```python
