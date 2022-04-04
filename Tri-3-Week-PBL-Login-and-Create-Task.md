@@ -1,0 +1,46 @@
+# Preparing for the Finish Line
+
+* Steve Jobs Founder of Apple Computer 2 minutes: [Thinker Doer](https://www.google.com/search?q=Steve+Jobs+Thinker+Doers&oq=Steve+Jobs+Thinker+Doers&aqs=chrome..69i57.16126j0j7&sourceid=chrome&ie=UTF-8#kpvalbx=_kTZKYoe0KoKckPIPlJWX-Aw20).   What is your takeaway?
+* Something happened to me last Thursday.
+<p>
+I was tagged as having said something inappropriate.  This put in state of depression.  I even spent big portions of Friday crying.  Praying, listening and soul searching during this weekend I have learned that I can’t quit or linger in depression or in stay in self pity because of something that was said about me.  No matter how much it hurts me inside. Also, I won't be able to make it go away.
+
+I have learned this weekend that just because I have tried to be good and dedicate a second career to others, this in itself does not entitle me to be isolated from criticism and dislike.  I am now willing to accept that internal pain and go forward with a renewed positive and spirited momentum.  A speaker I listened it to riding a bicycle, don't look back or at the peddles.  Look at the road ahead.
+
+Also, remember that I have my faults!  These faults, perhaps,  have contributed to a system that puts pressure on you as students.  A pressure that makes my students feel a need to copy versus do their own work, or attempt to place fault in me as a Teacher, or even represent that this Teacher is a root of certain students faults and problems.  I can see how you, as a student, might view me as a Teacher as an obstacle to get points and a grade.  The student may even calculate that a Teacher and getting points desired points is in the only way to meet your personal  goals.  I want you to ask your forgiveness if you think I am that person.
+</p>
+
+```
+David Karger
+Works at Massachusetts Institute of Technology
+How prevalent is cheating at MIT? Answer (1 of 25)
+I teach 6.854 Advanced Algorithms every fall at MIT. This is a graduate class although about 1/2 the students are undergrads. The class assessments are based entirely on weekly homework and final project; there are no exams. Many of my problems are recycled from previous years because they are the most effective problems for teaching the material. As with most classes at MIT, collaboration is strongly encouraged (and, for most students, necessary to complete the work). I begin the first lecture with a discussion of what kind of collaboration is acceptable (working on solving the problems together) and what is not (copying anyone’s work, or any solutions you find online — you have to write up your own thoughts). I’ve also, in recent years, put an “ethics” problem on the first problem set, which lists various scenarios and asks which ones violate the collaboration policy and why. Students always get this question right. And, I say what I say in the previous paragraph. But it doesn’t help.
+Just about every year, we discover (exactly) one cheating incident where a student finds solutions online and copies them. I suspect it’s the only one, because it’s honestly pretty easy to notice when the student solution is just like the one I wrote. In general, the student admits what they’ve done as soon as they’re confronted, expresses remorse, and explains that it’s just because they were under so much pressure and the course is really hard.
+The students’ excuses, sadly, are true. I don’t condone this behavior, and we always send these students up before the office of student conduct. But I do understand this behavior: MIT is a place which prizes academic achievement above everything, and when you’re not achieving you feel tremendous pressure to do something about it. It’s a shame, because when you take away this pressure (I see this between semesters) the students turn into brilliant and enthusiastic people who just love learning for its own sake. I wish we could detach the learning that they all love from the assessment that they all hate, but nobody has solved that problem yet.
+```
+
+<p>
+I have similar policies to this MIT algorithm teacher.  I am trying to find the master algorithm of motivation and learning.
+
+I want you to remember my policies…
+1. 50% for attending class and doing.  A ‘C’ grade for an entire trimester of doing nothing
+2. A ‘B’ for any reasonable effort, that effort can be ON assignment or ON almost anything technical
+3. An ‘A’ for consistently improving on assignments that are within my suggested task.  Ss I have stated a positive  slope.
+4. An ‘A’ and recommendation for doing things beyond tasks or special service in classroom.  I believe you will know when you have reached this level.
+5. Then finally, a zero if you copy, cheat, bear false witness of your own work, or bear false witness toward another’s work.  Picking this option I believe has led to sorrow for many in recent weeks.
+
+These are just my policies.  Nothing is final and I am willing to give time, help, or advice on how to overcome obstacles.  In fact, it is part of a covenant I have made with God to live a life of virtue, honoring my wife and family, and serving each of you as individuals.  I am not bound by a policy.  I am adapting this policy for many.
+
+In 2004, my 1st wife became terminally ill and died.  At the time I had a child in High School, Middle School, and Elementary.  The company had policies for work and expectations for performance.  I am grateful for the many friends and colleagues that did not bind me to policy.
+
+I have many faults…. I often say what I am thinking… I tend to tease…. I can get upset when I feel I am unfairly challenged or targeted …. I use colloquial expressions that have passed there time… I have experienced depression creeps into my life when things go wrong…. To this depression fault on Thu and Fri last week I was in a bad place with regards to continuing with Teaching.
+
+However I spent my weekend looking for guidance.  I spent time at the Temple, and listened to 10 hours of talks to reform and improve myself.  Thus, I have realized this place, Del Norte HS, is a place that I can do good.  Even if some do not like me, or are not willing to bear differences of my classroom style, and feel it is their right to discredit this situation.  I feel I am doing much good.  I apologize to those who feel uncomfortable in my class or in my presence.  I will do all I can to try to get administration and/or counseling to assist you with your burden.  Or, I will work with you on a deal that makes you reach your academic goals and strives minimizes your discomfort.  I encourage you to work with me, not against me.  I am striving to be a better teacher and person.  In fact, I have plans for 3 weeks of training this summer.
+
+I hope you can forgive me for my faults.  From here, my hope is that we can establish a positive and spirited momentum.  A momentum that is rooted on helping each other.  We are in a journey to improve ourselves, improve each other, become thinkers and be doers.  I believe in each of you and your potential for greatness.  Today and for the remainder of the year I ride looking forward, I hope you will join.
+
+Code Code Code
+
+
+</p>
+
