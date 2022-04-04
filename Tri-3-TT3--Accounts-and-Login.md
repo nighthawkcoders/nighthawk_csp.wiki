@@ -135,6 +135,20 @@ def logout():
     logout_user()  # removes login state of user from session
 ```
 
+```HTML
+            <div class="p-5 mb-4 bg-light text-dark rounded-3">
+                <form method="POST" ID="login" action={{url_for('crud.crud_login')}}>
+                    <table>
+                        <tr><th><label for="email">Email</label></th></tr>
+                        <tr><td><input type="email" id='email' name="email" size="20" required></td></tr>
+                        <tr><th><label for="password">Password</label></th></tr>
+                        <tr><td><input type="password" id="password" name="password" size="20" required></td></tr>
+                        <tr><th><input type="submit" value="Submit"></th></tr>
+                        <tr><td><a href={{url_for('crud.crud_authorize')}}>Sign Up</a></td></tr>
+```
+
+                    
+
 ### TT3 Challenges/Hacks:  
 Hack #1 Add Phone Number to Sign Up screen  
 Hack #2 Add logout to CRUD screen  
