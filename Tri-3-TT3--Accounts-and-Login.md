@@ -56,9 +56,12 @@ login_manager.init_app(app)
 
 ```python
 
-from flask_login import UserMixin
-# from flask_login import current_user, login_user, logout_user
-from __init__ import app, db
+# query.py
+
+from __init__ import login_manager, db
+from cruddy.model import Users
+from flask_login import current_user, login_user, logout_user
+
 
 
 # this function is needed for Flask-Login to work.
@@ -69,33 +72,27 @@ def model_user_loader(user_id):
         return Users.query.get(user_id)
     return None
 
-```
-```python
 
-from flask_login import current_user, login_user, logout_user
-
-# check for user in database
-def is_user(email, password):
-    # query email and return user record
-    user_record = user_by_email(email)
-    # if user record found, check if password is correct
-    return user_record and Users.is_password_match(user_record, password)
-
-
-# if login url, show phones table only
+# login user based off of email and password
 def login(email, password):
-    # Bypass if user is logged in
-    # The property is_authenticated should return True if the user is authenticated, i.e. they have provided valid credentials. 
-    # (Only authenticated users will fulfill the criteria of login_required).
-    if current_user.is_authenticated:
+    # sequence of checks
+    if current_user.is_authenticated:  # return true if user is currently logged in
         return True
-    # Login evaluation
-    # Once a user has authenticated, you log them in with the login_user function.
-    if is_user(email, password):
-        login_user(user_by_email(email))  # set flask login user
+    elif is_user(email, password):  # return true if email and password match
+        user_row = user_by_email(email)
+        login_user(user_row)  # sets flask login_user
         return True
-    else:
+    else:  # default condition is any failure
         return False
+
+
+# this function is needed for Flask-Login to work.
+@login_manager.user_loader
+def user_loader(user_id):
+    """Check if user login status on each page protected by @login_required."""
+    if user_id is not None:
+        return Users.query.get(user_id)
+    return None
 
 
 # Authorise new user requires user_name, email, password
@@ -107,7 +104,7 @@ def authorize(name, email, password):
             name=name,
             email=email,
             password=password,
-            phone="1234567890"
+            phone="1234567890"  # this should be added to authorize.html
         )
         # encrypt their password and add it to the auth_user object
         auth_user.create()
@@ -115,14 +112,27 @@ def authorize(name, email, password):
 
 
 # logout user
-# User will be logged out, and any cookies for user's session will be cleaned up.
 def logout():
-    logout_user()  # remove flask login user
+    logout_user()  # removes login state of user from session
+```
+
+```python
+
+# model.py
+
+from flask_login import UserMixin
+
+
+# required for login_user, overrides id (login_user default) to implemented userID
+def get_id(self):
+    return self.userID
+
+
 
 ```
 
 ### TT3 Challenges/Hacks:  
-Hack #1 Add Phone Number to Sign Up screen
-Hack #2 Add logout to CRUD screen
-Hack #3 Add login_required to another portion of project
+Hack #1 Add Phone Number to Sign Up screen  
+Hack #2 Add logout to CRUD screen  
+Hack #3 Add login_required to another portion of project  
  
