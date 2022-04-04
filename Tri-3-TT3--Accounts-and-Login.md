@@ -34,7 +34,8 @@ from werkzeug.security import generate_password_hash, check_password_hash
 # 
 ## Flask_Login
 ### Flask-Login provides user session management for Flask. It handles the common tasks of logging in, logging out, and remembering your users’ sessions over extended periods of time. 
- 
+
+[__init__.py](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/__init__.py) 
 ```python
 # __init__.py
 
@@ -52,7 +53,7 @@ login_manager = LoginManager()
 login_manager.init_app(app)
 
 ```
-
+[model.py](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/cruddy/model.py)
 ```python
 
 # model.py
@@ -73,6 +74,7 @@ def get_id(self):
 
 ```
 
+[query.py](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/cruddy/query.py)
 ```python
 
 # query.py
@@ -136,6 +138,7 @@ def logout():
     logout_user()  # removes login state of user from session
 ```
 
+[authorize.html](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/cruddy/templates/cruddy/authorize.html)
 ```HTML
 # authorize.html
 
