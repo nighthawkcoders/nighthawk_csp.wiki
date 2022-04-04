@@ -1,8 +1,8 @@
 # Preparing for the Finish Line
 
-* Steve Jobs Founder of Apple Computer 2 minutes: [Thinker Doer](https://www.google.com/search?q=Steve+Jobs+Thinker+Doers&oq=Steve+Jobs+Thinker+Doers&aqs=chrome..69i57.16126j0j7&sourceid=chrome&ie=UTF-8#kpvalbx=_kTZKYoe0KoKckPIPlJWX-Aw20).   What is your takeaway?
-
 <p>
+Steve Jobs Founder of Apple Computer 2 minutes: [Thinker Doer](https://www.google.com/search?q=Steve+Jobs+Thinker+Doers&oq=Steve+Jobs+Thinker+Doers&aqs=chrome..69i57.16126j0j7&sourceid=chrome&ie=UTF-8#kpvalbx=_kTZKYoe0KoKckPIPlJWX-Aw20).   What is your takeaway?
+
 Something happened to me last Thursday. I was tagged as having said something inappropriate.  This put in state of depression.  I even spent big portions of Friday crying.  Praying, listening and soul searching during this weekend I have learned that I can’t quit or linger in depression or in stay in self pity because of something that was said about me.  No matter how much it hurts me inside. Also, I won't be able to make it go away.
 
 I have learned this weekend that just because I have tried to be good and dedicate a second career to others, this in itself does not entitle me to be isolated from criticism and dislike.  I am now willing to accept that internal pain and go forward with a renewed positive and spirited momentum.  I am comfortable in what I have said or not said.  I listened to a speaker who spoke about riding a bicycle, don't look back or at the peddles.  Look at the road ahead.  This is the way to enjoy the ride.
