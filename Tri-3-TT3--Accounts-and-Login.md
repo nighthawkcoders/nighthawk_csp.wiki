@@ -39,11 +39,9 @@ from werkzeug.security import generate_password_hash, check_password_hash
 ```python
 # __init__.py  
 from flask import Flask  
-..
 
 # Setup of key Flask object (app)
 app = Flask(__name__)
-..
 
 from flask_login import LoginManager
 
@@ -69,7 +67,7 @@ login_manager.init_app(app)
 # for all of these properties and methods.
 
 from flask_login import UserMixin
-#Users DB is a collection Data Structure
+# Users DB is a collection Data Structure
 class Users(UserMixin, db.Model):
     # define the Users schema
     userID = db.Column(db.Integer, primary_key=True)
