@@ -32,7 +32,7 @@ from werkzeug.security import generate_password_hash, check_password_hash
 
 # 
 ## Flask_Login
-### Flask-Login provides user session management for Flask. It handles the common tasks of logging in, logging out, and remembering your users’ sessions over extended periods of time. 
+### Flask_Login provides user session management for Flask. It handles the common tasks of logging in, logging out, and remembering your users’ sessions over extended periods of time. 
 
 [__init__.py](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/__init__.py) 
 ```python
@@ -139,7 +139,7 @@ def logout():
 ```
 
 [authorize.html](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/cruddy/templates/cruddy/authorize.html)
-```HTML
+```python
 # authorize.html
 
 <div class="container bg-secondary py-4">
@@ -166,10 +166,11 @@ def logout():
 ```python
 
 flask_login.login_required(func)[source]
-#If you decorate a view with this, it will ensure that the current user is logged in and authenticated before calling the actual view. (If they are not, it calls the LoginManager.unauthorized callback.). 
+#If you decorate a view with this, it will ensure that the current user is logged in and authenticated before calling the actual view. 
+#(If they are not, it calls the LoginManager.unauthorized callback.). 
 # Use this example for Hack #3.
 @app_crud.route('/')
-@login_required  # Flask-Login uses this decorator to restrict acess to logged in users
+@login_required  # Flask-Login uses this decorator to restrict access to logged in users
 def crud():
     """obtains all Users from table and loads Admin Form"""
     return render_template("crud.html", table=users_all())
