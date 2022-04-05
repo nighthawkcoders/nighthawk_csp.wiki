@@ -205,4 +205,4 @@ Additional features that you can add to your sponsor project.
 * Add a "Remember Me" to the logon page
 * Validate email/password on login page
 * Validate email, check for duplicate on sign up page
-* Add 
+
