@@ -91,7 +91,9 @@ from flask_login import current_user, login_user, logout_user
 
 
 # this function is needed for Flask-Login to work.
-# User_loader callback. This callback is used to reload the user object from the user ID stored in the session. It should take the str ID of a user, and return the corresponding user object. It should return None (not raise an exception) if the ID is not valid.
+# User_loader callback. This callback is used to reload the user object from the user ID stored in the session.   
+# It should take the str ID of a user, and return the corresponding user object.  
+# It should return None (not raise an exception) if the ID is not valid.  
 @login_manager.user_loader
 def model_user_loader(user_id):
     """Check if user is logged-in on every page load."""
