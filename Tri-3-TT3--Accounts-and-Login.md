@@ -92,8 +92,6 @@ from __init__ import login_manager, db
 from cruddy.model import Users
 from flask_login import current_user, login_user, logout_user
 
-
-
 # this function is needed for Flask-Login to work.
 # User_loader callback. This callback is used to reload the user object from the user ID stored in the session.   
 # It should take the str ID of a user, and return the corresponding user object.  
@@ -104,7 +102,6 @@ def model_user_loader(user_id):
     if user_id is not None:
         return Users.query.get(user_id)
     return None
-
 
 # login user based off of email and password
 def login(email, password):
@@ -128,7 +125,7 @@ def user_loader(user_id):
     return None
 
 
-# Authorise new user requires user_name, email, password
+# Authorize new user requires user_name, email, password
 def authorize(name, email, password):
     if is_user(email, password):
         return False
