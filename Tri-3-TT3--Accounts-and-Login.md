@@ -63,10 +63,10 @@ login_manager.init_app(app)
 ```python
 
 # model.py
-#The class that you use to represent users needs to implement these properties and methods:  
-#is_authenticated, is_active, is_anonymous, get_id()
-#To make implementing a user class easier, you can inherit from UserMixin, which provides default implementations  
-#for all of these properties and methods.
+# The class that you use to represent users needs to implement these properties and methods:  
+# is_authenticated, is_active, is_anonymous, get_id()
+# To make implementing a user class easier, you can inherit from UserMixin, which provides default implementations  
+# for all of these properties and methods.
 
 from flask_login import UserMixin
 #Users DB is a collection Data Structure
@@ -180,8 +180,8 @@ def logout():
 ```python
 
 flask_login.login_required
-#If you decorate a view with this, it will ensure that the current user is logged in and authenticated before calling the actual view. 
-#(If they are not, it calls the LoginManager.unauthorized callback.). 
+# If you decorate a view with this, it will ensure that the current user is logged in and authenticated before calling the actual view. 
+# (If they are not, it calls the LoginManager.unauthorized callback.). 
 # Use this example for Hack #3.
 @app_crud.route('/')
 @login_required  # Flask-Login uses this decorator to restrict access to logged in users
