@@ -31,7 +31,7 @@ from werkzeug.security import generate_password_hash, check_password_hash
 ```
 
 # 
-## Flask_Login
+## [Flask_Login](https://flask-login.readthedocs.io/en/latest/)
 ### Flask_Login provides user session management for Flask. It handles the common tasks of logging in, logging out, and remembering your("Remember Me")  users’ sessions over extended periods of time. 
 
 [__init__.py](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/__init__.py) 
@@ -62,6 +62,10 @@ login_manager.init_app(app)
 ```python
 
 # model.py
+The class that you use to represent users needs to implement these properties and methods:  
+is_authenticated, is_active, is_anonymous, get_id()
+To make implementing a user class easier, you can inherit from UserMixin, which provides default implementations  
+for all of these properties and methods.
 
 from flask_login import UserMixin
 
