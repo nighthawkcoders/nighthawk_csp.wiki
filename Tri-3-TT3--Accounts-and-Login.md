@@ -32,7 +32,7 @@ from werkzeug.security import generate_password_hash, check_password_hash
 ```
 
 # 
-## Flask_Login [Click here for more in Flask_Login](https://flask-login.readthedocs.io/en/latest/)
+## Flask_Login [Click here for [Flask_Login Documentation](https://flask-login.readthedocs.io/en/latest/)
 ### Flask_Login provides user session management for Flask. It handles the common tasks of logging in, logging out, and remembering your("Remember Me")  users’ sessions over extended periods of time. 
 
 [__init__.py](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/__init__.py) 
