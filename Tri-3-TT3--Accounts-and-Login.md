@@ -197,11 +197,11 @@ def unauthorized():
                  
 ### TT3 Challenges/Hacks:  
 Hack #1 Add Phone Number to Sign Up screen  
-Hack #2 Add logout to CRUD screen  
+Hack #2 Add logout to CRUD screen . Display logged in User on top of CRUD Page
 Hack #3 Add login_required to another portion of project  
 
 Additional features that you can add to your sponsor project.
-* Display logged in User on top of CRUD Page
+* Display logged in User on top of (CRUD) Page
 * Add a "Remember Me" to the logon page
 * Validate email/password on login page
 * Validate email, check for duplicate on sign up page
