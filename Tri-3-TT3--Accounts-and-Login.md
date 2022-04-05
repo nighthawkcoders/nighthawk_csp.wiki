@@ -176,7 +176,7 @@ def logout():
 [app_crud.py](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/cruddy/app_crud.py#L22-L33)
 ```python
 
-flask_login.login_required(func)[source]
+flask_login.login_required
 #If you decorate a view with this, it will ensure that the current user is logged in and authenticated before calling the actual view. 
 #(If they are not, it calls the LoginManager.unauthorized callback.). 
 # Use this example for Hack #3.
