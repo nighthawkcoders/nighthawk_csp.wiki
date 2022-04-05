@@ -36,7 +36,13 @@ from werkzeug.security import generate_password_hash, check_password_hash
 
 [__init__.py](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/__init__.py) 
 ```python
-# __init__.py
+# __init__.py  
+from flask import Flask  
+..
+
+# Setup of key Flask object (app)
+app = Flask(__name__)
+..
 
 from flask_login import LoginManager
 
