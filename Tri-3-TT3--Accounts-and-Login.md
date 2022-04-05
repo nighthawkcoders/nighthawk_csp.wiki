@@ -63,13 +63,13 @@ login_manager.init_app(app)
 ```python
 
 # model.py
-The class that you use to represent users needs to implement these properties and methods:  
-is_authenticated, is_active, is_anonymous, get_id()
-To make implementing a user class easier, you can inherit from UserMixin, which provides default implementations  
-for all of these properties and methods.
+#The class that you use to represent users needs to implement these properties and methods:  
+#is_authenticated, is_active, is_anonymous, get_id()
+#To make implementing a user class easier, you can inherit from UserMixin, which provides default implementations  
+#for all of these properties and methods.
 
 from flask_login import UserMixin
-*Users DB is a collection Data Structure
+#Users DB is a collection Data Structure
 class Users(UserMixin, db.Model):
     # define the Users schema
     userID = db.Column(db.Integer, primary_key=True)
@@ -119,6 +119,9 @@ def login(email, password):
 
 
 # this function is needed for Flask-Login to work.
+# User_loader callback. This callback is used to reload the user object from the user ID stored in the session.   
+# It should take the str ID of a user, and return the corresponding user object.  
+# It should return None (not raise an exception) if the ID is not valid. 
 @login_manager.user_loader
 def user_loader(user_id):
     """Check if user login status on each page protected by @login_required."""
