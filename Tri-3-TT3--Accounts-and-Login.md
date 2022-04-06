@@ -188,16 +188,18 @@ def user_loader(user_id):
 # Authorize new user requires user_name, email, password
 def authorize(name, email, password):
     if is_user(email, password):
-        return False # user/email already in DB
+        return False   #email already exist in DB
     else:
         # auth_user is an object of class Users
+
         auth_user = Users(
             name=name,
             email=email,
             password=password,
             phone="1234567890"  # this should be added to authorize.html Hack #1
         )
-        # encrypt their password and add it to the auth_user object
+        # Password is encrypted in the init method of the class with self.set_password(password)
+        # Add it to the auth_user object
         auth_user.create()
         return True
 
