@@ -1,4 +1,4 @@
-## MVC with Users DB and Login Screens
+## MVC - Users Accounts(DB with password encryption) and Login Screens
 
 ### MVC - Initial Setup
 [__init__.py](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/__init__.py) 
