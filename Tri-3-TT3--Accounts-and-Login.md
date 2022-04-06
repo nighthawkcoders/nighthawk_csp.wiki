@@ -44,7 +44,7 @@ class Users(UserMixin, db.Model):
     password = db.Column(db.String(255), unique=False, nullable=False)
     phone = db.Column(db.String(255), unique=False, nullable=False)
 
-    # constructor of a User object, initializes of instance variables within object
+    # constructor of a User object, initializes instance variables within object
     def __init__(self, name, email, password, phone):
         self.name = name
         self.email = email
@@ -126,6 +126,9 @@ from werkzeug.security import generate_password_hash, check_password_hash
 ```
 
 [app_crud.py](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/cruddy/app_crud.py#L22-L33)
+
+### The SQL CRUD under Data on nighthawkcodingsociety.com/crud/ will now need a login with @login_required 
+
 ```python
 
 flask_login.login_required
@@ -134,12 +137,11 @@ flask_login.login_required
 # Use this example for Hack #3.
 @app_crud.route('/')
 @login_required  # Flask-Login uses this decorator to restrict access to logged in users
-# The SQL CRUD under Data on nighthawkcodingsociety.com/crud/ will now need a login with @login_required 
 def crud():
     """obtains all Users from table and loads Admin Form"""
     return render_template("crud.html", table=users_all())
 
-
+# Unauthorised users do not get access to the SQL CRUD
 # Flask-Login directs unauthorised users to this unauthorized_handler
 @login_manager.unauthorized_handler
 def unauthorized():
@@ -191,7 +193,6 @@ def authorize(name, email, password):
         return False   #email already exist in DB
     else:
         # auth_user is an object of class Users
-
         auth_user = Users(
             name=name,
             email=email,
