@@ -135,7 +135,7 @@ from werkzeug.security import generate_password_hash, check_password_hash
 
 ----
 
-### MVC - CONTROL, view driver
+### MVC - CONTROL, View Driver
 
 #### [app_crud.py](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/cruddy/app_crud.py#L22-L33) under Data on nighthawkcodingsociety.com will now need a login with @login_required 
 
@@ -162,7 +162,7 @@ def unauthorized():
 
 ----
 
-### MVC - CONTROL, model driver
+### MVC - CONTROL, Model Driver
 
 [query.py](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/cruddy/query.py)
 ```python
@@ -224,7 +224,19 @@ def logout():
 ```
 
 ----
-              
+### In a nutshell, how can we add authentication to our Flask app: 
+Initialize with  
+1. Use the Flask-Login library for session management   
+2. Use the built-in Flask utility for hashing passwords   
+Create Model  
+3. Use Flask-SQLAlchemy to create a User model.  
+Create Views 
+4.Create sign-up and login forms for the users to create accounts and log in  
+5. Add protected pages to the app for logged in users only  
+For Control(check against DB):  
+6. Flash error messages back to users when something goes wrong (email exists when on sign-up page or incorrect email/pwd on login page)
+7. Use information from the user’s account to display on the profile page
+
 ### TT3 Challenges/Hacks:  
 Hack #1 Add Phone Number to Sign Up screen  
 Hack #2 Add logout to CRUD screen. Display logged in User on top of CRUD Page  
