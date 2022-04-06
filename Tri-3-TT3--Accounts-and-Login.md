@@ -232,7 +232,7 @@ In a nutshell, how can we add authentication to our Flask app:
   * Create sign-up and login forms for the users to create accounts and log in
   * Add protected pages to the app for logged in users only
 * For Control(check against DB):
-  * Flash error messages back to users when something goes wrong (email exists when on sign-up page or incorrect email/pwd on login page)
+  * Flash error messages back to users when something goes wrong (email exists when on sign-up page or incorrect email/pwd when on login page)
   * Use information from the user’s account to display on the profile page
 * Logout user
 
