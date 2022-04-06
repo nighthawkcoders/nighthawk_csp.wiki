@@ -230,12 +230,13 @@ Initialize with
 2. Use the built-in Flask utility for hashing passwords   
 Create Model  
 3. Use Flask-SQLAlchemy to create a User model.  
-Create Views 
+Create Views  
 4.Create sign-up and login forms for the users to create accounts and log in  
 5. Add protected pages to the app for logged in users only  
 For Control(check against DB):  
-6. Flash error messages back to users when something goes wrong (email exists when on sign-up page or incorrect email/pwd on login page)
-7. Use information from the user’s account to display on the profile page
+6. Flash error messages back to users when something goes wrong (email exists when on sign-up page or incorrect email/pwd on login page)  
+7. Use information from the user’s account to display on the profile page  
+8. Logout user
 
 ### TT3 Challenges/Hacks:  
 Hack #1 Add Phone Number to Sign Up screen  
