@@ -44,13 +44,20 @@ class Users(UserMixin, db.Model):
     password = db.Column(db.String(255), unique=False, nullable=False)
     phone = db.Column(db.String(255), unique=False, nullable=False)
 
+    # constructor of a User object, initializes of instance variables within object
+    def __init__(self, name, email, password, phone):
+        self.name = name
+        self.email = email
+        self.set_password(password)
+        self.phone = phone
+
 # required for login_user, overrides id (login_user default) to implemented userID
 # The method get_id() must return a str that uniquely identifies this user, and can be used to load the user from the user_loader callback.
 def get_id(self):
     return self.userID
 
 ```
-## Hashing Passwords With Werkzeug
+## Hashing Passwords With Werkzeug(German meaning Tools)
 
 Any time you want to login to a website/app, you need a password. It's very important not to store passwords as-is in a database, instead you need to do something called hashing which converts the password into a hash which is a big long string of text and characters.
 
@@ -181,8 +188,9 @@ def user_loader(user_id):
 # Authorize new user requires user_name, email, password
 def authorize(name, email, password):
     if is_user(email, password):
-        return False
+        return False # user/email already in DB
     else:
+        # auth_user is an object of class Users
         auth_user = Users(
             name=name,
             email=email,
