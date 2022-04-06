@@ -127,7 +127,7 @@ from werkzeug.security import generate_password_hash, check_password_hash
 
 [app_crud.py](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/cruddy/app_crud.py#L22-L33)
 
-### The SQL CRUD under Data on nighthawkcodingsociety.com/crud/ will now need a login with @login_required 
+### [SQL CRUD](https://nighthawkcodingsociety.com/crud/) under Data on nighthawkcodingsociety.com will now need a login with @login_required 
 
 ```python
 
