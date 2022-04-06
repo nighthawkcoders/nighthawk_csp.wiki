@@ -1,3 +1,8 @@
+## Flask_Login [Click here for Flask_Login Documentation](https://flask-login.readthedocs.io/en/latest/)
+### Flask_Login provides user session management for Flask. It handles the common tasks of logging in, logging out, and remembering your("Remember Me")  users’ sessions over extended periods of time. 
+
+----
+
 ## MVC - Users Accounts(DB with password encryption) and Login Screens
 [https://csp.nighthawkcodingsociety.com/crud/](https://csp.nighthawkcodingsociety.com/crud/)
 
@@ -24,6 +29,9 @@ login_manager = LoginManager()
 login_manager.init_app(app)
 
 ```
+
+----
+
 ### MVC - MODEL
 
 [model.py](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/cruddy/model.py)
@@ -91,10 +99,7 @@ from werkzeug.security import generate_password_hash, check_password_hash
         return result
 ```
 
-# 
-### Flask_Login [Click here for Flask_Login Documentation](https://flask-login.readthedocs.io/en/latest/)
-### Flask_Login provides user session management for Flask. It handles the common tasks of logging in, logging out, and remembering your("Remember Me")  users’ sessions over extended periods of time. 
-
+----
 
 ### MVC - VIEW
 
@@ -128,6 +133,8 @@ from werkzeug.security import generate_password_hash, check_password_hash
             </div>
 ```
 
+----
+
 ### MVC - CONTROL, view driver
 
 #### [app_crud.py](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/cruddy/app_crud.py#L22-L33) under Data on nighthawkcodingsociety.com will now need a login with @login_required 
@@ -152,6 +159,8 @@ def unauthorized():
     return redirect(url_for('crud.crud_login'))
 
 ```
+
+----
 
 ### MVC - CONTROL, model driver
 
@@ -213,6 +222,8 @@ Hack #2 Add logout to CRUD screen
 def logout():
     logout_user()  # removes login state of user from session
 ```
+
+----
               
 ### TT3 Challenges/Hacks:  
 Hack #1 Add Phone Number to Sign Up screen  
@@ -224,5 +235,6 @@ Additional features that you can add to your sponsor project.
 * Validate email/password on login page
 * Validate email, check for duplicate email on sign up page
 * Add Login/Logout to navbar(grey one out)
+* Add lock symbol to menu items when running as anonymous
 
 
