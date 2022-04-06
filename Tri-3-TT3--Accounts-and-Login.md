@@ -128,11 +128,9 @@ from werkzeug.security import generate_password_hash, check_password_hash
             </div>
 ```
 
-### MVC - CONTROL for view
+### MVC - CONTROL, view driver
 
-[app_crud.py](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/cruddy/app_crud.py#L22-L33)
-
-#### [SQL CRUD](https://csp.nighthawkcodingsociety.com/crud/) under Data on nighthawkcodingsociety.com will now need a login with @login_required 
+#### [app_crud.py](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/cruddy/app_crud.py#L22-L33) under Data on nighthawkcodingsociety.com will now need a login with @login_required 
 
 ```python
 
@@ -155,7 +153,7 @@ def unauthorized():
 
 ```
 
-### MVC - CONTROL for model
+### MVC - CONTROL, model driver
 
 [query.py](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/cruddy/query.py)
 ```python
