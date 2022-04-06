@@ -222,13 +222,13 @@ Hack #2 Add logout to CRUD screen
 def logout():
     logout_user()  # removes login state of user from session
 ```
-In a nutshell, how can we add authentication to our Flask app:
+In a nutshell, how can we add authentication to our Flask app:  
 Initialize with
 1. Use the Flask-Login library for session management
 2. Use the built-in Flask utility for hashing passwords
 Create Model
-3. Use Flask-SQLAlchemy to create a User model.
-Create Views
+3. Use Flask-SQLAlchemy to create a User model. Add password encryption with werkzeug.security  
+Create Views  
 4. Create sign-up and login forms for the users to create accounts and log in
 5. Add protected pages to the app for logged in users only
 For Control(check against DB):
