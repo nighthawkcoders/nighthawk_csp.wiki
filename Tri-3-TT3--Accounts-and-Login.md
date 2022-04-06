@@ -83,6 +83,52 @@ from werkzeug.security import generate_password_hash, check_password_hash
 ### Flask_Login provides user session management for Flask. It handles the common tasks of logging in, logging out, and remembering your("Remember Me")  users’ sessions over extended periods of time. 
 
 
+[authorize.html](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/cruddy/templates/cruddy/authorize.html)
+```python
+# authorize.html
+
+<div class="container bg-secondary py-4">
+            <div class="p-5 mb-4 bg-light text-dark rounded-3">
+                <form method="POST" ID="authUser" action={{url_for('crud.crud_authorize')}} >
+                    <table>
+                        <tr><th><label for="user_name">Username</label></th></tr>
+                        <tr><td><input type="text" id='user_name' name="user_name" size="20" required></td></tr>
+                        <tr><th><label for="email">Email</label></th></tr>
+                        <tr><td><input type="email" id="email" name="email" size="20" required></td></tr>
+                        Hack #1 Add Phone Number to Sign Up screen  
+                        <tr><th><label for="password1">Password</label></th></tr>
+                        <tr><td><input type="password" id='password1' name="password1" size="20" required></td></tr>
+                        <tr><th><label for="password2">Password Confirmation</label></th></tr>
+                        <tr><td><input type="password" id='password2' name="password2" size="20" required></td></tr>
+                        <tr><th><input type="submit" value="Submit"></th></tr>
+                        <tr><td><a href={{url_for('crud.crud_login')}}>Log In</a></td></tr>
+                    </table>
+                </form>
+            </div>
+```
+
+[app_crud.py](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/cruddy/app_crud.py#L22-L33)
+```python
+
+flask_login.login_required
+# If you decorate a view(route) with this, it will ensure that the current user is logged in and authenticated before calling the actual view. 
+# (If they are not, it calls the LoginManager.unauthorized callback.). 
+# Use this example for Hack #3.
+@app_crud.route('/')
+@login_required  # Flask-Login uses this decorator to restrict access to logged in users
+def crud():
+    """obtains all Users from table and loads Admin Form"""
+    return render_template("crud.html", table=users_all())
+
+
+# Flask-Login directs unauthorised users to this unauthorized_handler
+@login_manager.unauthorized_handler
+def unauthorized():
+    """Redirect unauthorized users to Login page."""
+    return redirect(url_for('crud.crud_login'))
+
+```
+
 
 [query.py](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/cruddy/query.py)
 ```python
@@ -139,53 +185,7 @@ Hack #2 Add logout to CRUD screen
 def logout():
     logout_user()  # removes login state of user from session
 ```
-
-[authorize.html](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/cruddy/templates/cruddy/authorize.html)
-```python
-# authorize.html
-
-<div class="container bg-secondary py-4">
-            <div class="p-5 mb-4 bg-light text-dark rounded-3">
-                <form method="POST" ID="authUser" action={{url_for('crud.crud_authorize')}} >
-                    <table>
-                        <tr><th><label for="user_name">Username</label></th></tr>
-                        <tr><td><input type="text" id='user_name' name="user_name" size="20" required></td></tr>
-                        <tr><th><label for="email">Email</label></th></tr>
-                        <tr><td><input type="email" id="email" name="email" size="20" required></td></tr>
-                        Hack #1 Add Phone Number to Sign Up screen  
-                        <tr><th><label for="password1">Password</label></th></tr>
-                        <tr><td><input type="password" id='password1' name="password1" size="20" required></td></tr>
-                        <tr><th><label for="password2">Password Confirmation</label></th></tr>
-                        <tr><td><input type="password" id='password2' name="password2" size="20" required></td></tr>
-                        <tr><th><input type="submit" value="Submit"></th></tr>
-                        <tr><td><a href={{url_for('crud.crud_login')}}>Log In</a></td></tr>
-                    </table>
-                </form>
-            </div>
-```
-
-[app_crud.py](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/cruddy/app_crud.py#L22-L33)
-```python
-
-flask_login.login_required
-# If you decorate a view(route) with this, it will ensure that the current user is logged in and authenticated before calling the actual view. 
-# (If they are not, it calls the LoginManager.unauthorized callback.). 
-# Use this example for Hack #3.
-@app_crud.route('/')
-@login_required  # Flask-Login uses this decorator to restrict access to logged in users
-def crud():
-    """obtains all Users from table and loads Admin Form"""
-    return render_template("crud.html", table=users_all())
-
-
-# Flask-Login directs unauthorised users to this unauthorized_handler
-@login_manager.unauthorized_handler
-def unauthorized():
-    """Redirect unauthorized users to Login page."""
-    return redirect(url_for('crud.crud_login'))
-
-```
-                 
+              
 ### TT3 Challenges/Hacks:  
 Hack #1 Add Phone Number to Sign Up screen  
 Hack #2 Add logout to CRUD screen. Display logged in User on top of CRUD Page  
