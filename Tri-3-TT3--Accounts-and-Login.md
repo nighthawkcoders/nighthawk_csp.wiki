@@ -223,18 +223,18 @@ def logout():
     logout_user()  # removes login state of user from session
 ```
 In a nutshell, how can we add authentication to our Flask app:  
-Initialize with
-1. Use the Flask-Login library for session management
-2. Use the built-in Flask utility for hashing passwords
-Create Model
-3. Use Flask-SQLAlchemy to create a User model. Add password encryption with werkzeug.security  
-Create Views  
-4. Create sign-up and login forms for the users to create accounts and log in
-5. Add protected pages to the app for logged in users only
-For Control(check against DB):
-6. Flash error messages back to users when something goes wrong (email exists when on sign-up page or incorrect email/pwd on login page)
-7. Use information from the user’s account to display on the profile page
-8. Logout user
+* Initialize with  
+   * Use the Flask-Login library for session management  
+   * Use the built-in Flask utility for hashing passwords  
+* Create Model  
+  * Use Flask-SQLAlchemy to create a User model. Add password encryption with werkzeug.security  
+* Create Views    
+  * Create sign-up and login forms for the users to create accounts and log in
+  * Add protected pages to the app for logged in users only
+* For Control(check against DB):
+  * Flash error messages back to users when something goes wrong (email exists when on sign-up page or incorrect email/pwd on login page)
+  * Use information from the user’s account to display on the profile page
+* Logout user
 
 ### TT3 Challenges/Hacks:  
 Hack #1 Add Phone Number to Sign Up screen  
