@@ -90,8 +90,13 @@ from werkzeug.security import generate_password_hash, check_password_hash
 ### MVC - VIEW
 
 [authorize.html](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/cruddy/templates/cruddy/authorize.html)
+
+<img width="161" alt="image" src="https://user-images.githubusercontent.com/88572244/161886318-79bb0d30-8dbd-4c93-a9d0-5acf0efef88b.png">
+
 ```python
 # authorize.html
+
+# The ocnventional HTML Sign-up screen 
 
 <div class="container bg-secondary py-4">
             <div class="p-5 mb-4 bg-light text-dark rounded-3">
@@ -101,7 +106,7 @@ from werkzeug.security import generate_password_hash, check_password_hash
                         <tr><td><input type="text" id='user_name' name="user_name" size="20" required></td></tr>
                         <tr><th><label for="email">Email</label></th></tr>
                         <tr><td><input type="email" id="email" name="email" size="20" required></td></tr>
-                        Hack #1 Add Phone Number to Sign Up screen  
+                        Hack #1 Add Phone Number to Sign-Up screen  
                         <tr><th><label for="password1">Password</label></th></tr>
                         <tr><td><input type="password" id='password1' name="password1" size="20" required></td></tr>
                         <tr><th><label for="password2">Password Confirmation</label></th></tr>
