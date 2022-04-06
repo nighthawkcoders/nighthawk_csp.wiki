@@ -103,7 +103,7 @@ from werkzeug.security import generate_password_hash, check_password_hash
 
 ### MVC - VIEW
 
-[authorize.html](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/cruddy/templates/cruddy/authorize.html)
+[authorize.html](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/cruddy/templates/cruddy/authorize.html), 
 [login.html](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/cruddy/templates/cruddy/login.html)
 
 <img width="161" alt="image" src="https://user-images.githubusercontent.com/88572244/161886318-79bb0d30-8dbd-4c93-a9d0-5acf0efef88b.png">
