@@ -48,7 +48,7 @@ class Users(UserMixin, db.Model):
     def __init__(self, name, email, password, phone):
         self.name = name
         self.email = email
-        self.set_password(password)
+        self.set_password(password) #encrypt password
         self.phone = phone
 
 # required for login_user, overrides id (login_user default) to implemented userID
@@ -57,7 +57,7 @@ def get_id(self):
     return self.userID
 
 ```
-## Hashing Passwords With Werkzeug(German meaning Tools)
+## Hashing Passwords With Werkzeug(German word meaning Tools)
 
 Any time you want to login to a website/app, you need a password. It's very important not to store passwords as-is in a database, instead you need to do something called hashing which converts the password into a hash which is a big long string of text and characters.
 
