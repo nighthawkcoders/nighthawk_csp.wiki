@@ -1,4 +1,6 @@
-## MODEL
+## MVC with Users DB and Login Screens
+
+### MVC - Initial Setup
 [__init__.py](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/__init__.py) 
 ```python
 # __init__.py  
@@ -21,6 +23,8 @@ login_manager = LoginManager()
 login_manager.init_app(app)
 
 ```
+### MVC - MODEL
+
 [model.py](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/cruddy/model.py)
 ```python
 
@@ -83,6 +87,8 @@ from werkzeug.security import generate_password_hash, check_password_hash
 ### Flask_Login provides user session management for Flask. It handles the common tasks of logging in, logging out, and remembering your("Remember Me")  users’ sessions over extended periods of time. 
 
 
+### MVC - VIEW
+
 [authorize.html](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/cruddy/templates/cruddy/authorize.html)
 ```python
 # authorize.html
@@ -129,6 +135,7 @@ def unauthorized():
 
 ```
 
+### MVC - CONTROL
 
 [query.py](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/cruddy/query.py)
 ```python
