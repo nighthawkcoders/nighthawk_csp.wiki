@@ -245,7 +245,7 @@ Additional features that you can add to your sponsor project.
 * Add a "Remember Me" to the login page
 * Validate email/password on login page
 * Validate email, check for duplicate email on sign up page
-* Add Login/Logout to navbar(grey one out)
+* Add Login/Logout to navbar(grey or phase one out)
 * Add lock symbol to menu items when running as anonymous
 
 
