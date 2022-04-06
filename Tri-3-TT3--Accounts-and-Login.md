@@ -96,7 +96,7 @@ from werkzeug.security import generate_password_hash, check_password_hash
 ```python
 # authorize.html
 
-# The ocnventional HTML Sign-up screen 
+# The conventional HTML Sign-up screen 
 
 <div class="container bg-secondary py-4">
             <div class="p-5 mb-4 bg-light text-dark rounded-3">
@@ -127,6 +127,7 @@ flask_login.login_required
 # Use this example for Hack #3.
 @app_crud.route('/')
 @login_required  # Flask-Login uses this decorator to restrict access to logged in users
+# The SQL CRUD under Data on nighthawkcodingsociety.com/crud/ will now need a login with @login_required 
 def crud():
     """obtains all Users from table and loads Admin Form"""
     return render_template("crud.html", table=users_all())
@@ -168,6 +169,7 @@ def login(email, password):
 # User_loader callback. This callback is used to reload the user object from the user ID stored in the session.   
 # It should take the str ID of a user, and return the corresponding user object.  
 # It should return None (not raise an exception) if the ID is not valid. 
+
 @login_manager.user_loader
 def user_loader(user_id):
     """Check if user login status on each page protected by @login_required."""
@@ -185,7 +187,7 @@ def authorize(name, email, password):
             name=name,
             email=email,
             password=password,
-            phone="1234567890"  # this should be added to authorize.html
+            phone="1234567890"  # this should be added to authorize.html Hack #1
         )
         # encrypt their password and add it to the auth_user object
         auth_user.create()
