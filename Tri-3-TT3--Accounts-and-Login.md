@@ -3,7 +3,7 @@
 
 ----
 
-## MVC - Users Accounts(DB with password encryption) and Login Screens
+## MVC - Python/Flask Accounts and Login
 [https://csp.nighthawkcodingsociety.com/crud/](https://csp.nighthawkcodingsociety.com/crud/)
 
 ### MVC - Initial Setup
