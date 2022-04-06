@@ -52,7 +52,8 @@ class Users(UserMixin, db.Model):
         self.phone = phone
 
 # required for login_user, overrides id (login_user default) to implemented userID
-# The method get_id() must return a str that uniquely identifies this user, and can be used to load the user from the user_loader callback.
+# The method get_id() must return a str that uniquely identifies this user, and can be used to load the user  
+# from the user_loader callback.
 def get_id(self):
     return self.userID
 
