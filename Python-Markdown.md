@@ -4,6 +4,7 @@ To use markdown as a module:
 import markdown  
 html = markdown.markdown(your_text_string)  
 
+### [model.py](https://github.com/nighthawkcoders/pages_python/blob/main/cruddy/model.py#L12-L47)
 
 ```python
 
