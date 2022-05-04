@@ -9,6 +9,7 @@ html = markdown.markdown(your_text_string)
 ```python
 
 # Define the Users Notes with a relationship to Users within the model
+# Relationships are expressed with the relationship() function. However the foreign key has to be separately declared with the ForeignKey class.
 # A Foreign key is a column that creates a relationship between two tables. The purpose of the Foreign key is to maintain data integrity and allow navigation between two different instances of an entity. It acts as a cross-reference between two tables as it references the primary key of another table(Users in our case). Every relationship in the database should be supported by a foreign key.
 
 class Notes(db.Model):
@@ -46,7 +47,9 @@ class Users(UserMixin, db.Model):
     email = db.Column(db.String(255), unique=True, nullable=False)
     password = db.Column(db.String(255), unique=False, nullable=False)
     phone = db.Column(db.String(255), unique=False, nullable=False)
-    notes = db.relationship("Notes", cascade='all, delete', backref='users', lazy=True)
+    notes = db.relationship("Notes", cascade='all, delete', backref='users', lazy=True) #lazy defines when SQLAlchemy will load the data  
+from the database: 'select' / True (which is the default, but explicit is better than implicit) means that SQLAlchemy  
+will load the data as necessary in one go using a standard select statement.  
 
 
 ```
