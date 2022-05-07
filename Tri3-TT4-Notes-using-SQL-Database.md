@@ -8,12 +8,15 @@ Persistent data for a user is a big key to any Web Application. This tech talk i
 xxx
 ```
 
-* Python Routes require user login
+* Python Routes require user login, html is constructed based off of user and a list of their personal notes.
 ```python
 @app_notes.route('/notes')
 @login_required
 def notes():
-   ### see more details below
+   ### see complete details below
+   
+   return render_template('notes.html', user=user, notes=list_notes)
+
 ```
 
 * Python Query
