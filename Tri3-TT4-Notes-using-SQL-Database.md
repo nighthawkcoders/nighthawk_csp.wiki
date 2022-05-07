@@ -46,7 +46,7 @@ def notes():
 #### Model Features (Backend)
 
 * SQL Alchemy contains a **ForeignKey**.  This is a foundation SQL and establish relationships between tables.  In this case one User has many Notes.  The relationship is called One-to-many.  Whenever you have this type of relationship a new Table is required.
-```
+```python
 class Notes(db.Model):
     #### see below for full definition
     userID = db.Column(db.Integer, db.ForeignKey('users.userID'))
