@@ -1,7 +1,7 @@
 ### Notes using SQL Database
 Persistent data for a user is a big key to any Web Application. This tech talk is focused on building notes data that is entered by the user of the application.  Here are some key features...
 
-#### Summary of Key Features 
+#### Summary of Frontend Features 
 
 * HTML use of user.name
 ```html
