@@ -144,7 +144,7 @@ def create():
 
 
 
-### [app_notes.html](https://github.com/nighthawkcoders/pages_python/blob/main/notey/templates/notey/notes.html)
+### [notes.html](https://github.com/nighthawkcoders/pages_python/blob/main/notey/templates/notey/notes.html)
 ```python  
 
 {% extends 'layout.html' %}
