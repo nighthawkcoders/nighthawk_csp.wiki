@@ -1,11 +1,15 @@
 ### Notes using SQL Database
 Persistent data for a user is a big key to any Web Application. This tech talk is focused on building notes data that is entered by the user of the application.  Input supports markdown and html conversion, allowing many rich features like tables and pictures.  In fact, you can cut and paste any of your Time Box or Wiki's directly into the notes for testing.  FYI, image links would need to according to reference on Internet.
 
-* Hack add Update and Delete CRUD to my project.
-* Requirement is to have One-to-many persistent table in your project.
+#### Goals from this Tech Talk
+* Learn about SQL, persistent data, and One-to-many database relationships.
+* Learn all the supporting frontend and backend features to work with related tables.
+* Perform Hack to add Update and Delete CRUD to this project.
+* PBL requirement is to have One-to-many persistent table in your project.
 
 
 ### Highlights of Notes Tech Talk
+This is a build up of many things we have done before.  The first portion of the tech talk will highlight things that are new.
 
 #### View Features (Frontend)
 Markdown or HTML notes are a key feature of the input.   Input is all targeted to the logged in user.
