@@ -3,9 +3,28 @@ Persistent data for a user is a big key to any Web Application. This tech talk i
 
 #### Summary of Key Features 
 
-* HTML5 notes entry
+* HTML use of user.name
+```html
+   <h2>Notes for {{ user.name }}</h2>
 ```
-xxx
+
+* HTML use of textarea for input
+```html   
+<tr>
+   <td><textarea rows = "5" cols = "100%" name = "notes" id="notes" required></textarea></td>
+   <td><input type="submit" value="Add" ></td>
+</tr>
+
+* Jinja2 use of for loop to display all notes for user
+```html                 
+<tbody>
+{% for note in notes %}
+<tr>
+  <td>{{ note.note | safe }}</td>
+</tr>
+{% endfor %}
+</tbody>
+
 ```
 
 * Python Routes require user login, html is constructed based off of user and a list of their personal notes.
