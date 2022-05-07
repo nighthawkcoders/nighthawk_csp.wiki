@@ -8,8 +8,8 @@ Persistent data for a user is a big key to any Web Application. This tech talk i
 * PBL requirement is to have One-to-many persistent table in your project.
 
 
-### Highlights of Notes Tech Talk
-This is a build up of many things we have done before.  The first portion of the tech talk will highlight things that are new.
+### Highlights of Markdown Notes use SQL Databases
+This is a build up of many things we have done before.  The first portion of the tech talk will highlight things that are new using Markdown supported Notes, Login required, SQL, One-to-many relationships.
 
 #### View Features (Frontend)
 Markdown or HTML notes are a key feature of the input.   Input is all targeted to the logged in user.
