@@ -1,10 +1,31 @@
-[Python Markdown](https://python-markdown.github.io/reference/) is intended to be a python library module used by various projects to convert Markdown syntax into HTML.
+### Notes using SQL Database
+Persistent data for a user is a big key to any Web Application. This tech talk is focused on building notes data that is entered by the user of the application.  Here are some key features...
 
-To use markdown as a module:  
+#### Summary of Key Features 
+
+* HTML5 notes entry
+'''
+xxx
+'''
+* Python Routes and Backend query
+'''
+yyy
+'''
+ 
+* SQL Alchemy
+'''
+zzz
+'''
+
+* [Python Markdown](https://python-markdown.github.io/reference/) is intended to be a python library module used by various projects to convert Markdown syntax into HTML.
+'''
 import markdown  
-html = markdown.markdown(your_text_string)  
+html = markdown.markdown(your_text_string) 
+''' 
 
-### [model.py](https://github.com/nighthawkcoders/pages_python/blob/main/cruddy/model.py#L12-L47)
+### Detail Review of Code and Comments
+
+#### [model.py](https://github.com/nighthawkcoders/pages_python/blob/main/cruddy/model.py#L12-L47)
 
 ```python
 
@@ -87,7 +108,7 @@ class Users(UserMixin, db.Model):
 
 ```
 
-### [app_notes.py](https://github.com/nighthawkcoders/pages_python/blob/main/notey/app_notes.py)
+#### [app_notes.py](https://github.com/nighthawkcoders/pages_python/blob/main/notey/app_notes.py)
 ```python
 
 import markdown
@@ -144,7 +165,7 @@ def create():
 
 
 
-### [notes.html](https://github.com/nighthawkcoders/pages_python/blob/main/notey/templates/notey/notes.html)
+#### [notes.html](https://github.com/nighthawkcoders/pages_python/blob/main/notey/templates/notey/notes.html)
 ```python  
 
 {% extends 'layout.html' %}
