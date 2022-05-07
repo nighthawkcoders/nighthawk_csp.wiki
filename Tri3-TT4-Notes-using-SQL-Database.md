@@ -2,14 +2,14 @@
 Persistent data for a user is a big key to any Web Application. This tech talk is focused on building notes data that is entered by the user of the application.
 
 #### Entry Features (Frontend)
-Markdown or HTML notes are a key feature of the input.
+Markdown or HTML notes are a key feature of the input.   Input is all targeted to the logged in user.
 
-* HTML use of user.name
+* HTML use of user.name from login for identification.
 ```html
    <h2>Notes for {{ user.name }}</h2>
 ```
 
-* HTML use of textarea for input
+* HTML use of **textarea** for multiple line input
 ```html   
 <tr>
    <td><textarea rows = "5" cols = "100%" name = "notes" id="notes" required></textarea></td>
