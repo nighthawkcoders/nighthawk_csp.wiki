@@ -4,24 +4,27 @@ Persistent data for a user is a big key to any Web Application. This tech talk i
 #### Summary of Key Features 
 
 * HTML5 notes entry
-'''
+```
 xxx
-'''
-* Python Routes and Backend query
-'''
+```
+
+* Python Routes
+```
 yyy
-'''
- 
-* SQL Alchemy
-'''
+```
+
+* Python Query
+
+* SQL Alchemy CRUD
+```
 zzz
-'''
+```
 
 * [Python Markdown](https://python-markdown.github.io/reference/) is intended to be a python library module used by various projects to convert Markdown syntax into HTML.
-'''
+```
 import markdown  
 html = markdown.markdown(your_text_string) 
-''' 
+```
 
 ### Detail Review of Code and Comments
 
