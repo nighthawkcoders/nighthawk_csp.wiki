@@ -43,37 +43,25 @@ def notes():
 
 * Python Query
 
-* SQL Alchemy CRUD
-```
- # CRUD create, adds a new record to the Notes table
-    # returns the object added or None in case of an error
-    def create(self):
-        try:
-            # creates a Notes object from Notes(db.Model) class, passes initializers
-            db.session.add(self)  # add prepares to persist person object to Notes table
-            db.session.commit()  # SqlAlchemy "unit of work pattern" requires a manual commit
-            return self
-        except IntegrityError:
-            db.session.remove()
-            return None
+#### Model Features (Backend)
 
-    # CRUD read, returns dictionary representation of Notes object
-    # returns dictionary
-    def read(self):
-        return {
-            "id": self.id,
-            "note": self.note,
-            "userID": self.userID
-        }
+* SQL Alchemy contains a **ForeignKey**.  This is a foundation SQL and establish relationships between tables.  In this case one User has many Notes.  The relationship is called One-to-many.  Whenever you have this type of relationship a new Table is required.
+```
+class Notes(db.Model):
+    #### see below for full definition
+    userID = db.Column(db.Integer, db.ForeignKey('users.userID'))
 ```
 
-* [Python Markdown](https://python-markdown.github.io/reference/) is intended to be a python library module used by various projects to convert Markdown syntax into HTML.
+
+
+
+### Detail Review of Code and Comments
+
+#### Dependency on [Python Markdown](https://python-markdown.github.io/reference/) is intended to be a python library module used by various projects to convert Markdown syntax into HTML.
 ```
 import markdown  
 html = markdown.markdown(your_text_string) 
 ```
-
-### Detail Review of Code and Comments
 
 #### [model.py](https://github.com/nighthawkcoders/pages_python/blob/main/cruddy/model.py#L12-L47)
 
