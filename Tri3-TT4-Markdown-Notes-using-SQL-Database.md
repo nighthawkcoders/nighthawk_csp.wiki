@@ -1,5 +1,5 @@
 ### Markdown Notes using SQL Database
-Persistent data for a user is a big key to any Web Application. This tech talk is focused on building notes data that is entered by the user of the application.  Input supports markdown and html conversion, allowing many rich features like tables and pictures.  In fact, you can cut and paste any of your Time Box or Wiki's directly into the notes for testing.  FYI, image links would need to according to reference on Internet.
+Persistent data for a user is a big key to any Web Application. This tech talk is focused on building notes data that is entered by the user of the application.  Input supports markdown and html conversion, allowing many rich features like tables and pictures.  In fact, you can cut and paste any of your Time Box or Wiki's directly into the notes for testing.  FYI, image links would need to be according to reference on Internet.
 
 #### Goals from this Tech Talk
 * Learn about SQL, persistent data, and One-to-many database relationships.
