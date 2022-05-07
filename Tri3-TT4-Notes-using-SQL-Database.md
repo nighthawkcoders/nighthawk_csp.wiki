@@ -1,7 +1,7 @@
 ### Notes using SQL Database
 Persistent data for a user is a big key to any Web Application. This tech talk is focused on building notes data that is entered by the user of the application.
 
-#### Entry Features (Frontend)
+#### View Features (Frontend)
 Markdown or HTML notes are a key feature of the input.   Input is all targeted to the logged in user.
 
 * HTML use of user.name from login for identification.
@@ -30,6 +30,9 @@ Markdown or HTML notes are a key feature of the input.   Input is all targeted t
 
 ```
 
+#### Control Features (Backend)
+Loading pages and python CRUD to save and retrieve data are keys to the Notes application.
+
 * Python Routes require user login, html is constructed based off of user and a list of their personal notes.
 ```python
 @app_notes.route('/notes')
@@ -41,8 +44,16 @@ def notes():
 
 ```
 
-* Python Query
+* Python CRUD to retrieve notes from user object (uo)
+```python
+        user = uo.read()  # extract user record (Dictionary)
+        for note in uo.notes:  # loop through each user note
+            note = note.read()  # extract note record (Dictionary)
+            note['note'] = markdown.markdown(note['note'])  # convert markdown to html
+            list_notes.append(note)  # prepare note list for render_template
+```
 
+ 
 #### Model Features (Backend)
 
 * SQL Alchemy contains a **ForeignKey**.  This is a foundation SQL and establish relationships between tables.  In this case one User has many Notes.  The relationship is called One-to-many.  Whenever you have this type of relationship a new Table is required.
