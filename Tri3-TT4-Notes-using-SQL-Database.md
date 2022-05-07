@@ -9,8 +9,11 @@ xxx
 ```
 
 * Python Routes
-```
-yyy
+```python
+@app_notes.route('/notes')
+@login_required
+def notes():
+   ###
 ```
 
 * Python Query
