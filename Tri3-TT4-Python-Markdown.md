@@ -123,7 +123,7 @@ def notes():
             list_notes.append(note)  # prepare note list for render_template
         if list_notes is not None:
             list_notes.reverse()
-    # render user and note data in reverse chronological order
+    # render user and note data in reverse chronological order(display latest notes rec on top)
     return render_template('notes.html', user=user, notes=list_notes)
 
 
