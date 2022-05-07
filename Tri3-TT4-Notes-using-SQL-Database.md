@@ -7,6 +7,7 @@ Markdown or HTML notes are a key feature of the input.   Input is all targeted t
 * HTML use of user.name from login for identification.
 ```html
    <h2>Notes for {{ user.name }}</h2>
+   <!-- or <h2> Notes for {{ current_user.name }} </h2> -->
 ```
 
 * HTML use of **textarea** for multiple line input
@@ -44,7 +45,26 @@ def notes():
 
 * SQL Alchemy CRUD
 ```
-zzz
+ # CRUD create, adds a new record to the Notes table
+    # returns the object added or None in case of an error
+    def create(self):
+        try:
+            # creates a Notes object from Notes(db.Model) class, passes initializers
+            db.session.add(self)  # add prepares to persist person object to Notes table
+            db.session.commit()  # SqlAlchemy "unit of work pattern" requires a manual commit
+            return self
+        except IntegrityError:
+            db.session.remove()
+            return None
+
+    # CRUD read, returns dictionary representation of Notes object
+    # returns dictionary
+    def read(self):
+        return {
+            "id": self.id,
+            "note": self.note,
+            "userID": self.userID
+        }
 ```
 
 * [Python Markdown](https://python-markdown.github.io/reference/) is intended to be a python library module used by various projects to convert Markdown syntax into HTML.
