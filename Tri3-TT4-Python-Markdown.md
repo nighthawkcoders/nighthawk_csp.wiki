@@ -91,9 +91,10 @@ class Users(UserMixin, db.Model):
 ```python
 
 import markdown
-from flask import Blueprint, render_template
+from flask import Blueprint, render_template, request, redirect, url_for
 from flask_login import login_required, current_user
 from cruddy.query import user_by_id
+from cruddy.model import Notes
 
 # blueprint defaults https://flask.palletsprojects.com/en/2.0.x/api/#blueprint-objects
 app_notes = Blueprint('notes', __name__,
@@ -110,23 +111,93 @@ def notes():
     user = ""
     list_notes = []
 
-    # grab user database  object based on current login
+    # grab user database object based on current login
     uo = user_by_id(current_user.userID)
 
     # if user object is found
     if uo is not None:
-        user = uo.read()                                    # extract user record (Dictionary)
-        for note in uo.notes:                               # loop through each user note
-            note = note.read()                              # extract note record (Dictionary)
+        user = uo.read()  # extract user record (Dictionary)
+        for note in uo.notes:  # loop through each user note
+            note = note.read()  # extract note record (Dictionary)
             note['note'] = markdown.markdown(note['note'])  # convert markdown to html
-            list_notes.append(note)                         # prepare note list for render_template
+            list_notes.append(note)  # prepare note list for render_template
         if list_notes is not None:
             list_notes.reverse()
     # render user and note data in reverse chronological order
     return render_template('notes.html', user=user, notes=list_notes)
 
 
-# Preserve redirect after login to go to intended next page
-next_page = None
+# Notes create/add
+@app_notes.route('/create/', methods=["POST"])
+@login_required
+def create():
+    """gets data from form and add to Notes table"""
+    if request.form:
+        # construct a Notes object
+        note_object = Notes(
+            request.form.get("notes"), current_user.userID
+        )
+        # create a record in the Notes table with the Notes object
+        note_object.create()
+    return redirect(url_for('notes.notes'))
 ```
 
+
+
+### [app_notes.html](https://github.com/nighthawkcoders/pages_python/blob/main/notey/templates/notey/notes.html)
+```python  
+
+{% extends 'layout.html' %}
+
+{% block title %}
+    <title>Notes</title>
+{% endblock %}
+
+{% block content %}
+<div class="container py-4">
+    <header class="pb-3 mb-4 border-bottom border-primary text-dark">
+        <span class="fs-4">SQL Notes Page</span>
+    </header>
+</div>
+<div class="container py-4 text-light bg-success">
+    <div class="container bg-secondary py-4">
+        <div class="p-5 mb-4 bg-light text-dark rounded-3">
+            <h2>Notes for {{ user.name }}</h2>
+            <hr>
+            <!--Notes input form, textarea supports multiple lines of input  -->
+            <form method="POST" ID="create" action={{url_for('notes.create')}}>
+                <table class="table">
+                    <thead>
+                    <tr>
+                        <th><label for="notes">Create a new note:</label></th>
+                    </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <td><textarea rows = "5" cols = "100%" name = "notes" id="notes" required></textarea></td>
+                        <td><input type="submit" value="Add" ></td>
+                    </tr>
+                    </tbody>
+                </table>
+            </form>
+            <hr>
+            <!--Notes output area, Jinja lines iterate through notes,
+                note.note is html converted from markdown -->
+            <div class="table-responsive">
+                <table class="table">
+                    <tbody>
+                    {% for note in notes %}
+                    <tr>
+                        <td>{{ note.note | safe }}</td>
+                    </tr>
+                    {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+{% endblock %}
+```
