@@ -14,6 +14,7 @@ Persistent data for a user is a big key to any Web Application. This tech talk i
    <td><textarea rows = "5" cols = "100%" name = "notes" id="notes" required></textarea></td>
    <td><input type="submit" value="Add" ></td>
 </tr>
+```
 
 * Jinja2 use of for loop to display all notes for user
 ```html                 
