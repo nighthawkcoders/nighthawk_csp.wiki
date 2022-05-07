@@ -1,5 +1,11 @@
 ### Notes using SQL Database
-Persistent data for a user is a big key to any Web Application. This tech talk is focused on building notes data that is entered by the user of the application.
+Persistent data for a user is a big key to any Web Application. This tech talk is focused on building notes data that is entered by the user of the application.  Input supports markdown and html conversion, allowing many rich features like tables and pictures.  In fact, you can cut and paste any of your Time Box or Wiki's directly into the notes for testing.  FYI, image links would need to according to reference on Internet.
+
+* Hack add Update and Delete CRUD to my project.
+* Requirement is to have One-to-many persistent table in your project.
+
+
+### Highlights of Notes Tech Talk
 
 #### View Features (Frontend)
 Markdown or HTML notes are a key feature of the input.   Input is all targeted to the logged in user.
@@ -44,14 +50,21 @@ def notes():
 
 ```
 
+* Dependency on [Python Markdown](https://python-markdown.github.io/reference/) converts Markdown syntax into HTML.
+```python
+import markdown  
+```
+
 * Python CRUD to retrieve notes from user object (uo)
 ```python
-        user = uo.read()  # extract user record (Dictionary)
-        for note in uo.notes:  # loop through each user note
-            note = note.read()  # extract note record (Dictionary)
-            note['note'] = markdown.markdown(note['note'])  # convert markdown to html
-            list_notes.append(note)  # prepare note list for render_template
+    user = uo.read()  # extract user record (Dictionary)
+    for note in uo.notes:  # loop through each user note
+        note = note.read()  # extract note record (Dictionary)
+         note['note'] = markdown.markdown(note['note'])  # convert markdown to html
+         list_notes.append(note)  # prepare note list for render_template
 ```
+
+
 
  
 #### Model Features (Backend)
@@ -81,12 +94,6 @@ class Notes(db.Model):
 
 
 ### Detail Review of Code and Comments
-
-#### Dependency on [Python Markdown](https://python-markdown.github.io/reference/) is intended to be a python library module used by various projects to convert Markdown syntax into HTML.
-```
-import markdown  
-html = markdown.markdown(your_text_string) 
-```
 
 #### [model.py](https://github.com/nighthawkcoders/pages_python/blob/main/cruddy/model.py#L12-L47)
 
