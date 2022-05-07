@@ -59,7 +59,7 @@ def notes():
 import markdown  
 ```
 
-* Python CRUD to retrieve notes from user object (uo)
+* Python CRUD to retrieve notes from user object (uo) and convert note from markdown to HTML
 ```python
     user = uo.read()  # extract user record (Dictionary)
     for note in uo.notes:  # loop through each user note
