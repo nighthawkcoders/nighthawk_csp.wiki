@@ -8,12 +8,12 @@ Persistent data for a user is a big key to any Web Application. This tech talk i
 xxx
 ```
 
-* Python Routes
+* Python Routes require user login
 ```python
 @app_notes.route('/notes')
 @login_required
 def notes():
-   ###
+   ### see more details below
 ```
 
 * Python Query
