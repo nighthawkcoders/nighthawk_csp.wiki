@@ -5,14 +5,14 @@ Persistent data for a user is a big key to any Web Application. This tech talk i
 * Learn about SQL, persistent data, and One-to-many database relationships.
 * Learn all the supporting frontend and backend features to work with related tables.
 * Perform Hack to add Update and Delete CRUD to this project.
-* PBL requirement is to have One-to-many persistent table in your project.
+* PBL requirement is to have One-to-many persistent tables in your project.
 
 
 ### Highlights of Markdown Notes Project
-This project is a build up of many things we have done before.  The section highlight things that are new: Markdown supported Notes, Login required, SQL, One-to-many relationships.  The discussion continues to focus on the MVC paradigm of coding.
+This project is a build up of many things we have done before.  The highlights of things that are new: Markdown supported Notes, Login required, SQL, One-to-many relationships.  The code continues to focus on the MVC paradigm of coding.
 
 #### View Features (Frontend)
-Markdown or HTML notes are a key feature of the input.   Input is all targeted to the logged in user.
+Markdown or HTML notes are a key feature of the input.   Input is all targeted to a logged in user.
 
 * HTML use of user.name from login for identification.
 ```html
@@ -64,7 +64,7 @@ import markdown
     user = uo.read()  # extract user record (Dictionary)
     for note in uo.notes:  # loop through each user note
         note = note.read()  # extract note record (Dictionary)
-         note['note'] = markdown.markdown(note['note'])  # convert markdown to html
+         note['note'] = markdown.markdown(note['note'])  # convert text, markdown, etc to html
          list_notes.append(note)  # prepare note list for render_template
 ```
 
@@ -83,7 +83,7 @@ class Users(UserMixin, db.Model):
     #### see below for full definition
 
     # Defines a relationship between User record and Notes table, one-to-many (one user to many notes)
-    notes = db.relationship("Notes", cascade='all, delete', backref='users', lazy=True)#lazy defines when SQLAlchemy will load the data  
+    notes = db.relationship("Notes", cascade='all, delete', backref='users', lazy=True) #lazy defines when SQLAlchemy will load the data  
 ```
 
 ```python
