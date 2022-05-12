@@ -75,7 +75,7 @@ import markdown
 
 * SQL Alchemy contains a **ForeignKey**.  This is a foundation SQL and establish relationships between tables.  In this case one User has many Notes.  The relationship is called One-to-many.  Whenever you have this type of relationship a new Table is required.  
 The relationship between the Users table and the new table notes is define as follows:  
-db.relationship("Notes", [Cascade](https://docs.sqlalchemy.org/en/14/orm/cascades.html)='all, delete', backref='users', [lazy](https://docs.sqlalchemy.org/en/14/orm/relationship_api.html?highlight=lazy#sqlalchemy.orm.relationship.params.lazy)=True) #lazy defines when SQLAlchemy will load the data  
+db.relationship("Notes", [Cascade](https://docs.sqlalchemy.org/en/14/orm/cascades.html)='all, delete', [backref](https://docs.sqlalchemy.org/en/14/orm/relationship_api.html?highlight=backref#sqlalchemy.orm.relationship.params.backref)='users', [lazy](https://docs.sqlalchemy.org/en/14/orm/relationship_api.html?highlight=lazy#sqlalchemy.orm.relationship.params.lazy)=True) #lazy defines when SQLAlchemy will load the data  
 
 ```python
 class Users(UserMixin, db.Model):
