@@ -118,10 +118,12 @@ from flask_login import UserMixin
 
 
 # Define the 'Users Notes' table  with a relationship to Users within the model
-# Relationships are expressed with the relationship() function. However the foreign key has to be separately declared with the ForeignKey class.
-# A Foreign key is a column that creates a relationship between two tables. The purpose of the Foreign key is to maintain data integrity and allow  
-navigation between two different instances of an entity. It acts as a cross-reference between two tables as it references the primary key of another  
-table(Users in our case). Every relationship in the database should be supported by a foreign key.
+# Relationships are expressed with the relationship() function. However the foreign key has to be separately  
+ declared with the ForeignKey class.
+# A Foreign key is a column that creates a relationship between two tables. The purpose of the Foreign key is  
+ to maintain data integrity and allow navigation between two different instances of an entity. It acts as a  
+ cross-reference between two tables as it references the primary key of another table(Users in our case).  
+ Every relationship in the database should be supported by a foreign key.
 
 class Notes(db.Model):
     __tablename__ = 'notes'
