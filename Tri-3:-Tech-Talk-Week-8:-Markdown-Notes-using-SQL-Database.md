@@ -86,7 +86,7 @@ class Users(UserMixin, db.Model):
     #### see below for full definition
 
     # Defines a relationship between User record and Notes table, one-to-many (one user to many notes)
-    notes = db.relationship("Notes", cascade='all, delete', backref='users', lazy=True) #lazy defines when SQLAlchemy will load the data  
+    notes = db.relationship("Notes", cascade='all, delete', backref='users', lazy=True) 
 ```
 
 ```python
