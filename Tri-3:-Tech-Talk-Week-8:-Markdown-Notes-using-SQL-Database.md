@@ -180,8 +180,8 @@ class Users(UserMixin, db.Model):
     phone = db.Column(db.String(255), unique=False, nullable=False)
     # Defines a relationship between User record and Notes table, one-to-many (one user to many notes)
     notes = db.relationship("Notes", cascade='all, delete', backref='users', lazy=True)#lazy defines when SQLAlchemy will load the data  
-    from the database: 'select' / True (which is the default, but explicit is better than implicit) means that SQLAlchemy  
-    will load the data as necessary in one go using a standard select statement.  
+    from the database: True (which is the default) means that SQLAlchemy  
+    will load the data as necessary in one go using a standard 'select' statement.  
 
 ```
 
