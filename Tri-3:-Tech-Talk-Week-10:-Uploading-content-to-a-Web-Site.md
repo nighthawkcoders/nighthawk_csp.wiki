@@ -1,5 +1,5 @@
 ### Uploading content to a Web Site  
-A common feature in web applications is to let users upload files to the server. The HTTP protocol documents the mechanism for a client to upload a file in [RFC 1867](https://tools.ietf.org/html/rfc1867), and our favorite web framework Flask fully supports it. 
+A common feature in web applications is to let users upload files to the server. The HTTP protocol documents the mechanism for a client to upload a file, and our favorite web framework Flask fully supports it. 
 
 import os  
 from werkzeug.utils import secure_filename
