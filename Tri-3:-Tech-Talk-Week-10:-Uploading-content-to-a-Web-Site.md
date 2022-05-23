@@ -13,5 +13,5 @@ An HTTP multipart request is an HTTP request that HTTP clients construct to send
 The enctype attribute defines how the browser should format the data before it is submitted to the server.  
 multipart/form-data: This format is required when at least one of the fields in the form is a file field.
 
-Refer to the files in [contenty](https://github.com/nighthawkcoders/pages_python/tree/main/contenty) folder and start implementing uploads in your sponsor project.
+### Refer to the files in [contenty](https://github.com/nighthawkcoders/pages_python/tree/main/contenty) folder and start implementing uploads in your sponsor project.
 
