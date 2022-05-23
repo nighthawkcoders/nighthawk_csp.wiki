@@ -15,3 +15,26 @@ multipart/form-data: This format is required when at least one of the fields in 
 
 ### Refer to the files in [contenty](https://github.com/nighthawkcoders/pages_python/tree/main/contenty) folder and start implementing uploads in your sponsor project.
 
+'''
+Hack #1 add additional content
+'''
+# Additional Content
+# ... Video, Comma Seperated Values (CSV), Code File (py,java)
+# ... One or more uploading capabilities can be provided to support needs of your project
+
+'''
+Hack #2 add additional description and capabilities
+'''
+# Establish a database record that keeps track of content and establishes meta data
+# ... user who uploaded
+# ... description
+# Combine Note and Image upload into single activie
+# ... description of Note is Markdown text
+# ... try using uploaded image in notes
+# ... think about easier markdown UI for user of Note and Images
+
+'''
+Hack #3 establish a strategy to manage data being stored through Amazon S3 bucket
+'''
+# AWS S3 Object Container is a system used to manage content
+# ... S3 Bucket Concept: https://www.youtube.com/watch?v=-VVC7uTNJX8
