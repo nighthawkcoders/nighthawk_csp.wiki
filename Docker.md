@@ -35,3 +35,22 @@ Test the Container (see if it returns HTML from home page)
 ```
 curl  http://0.0.0.0:8081
 ```
+
+Look at Containers that are running
+```
+docker ps
+```
+You will see important output as follows
+```
+ubuntu@TestMachine:~/nighthawk_csp_docker$ docker ps
+CONTAINER ID   IMAGE          COMMAND               CREATED         STATUS         PORTS                      
+                 NAMES
+542f4d816661   136ecb0bcd7c   "gunicorn main:app"   8 minutes ago   Up 8 minutes   0.0.0.0:8081->8081/tcp, :::
+8081->8081/tcp   sleepy_lovelace
+ubuntu@TestMachine:~/nighthawk_csp_docker$ docker stop 542f4d816661 
+```
+
+Stop the running Container, you will need to acquire "CONTAINER ID" from ps command
+```
+docker stop 542f4d816661
+```
