@@ -37,7 +37,7 @@ docker run -p 8081:8080 pages_python &
 
 ### Test the Container (see if it returns HTML from home page), customize port to match docker run
 ```
-curl  http://0.0.0.0:8080
+curl  http://0.0.0.0:8081
 ```
 
 ### Look at Containers that are currently running
