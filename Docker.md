@@ -1,20 +1,20 @@
 Make a Docker Run File: DockerFile
 ```
+# Syntax=docker/dockerfile:1
 FROM docker.io/python:3.9
 
 WORKDIR /app
 
 # --- [Install python and pip] ---
 RUN apt-get update && \
-apt-get install -y python3 python3-pip git
+apt-get install -y python3 python3-pip git curl
 RUN git clone https://github.com/nighthawkcoders/pages_python /app
 
 RUN pip install --no-cache-dir -r requirements.txt
-RUN pip install --no-cache-dir flask_restful
 RUN pip3 install gunicorn
 RUN ls
 
-ENV GUNICORN_CMD_ARGS="--bind=0.0.0.0:8081"
+ENV GUNICORN_CMD_ARGS="--workers=3 --bind=0.0.0.0:8081"
 
 EXPOSE 8081
 
