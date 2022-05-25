@@ -1,7 +1,7 @@
 # Docker Procedures
 There are two customization to this process that are specific you your environment:
 * GitHub Link:  This is created in Docker file, you need to replace https://github.com/nighthawkcoders/pages_python with location of you GitHub Repo.
-* Port on which your Application is run: 8080 is the port used be Docker.  This should not require change, but when you expose that port to system you could have conflict.
+* Port on which your Application is run: 8080 is the port used be Docker.  This should not require change in the Docker file.
 
 ### Make a Docker Run File: DockerFile, customize Git location and Port binding to match your requirements.
 ```
