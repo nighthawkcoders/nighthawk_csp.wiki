@@ -32,7 +32,7 @@ docker build --tag test .
 docker run -p 8081:8081 test &
 ```
 
-### Test the Container (see if it returns HTML from home page), customize port to match run
+### Test the Container (see if it returns HTML from home page), customize port to match docker run
 ```
 curl  http://0.0.0.0:8081
 ```
