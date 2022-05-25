@@ -26,9 +26,9 @@ Build the Docker Container, from the DockerFile
 docker build --tag test .
 ```
 
-Run the Docker Container
+Run the Docker Container and place process in Background (&)
 ```
-docker run -p 8081:8081 test
+docker run -p 8081:8081 test &
 ```
 
 Test the Container (see if it returns HTML from home page)
