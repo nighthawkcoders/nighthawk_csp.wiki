@@ -1,6 +1,7 @@
-Make a Docker Run File: DockerFile
+# Docker setup to run a Python/Gunicorn Application
+
+### Make a Docker Run File: DockerFile
 ```
-# Syntax=docker/dockerfile:1
 FROM docker.io/python:3.9
 
 WORKDIR /app
@@ -21,26 +22,27 @@ EXPOSE 8081
 CMD [ "gunicorn", "main:app" ]
 ```
 
-Build the Docker Container, from the DockerFile
+### Build the Docker Container, from the DockerFile
 ```
 docker build --tag test .
 ```
 
-Run the Docker Container and place process in Background (&)
+### Run the Docker Container and place process in Background (&)
 ```
 docker run -p 8081:8081 test &
 ```
 
-Test the Container (see if it returns HTML from home page)
+### Test the Container (see if it returns HTML from home page)
 ```
 curl  http://0.0.0.0:8081
 ```
 
-Look at Containers that are running
+### Look at Containers that are currently running
 ```
 docker ps
 ```
-You will see important output as follows
+
+### The "docker ps" will share docker processes as follows
 ```
 ubuntu@TestMachine:~/nighthawk_csp_docker$ docker ps
 CONTAINER ID   IMAGE          COMMAND               CREATED         STATUS         PORTS                      
@@ -50,7 +52,7 @@ CONTAINER ID   IMAGE          COMMAND               CREATED         STATUS      
 ubuntu@TestMachine:~/nighthawk_csp_docker$ docker stop 542f4d816661 
 ```
 
-Stop the running Container, you will need to acquire "CONTAINER ID" from ps command
+### Stop the running Container, you will need to acquire "CONTAINER ID" from ps command
 ```
 docker stop 542f4d816661
 ```
