@@ -8,7 +8,7 @@ The main difference between a virtual machine and a container is that containers
 
 They are able to accomplish this because they lack an [init system](https://wiki.archlinux.org/title/init), [daemons](https://itsfoss.com/linux-daemons/), they have absolutely no packages installed by default, and lack any other users (by default) besides root. 
 
-In addition to this, most containers have only **one** focus rather than multiple others, like their virtual machine counterparts. 
+In addition to this, most containers have only **one** focus rather than multiple others, unlike their virtual machine counterparts. 
 
 # Docker basics
 WIP :)
