@@ -1,6 +1,6 @@
 # Docker Procedures
 
-### Make a Docker Run File: DockerFile
+### Make a Docker Run File: DockerFile, customize Git location and Port binding to match your requirements.
 ```
 FROM docker.io/python:3.9
 
@@ -27,12 +27,12 @@ CMD [ "gunicorn", "main:app" ]
 docker build --tag test .
 ```
 
-### Run the Docker Container and place process in Background (&)
+### Run the Docker Container and place process in Background (&), customize port:port to match Dockerfile
 ```
 docker run -p 8081:8081 test &
 ```
 
-### Test the Container (see if it returns HTML from home page)
+### Test the Container (see if it returns HTML from home page), customize port to match run
 ```
 curl  http://0.0.0.0:8081
 ```
