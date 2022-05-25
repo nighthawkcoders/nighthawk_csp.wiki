@@ -1,4 +1,7 @@
 # Docker Procedures
+There are two customization to this process that are specific you your environment:
+* GitHub Link:  This is created in Docker file, you need to replace https://github.com/nighthawkcoders/pages_python with location of you GitHub Repo.
+* Port on which run run Application:  This is in several places below and is listed as 8080 or 8080:8080.  This need to be a free port on your system, port can be any number for 3000 to 49151.  For convention, I would start counting up from 8080 if you have conflict (8081, 8082, ...).
 
 ### Make a Docker Run File: DockerFile, customize Git location and Port binding to match your requirements.
 ```
@@ -29,12 +32,12 @@ docker build --tag pages_python .
 
 ### Run the Docker Container and place process in Background (&), customize port:port to match Dockerfile
 ```
-docker run -p 8080:8081 pages_python &
+docker run -p 8081:8080 pages_python &
 ```
 
 ### Test the Container (see if it returns HTML from home page), customize port to match docker run
 ```
-curl  http://0.0.0.0:8081
+curl  http://0.0.0.0:8080
 ```
 
 ### Look at Containers that are currently running
