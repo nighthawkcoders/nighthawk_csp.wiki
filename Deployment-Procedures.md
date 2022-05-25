@@ -7,6 +7,8 @@
 
 pi@raspberrypi:~ $  ``` sudo apt update; sudo apt upgrade```
 
+NOTE: This updates and then upgrade all your packages in your system. You should regularly run this command.
+
 pi@raspberrypi:~ $  ``` sudo apt install python3-pip nginx```
 
 pi@raspberrypi:~ $  ``` sudo pip3 install virtualenv```
@@ -144,7 +146,7 @@ check the status, if all OK enable service permanentley...
 
 pi@raspberrypi:~ $ ```sudo systemctl status homesite.service```
 
-stop status by typing q in terminal
+stop status by typing `q` in terminal
 
 
 ## Validate Nginx configuration file and enable service permanently
