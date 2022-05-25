@@ -6,7 +6,7 @@ WORKDIR /app
 
 # --- [Install python and pip] ---
 RUN apt-get update && \
-apt-get install -y python3 python3-pip git curl
+apt-get install -y python3 python3-pip git
 RUN git clone https://github.com/nighthawkcoders/pages_python /app
 
 RUN pip install --no-cache-dir -r requirements.txt
