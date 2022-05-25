@@ -33,10 +33,10 @@ CMD [ "gunicorn", "main:app" ]
 docker build --tag pages_python .
 ```
 
-### Run the Docker Container and place process in Background (&)
+### Run the Docker Container and place process in Background (-d)
 * 8081:8080 has been customized to expose Docker on 8081.  This customization may be necessary if 8080 is used by your system.   and this should not require change. A port is like a parking space and needs to be empty for your App uniquely shared on system, the range is 3000 to 49151.  For convention, if 8080 does not work try 8081, the 8082, 8083, etc.
 ```
-docker run -p 8081:8080 pages_python &
+docker run -d -p 8081:8080 pages_python
 ```
 
 ### Test the Container (see if it returns HTML from home page), customize port to match docker run.  As you can see 8081 corresponds to first half of 8081:8000 on run command. 
