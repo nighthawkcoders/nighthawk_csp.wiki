@@ -70,16 +70,40 @@ docker ps
 NOTE: If you don't see anything, try adding `-a` to the above command, this will show the status of **all** containers, running or stopped.
 
 ### The "docker ps" will share docker processes as follows
-```
-ubuntu@TestMachine:~/nighthawk_csp_docker$ docker ps
-CONTAINER ID   IMAGE          COMMAND               CREATED         STATUS         PORTS                      
-                 NAMES
-542f4d816661   136ecb0bcd7c   "gunicorn main:app"   8 minutes ago   Up 8 minutes   0.0.0.0:8081->8081/tcp, :::
-8081->8081/tcp   sleepy_lovelace
-ubuntu@TestMachine:~/nighthawk_csp_docker$ docker stop 542f4d816661 
-```
+![$ docker ps](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/dockerPs.png)
+
+NOTE: In this image, I stopped a quick ubuntu container, not the one from the below command.
 
 ### Stop the running Container, you will need to acquire "CONTAINER ID" from ps command
 ```
 docker stop 542f4d816661
 ```
+
+## Docker Container/Image Management 
+When testing different docker images, storage can fill up quickly. One time I logged into a test machine and I had ~7 docker images each at 1 GB, which made the disk usage reach 90%!
+
+### Cleaning up images:
+NOTE: Quick reminder, you can see all your images by running:
+```
+docker images
+```
+
+You can remove unused images with:
+```
+docker rmi foo
+```
+(Replace "`foo`" for the image you want to remove.)
+
+NOTE: You can delete multiple images at once. (eg: `docker rmi foo bar`)
+
+If docker complains that they can't be deleted for some reason, add the `-f` option to **f**orce it to delete. (eg: `docker rmi -f foo`)
+
+### Cleaning up stopped containers:
+If you have stopped containers (but haven't been deleted), you can delete all stopped containers with:
+```
+docker container prune
+```
+**WARNING:** This will delete **ALL** stopped containers, so be careful.
+
+### Cleaning up unused volumes:
+WIP :)
