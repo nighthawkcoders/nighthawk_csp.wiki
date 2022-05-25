@@ -15,21 +15,21 @@ RUN pip install --no-cache-dir -r requirements.txt
 RUN pip3 install gunicorn
 RUN ls
 
-ENV GUNICORN_CMD_ARGS="--workers=3 --bind=0.0.0.0:8081"
+ENV GUNICORN_CMD_ARGS="--workers=3 --bind=0.0.0.0:8080"
 
-EXPOSE 8081
+EXPOSE 8080
 
 CMD [ "gunicorn", "main:app" ]
 ```
 
 ### Build the Docker Container, from the DockerFile
 ```
-docker build --tag test .
+docker build --tag pages_python .
 ```
 
 ### Run the Docker Container and place process in Background (&), customize port:port to match Dockerfile
 ```
-docker run -p 8081:8081 test &
+docker run -p 8080:8081 pages_python &
 ```
 
 ### Test the Container (see if it returns HTML from home page), customize port to match docker run
