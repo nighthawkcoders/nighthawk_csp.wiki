@@ -1,5 +1,11 @@
 # Docker Procedures
-This process is experimental.  Persistent data is not managed as this process dies.  This will require mounting a volume for database or uploads, anything that needs to be persistent after session.
+**THIS PROCESS IS EXPERIMENTAL!**  Persistent data is not managed as this process dies.  This will require mounting a volume for database or uploads, anything that needs to be persistent after session.
+
+**If you need help for anything (either Docker or Linux related), ask Michael Sanborn for help. I'm never on Slack, so DM me on Discord:** Michael_Scopic.sh#0102
+
+### Docker wiki: 
+https://docs.docker.com/ 
+
 
 There are two customization to this process that are specific you your environment:
 * GitHub Link:  This is created in Docker file, you need to replace https://github.com/nighthawkcoders/pages_python with location of you GitHub Repo.
@@ -7,6 +13,10 @@ There are two customization to this process that are specific you your environme
 
 
 ### Make a Docker Run File: Dockerfile, customize Git location and Port binding to match your requirements.
+If you have ever made a Makefile, this is similar to that.
+
+NOTE: You should use the Ubuntu image (`ubuntu:latest`) instead of the Python image, because Ubuntu image is smaller. If you want to go SUPER small, use Alpine Linux image (which is 5 MB), but it uses a different package manager (uses apk instead of apt)
+
 ```
 FROM docker.io/python:3.9
 
