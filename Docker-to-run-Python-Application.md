@@ -1,8 +1,7 @@
 # Docker Procedures
 There are two customization to this process that are specific you your environment:
 * GitHub Link:  This is created in Docker file, you need to replace https://github.com/nighthawkcoders/pages_python with location of you GitHub Repo.
-* Port on which your Application is run: The Docker file run on 8080 and this should not require change. 
- However, the run shows 8081:8080 (SystemPort:DockerPort), the system port is being changed.  The 8081 needs to be a free port on your system.  This is like a parking space and needs to be empty for your App to be happy, the range is 3000 to 49151.  For convention, if 8080 does not work try 8081, the 8082, 8083, etc.
+* Port on which your Application is run: 8080 is the port used be Docker.  This should not require change, but when you expose that port to system you could have conflict.
 
 ### Make a Docker Run File: DockerFile, customize Git location and Port binding to match your requirements.
 ```
@@ -31,12 +30,13 @@ CMD [ "gunicorn", "main:app" ]
 docker build --tag pages_python .
 ```
 
-### Run the Docker Container and place process in Background (&), customize port:port to match Dockerfile
+### Run the Docker Container and place process in Background (&)
+* 8081:8080 has been customized to expose Docker on 8081.  This customization may be necessary if 8080 is used by your system.   and this should not require change. A port is like a parking space and needs to be empty for your App uniquely shared on system, the range is 3000 to 49151.  For convention, if 8080 does not work try 8081, the 8082, 8083, etc.
 ```
 docker run -p 8081:8080 pages_python &
 ```
 
-### Test the Container (see if it returns HTML from home page), customize port to match docker run
+### Test the Container (see if it returns HTML from home page), customize port to match docker run.  As you can see 8081 corresponds to first half of 8081:8000 on run command. 
 ```
 curl  http://0.0.0.0:8081
 ```
