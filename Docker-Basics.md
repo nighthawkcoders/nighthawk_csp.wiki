@@ -59,8 +59,7 @@ docker run -it -d debian
 Running `docker ps` will show you your running containers, along with their container ID.
 ```
 docker ps
-```
-``` 
+
 docker stop <container ID>
 ```
 * replace "< container ID>" with the ID that you want to stop
