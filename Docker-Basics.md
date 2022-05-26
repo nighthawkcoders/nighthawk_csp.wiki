@@ -45,6 +45,7 @@ When you want to get out of the container, type `exit` at the command prompt.
 ```
 exit
 ```
+![](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/dockerRunAndExit.png)
 
 ### Running a detached container
 If you want to run a container but don't want it to hog your terminal, run it in detached mode.
@@ -52,6 +53,7 @@ You can do this with the `-d` option.
 ```
 docker run -it -d debian
 ```
+![](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/dockerPs.png)
 
 ### Getting the container ID
 Running `docker ps` will show you your running containers, along with their container ID.
@@ -62,4 +64,6 @@ docker ps
 docker stop <container ID>
 ```
 * replace "< container ID>" with the ID that you want to stop
+
+![](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/dockerStop.png)
 
