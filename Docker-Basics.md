@@ -37,9 +37,9 @@ docker container ls
 ## Running Docker containers
 To start a quick container you can run `docker run -it < image >` (replace "< image >" for the image you want to use)
 
-If you want Docker to remove the container after you are done using it, add the `--rm` option to it. (eg: `docker run -it --rm ubuntu)
+If you want Docker to remove the container after you are done using it, add the `--rm` option to it.
 ```
-docker run -it --rm ubuntu
+docker run -it --rm debian
 ```
 When you want to get out of the container, type `exit` at the command prompt. 
 ```
@@ -48,11 +48,10 @@ exit
 
 ### Running a detached container
 If you want to run a container but don't want it to hog your terminal, run it in detached mode.
-You can do this with the `-d` option (remember to remove `-it` from the command though).
+You can do this with the `-d` option.
 ```
-docker run -d --name ubuntu ubuntu
+docker run -it -d debian
 ```
-* NOTE: You should always name everything, it will save you from a lot of headaches.
 
 ### Getting the container ID
 Running `docker ps` will show you your running containers, along with their container ID.
