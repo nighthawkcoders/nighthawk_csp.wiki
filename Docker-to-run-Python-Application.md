@@ -58,10 +58,12 @@ Basic docker run...
 docker run -d -p 8081:8080 pages_python
 ```
 
-Docker run with access to the disk volume, this is important for preserving database, uploads, etc. Here the name and mount are named after the port to maintain uniqueness on deployment system.
+Docker run with access to the disk volume, this is important for preserving database, uploads, etc. Here the name and mount are named after the port to maintain uniqueness on deployment system.  The second two commands are for inspection.
 ```
 docker run -d -p 8081:8080 --name dev8081 --mount source=vol8081,target=/app  pages_python
+
 docker inspect dev8081
+
 ls /var/snap/docker/common/var-lib-docker/volumes/vol8081/_data
 ```
 
