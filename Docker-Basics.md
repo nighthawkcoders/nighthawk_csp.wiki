@@ -1,7 +1,9 @@
-# What is Docker?
+# Your local, friendly and simplified Docker wiki.
+
+## What is Docker?
 Docker is software to allow you to run services as containers. These containers are completely isolated from the host machine, but still tightly integrated with the host (as in you can interact with the container), they are extremely lightweight compared to virtual machines, and they are portable.
 
-# What is a container?
+## What is a container?
 A [container](https://www.docker.com/resources/what-container/) is pretty much a stripped down version of a [virtual machine](https://www.redhat.com/en/topics/virtualization/what-is-a-virtual-machine) (aka vm). If you are using an EC2 instance in AWS, those EC2 machines are actually virtual machines. 
 
 The main difference between a virtual machine and a container is that containers are more lightweight than vm's. 
@@ -10,5 +12,55 @@ They are able to accomplish this because they lack an [init system](https://wiki
 
 In addition to this, most containers have only **one** focus rather than multiple others, unlike their virtual machine counterparts. 
 
-# Docker basics
-WIP :)
+## Docker basics
+These are commands that you will usually be using with Docker:
+```
+docker help
+# shows Docker help menu
+
+docker images
+# shows your images
+
+docker rmi <image>
+# removes an image (replace "<image>" for the image you want to remove)
+
+docker ps
+# shows status of running containers
+
+docker run 
+# runs a container
+
+docker container ls
+# shows your containers
+```
+
+## Running Docker containers
+To start a quick container you can run `docker run -it < image >` (replace "< image >" for the image you want to use)
+
+If you want Docker to remove the container after you are done using it, add the `--rm` option to it. (eg: `docker run -it --rm ubuntu)
+```
+docker run -it --rm ubuntu
+```
+When you want to get out of the container, type `exit` at the command prompt. 
+```
+exit
+```
+
+### Running a detached container
+If you want to run a container but don't want it to hog your terminal, run it in detached mode.
+You can do this with the `-d` option (remember to remove `-it` from the command though).
+```
+docker run -d --name ubuntu ubuntu
+```
+* NOTE: You should always name everything, it will save you from a lot of headaches.
+
+### Getting the container ID
+Running `docker ps` will show you your running containers, along with their container ID.
+```
+docker ps
+```
+``` 
+docker stop <container ID>
+```
+* replace "< container ID>" with the ID that you want to stop
+
