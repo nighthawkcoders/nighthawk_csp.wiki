@@ -3,7 +3,10 @@
 
 **If you need help for anything (either Docker or Linux related), ask Michael Sanborn for help. I'm never on Slack, so DM me on Discord:** Michael_Scopic.sh#0102
 
-### Docker wiki: 
+### Read our Docker wiki before doing this, you will understand stuff better
+https://github.com/nighthawkcoders/nighthawk_csp/wiki/Docker-Basics
+
+### Official Docker wiki: 
 https://docs.docker.com/ 
 
 
@@ -17,24 +20,52 @@ If you have ever made a Makefile, this is similar to that.
 
 NOTE: You should use the Ubuntu image (`ubuntu:latest`) instead of the Python image, because Ubuntu image is smaller. If you want to go SUPER small, use Alpine Linux image (which is 5 MB), but it uses a different package manager (uses apk instead of apt)
 
+**WARNING:** this Dockerfile template is still WIP, you will not be able to regularly update your git repo yet.
+
 ```
-FROM docker.io/python:3.9
+# syntax=docker/dockerfile:1
+
+FROM ubuntu:latest
+# This makes docker use this image for your container.
 
 WORKDIR /app
+# Change the WORKDIR if you want to change it, but /app works. 
 
-# --- [Install python and pip] ---
-RUN apt-get update && \
-apt-get install -y python3 python3-pip git curl
+
+#### START apt update/install pkgs ####
+
+RUN apt-get update && apt-get upgrade -y
+RUN apt-get install -y python3 python3-pip git curl
+
+#### END apt update/install pkgs ####
+
+
+#### START cloning repository ####
+
+## !! Replace the URL to YOUR repo !!
+## !! Change the directory if you changed it !!
 RUN git clone https://github.com/nighthawkcoders/pages_python /app
 
+#### END cloning repo ####
+
+
+#### START pip install dependencies ####
+ 
 RUN pip install --no-cache-dir -r requirements.txt
 RUN pip3 install gunicorn
 
+#### END pip install ####
+
+
+### START gunicorn config ####
+
 ENV GUNICORN_CMD_ARGS="--workers=3 --bind=0.0.0.0:8080"
-
 EXPOSE 8080
-
 CMD [ "gunicorn", "main:app" ]
+
+#### END gunicorn config ####
+
+# All done! :D 
 ```
 
 ### Build the Docker Container, from the Dockerfile
@@ -43,7 +74,7 @@ docker build --tag pages_python .
 ```
 This builds a docker image according to the Dockerfile that you just made. 
 
-Giving this command the `--tag` option allows you to name your image. If you want to name your image "foo", for example, then run `docker build --tag foo .`
+Giving this command the `--tag` option allows you to name your image. If you want to name your image "`foo`", for example, then run `docker build --tag foo .`
 
 And please, for the love of God, name your images. Trust me when I say this, but it's hell trying to manage your Docker stuff without knowing what they are. *please just name them.*
 
@@ -92,13 +123,20 @@ docker stop 263115e0d692
 ## Docker Container/Image Management 
 When testing different docker images, storage can fill up quickly. Michael S logged into a test machine that the Teacher was working on and it had ~7 docker images each at 1 GB, which made the disk usage reach 90%!  Be sure you clean up and inspect your disk usage.
 
+### Checking disk usage:
+Running `df` will show you the storage usage on all your mounted disks.
+```
+df
+```
+* tip: if you want a cooler looking `df` output, install [duf](https://github.com/muesli/duf) with `sudo apt install duf` 
+
 ### Cleaning up images:
 NOTE: Quick reminder, you can see all your images by running:
 ```
 docker images
 ```
 
-You can remove unused images with docker rmi.  Note, you can delete multiple images at once. (eg: `docker rmi image1_foo image2_bar`). If docker complains that they can't be deleted, add the `-f` to end of command.  This option will  **f**orce it to delete. (eg: `docker rmi -f image1_foo`)
+You can remove images with `docker rmi`.  Note, you can delete multiple images at once. (eg: `docker rmi image1_foo image2_bar`). If docker complains that they can't be deleted, add the `-f` to end of command.  This option will  **f**orce it to delete. (eg: `docker rmi -f image1_foo`)
 
 ```
 docker rmi image1_foo image2_bar
