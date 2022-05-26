@@ -50,36 +50,39 @@ And please, for the love of God, name your images. Trust me when I say this, but
 NOTE: it is important that you include the `.` at the end of this command. This builds the Docker image from the directory you are currently inside of.
 
 ### Run the Docker Container and place process in Background (with `-d`)
-* 8081:8080 has been customized to expose Docker on 8081.  This customization may be necessary if 8080 is used by your system.   and this should not require change. A port is like a parking space and needs to be empty for your App uniquely shared on system, the range is 3000 to 49151.  For convention, if 8080 does not work try 8081, the 8082, 8083, etc.
+These will run your docker image in detached mode (with `-d`) and maps port 8081 on the container to 8080 on the host machine (with `-p`)
+The ports 8081:8080 have been customized to expose docker run on 8081 even though  8080 is used by the docker system.   A port is like a parking space and needs to be an empty spot for your "Web App" to be uniquely shared on a deployment system, the range is 3000 to 49151.  For convention, if 8081 does not work try 8082, then 8083, 8084, etc.
+
+Basic docker run...
 ```
 docker run -d -p 8081:8080 pages_python
 ```
-Docker run with access to the disk volume (important for preserving database, uploads, etc)
+
+Docker run with access to the disk volume, this is important for preserving database, uploads, etc. Here the name and mount are named after the port to maintain uniqueness on deployment system.
 ```
 docker run -d -p 8081:8080 --name dev8081 --mount source=vol8081,target=/app  pages_python
 docker inspect dev8081
 ls /var/snap/docker/common/var-lib-docker/volumes/vol8081/_data
 ```
-These will run your docker image in detached mode (with `-d`) and maps port 8081 on the container to 8080 on the host machine (with `-p`)
 
-### Test the Container (see if it returns HTML from home page), customize port to match docker run.  As you can see 8081 corresponds to first half of 8081:8000 on run command. 
+### Validate the Container (see if it returns HTML from home page), customize the port to match docker run.  As you can see 8081 corresponds to first half of 8081:8000 on run command.  Note, be sure to change the port number to the port that you used above, it must match.
+
 ```
 curl -v http://0.0.0.0:8081
 ```
-NOTE: Change the port number to the port that you used, if you changed it.
 
-### Look at Containers that are currently running
+### Look at Containers that are currently running.  Note, ff you don't see response from this command, try adding `-a` to the end, this will show the status of **all** containers, running or stopped.
+
 ```
 docker ps 
 ```
-NOTE: If you don't see anything, try adding `-a` to the above command, this will show the status of **all** containers, running or stopped.
 
 ### The "docker ps" will share docker processes as follows
 ![$ docker ps](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/dockerPs.png)
 
-NOTE: In this image, I stopped a quick ubuntu container, not the one from the below command.
 
-### Stop the running Container, you will need to acquire "CONTAINER ID" from ps command
+### Stop the running Container, you will need to acquire "CONTAINER ID" from ps command.  Note, the container in In this image, I stopped a quick ubuntu container, not the one from the below command.
+
 ```
 docker stop 542f4d816661
 ```
