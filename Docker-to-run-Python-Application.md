@@ -101,7 +101,7 @@ You can remove unused images with docker rmi.  Note, you can delete multiple ima
 ```
 docker rmi image1_foo image2_bar
 ```
-(Replace "`foo`" for the image you want to remove.)
+(Replace "`image1_foo`" for the image you want to remove. These will not match your system.)
 
 
 ### Cleaning up stopped containers:
