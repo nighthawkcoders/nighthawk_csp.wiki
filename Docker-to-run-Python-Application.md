@@ -81,10 +81,10 @@ docker ps
 ![$ docker ps](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/dockerPs.png)
 
 
-### Stop the running Container, you will need to acquire "CONTAINER ID" from ps command.  Note, the container in In this image, I stopped a quick ubuntu container, not the one from the below command.
+### Stop the running Container, you will need to acquire "CONTAINER ID" from ps command.  Note, find the container in command you run.  The container in the image and below will not match your machine.
 
 ```
-docker stop 542f4d816661
+docker stop 263115
 ```
 
 ## Docker Container/Image Management 
