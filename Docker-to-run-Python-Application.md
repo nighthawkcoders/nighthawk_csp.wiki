@@ -29,7 +29,6 @@ RUN git clone https://github.com/nighthawkcoders/pages_python /app
 
 RUN pip install --no-cache-dir -r requirements.txt
 RUN pip3 install gunicorn
-RUN ls
 
 ENV GUNICORN_CMD_ARGS="--workers=3 --bind=0.0.0.0:8080"
 
@@ -61,7 +60,7 @@ docker run -d -p 8081:8080 --name dev8081 --mount source=vol8081,target=/app  pa
 docker inspect dev8081
 ls /var/snap/docker/common/var-lib-docker/volumes/vol8081/_data
 ```
-This will run your docker image in detached mode (with `-d`) and maps port 8081 on the container to 8080 on the host machine (with `-p`)
+These will run your docker image in detached mode (with `-d`) and maps port 8081 on the container to 8080 on the host machine (with `-p`)
 
 ### Test the Container (see if it returns HTML from home page), customize port to match docker run.  As you can see 8081 corresponds to first half of 8081:8000 on run command. 
 ```
