@@ -55,6 +55,10 @@ NOTE: it is important that you include the `.` at the end of this command. This 
 ```
 docker run -d -p 8081:8080 pages_python
 ```
+Docker run with access to the disk volume
+```
+docker run -d -p 8081:8080 --name dev8081 --mount source=vol8081,target=/app  pages_python
+```
 This will run your docker image in detached mode (with `-d`) and maps port 8081 on the container to 8080 on the host machine (with `-p`)
 
 ### Test the Container (see if it returns HTML from home page), customize port to match docker run.  As you can see 8081 corresponds to first half of 8081:8000 on run command. 
