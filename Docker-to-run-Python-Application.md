@@ -84,11 +84,11 @@ docker ps
 ### Stop the running Container, you will need to acquire "CONTAINER ID" from ps command.  Note, find the container in command you run.  The container in the image and below will not match your machine.
 
 ```
-docker stop 263115
+docker stop 263115e0d692
 ```
 
 ## Docker Container/Image Management 
-When testing different docker images, storage can fill up quickly. One time I logged into a test machine and I had ~7 docker images each at 1 GB, which made the disk usage reach 90%!
+When testing different docker images, storage can fill up quickly. Michael S logged into a test machine that the Teacher was working on and it had ~7 docker images each at 1 GB, which made the disk usage reach 90%!  Be sure you clean up and inspect your disk usage.
 
 ### Cleaning up images:
 NOTE: Quick reminder, you can see all your images by running:
@@ -96,15 +96,13 @@ NOTE: Quick reminder, you can see all your images by running:
 docker images
 ```
 
-You can remove unused images with:
+You can remove unused images with docker rmi.  Note, you can delete multiple images at once. (eg: `docker rmi image1_foo image2_bar`). If docker complains that they can't be deleted, add the `-f` to end of command.  This option will  **f**orce it to delete. (eg: `docker rmi -f image1_foo`)
+
 ```
-docker rmi foo
+docker rmi image1_foo image2_bar
 ```
 (Replace "`foo`" for the image you want to remove.)
 
-NOTE: You can delete multiple images at once. (eg: `docker rmi foo bar`)
-
-If docker complains that they can't be deleted for some reason, add the `-f` option to **f**orce it to delete. (eg: `docker rmi -f foo`)
 
 ### Cleaning up stopped containers:
 If you have stopped containers (but haven't been deleted), you can delete all stopped containers with:
