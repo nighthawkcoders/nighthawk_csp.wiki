@@ -15,7 +15,7 @@
 
 [Getting a container's ID](https://github.com/nighthawkcoders/nighthawk_csp/wiki/Docker-Basics#getting-the-container-id)
 
-[Stopping a container](https://github.com/nighthawkcoders/nighthawk_csp/wiki/Docker-Basics#attaching-containers)
+[Stopping a container](https://github.com/nighthawkcoders/nighthawk_csp/wiki/Docker-Basics#stopping-containers)
 
 [Attaching a container](https://github.com/nighthawkcoders/nighthawk_csp/wiki/Docker-Basics#attaching-containers)
 
@@ -89,8 +89,12 @@ Running `docker ps` will show you your running containers, along with their cont
 ```
 docker ps
 ```
+If you don't see your container there, add the `-a` option to the previous command to show **a**ll containers, running or stopped.
+```
+docker ps -a
+```
 
-### Stopping containers
+## Stopping containers
 When you want to stop a container, run `docker stop ` followed by the container's ID that you got when you ran `docker ps`.
 ```
 docker stop <container ID>
