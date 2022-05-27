@@ -34,7 +34,8 @@ WORKDIR /app
 
 #### START apk update/install pkgs ####
 
-RUN apk update && apk upgrade && apk add --no-cache musl-dev py-configobj py-pip python3-dev gcc linux-headers git curl gcc g++
+RUN apk update && apk upgrade && \
+    apk add --no-cache musl-dev py-configobj py-pip python3-dev gcc linux-headers git curl gcc g++
 
 #### END apk update/install pkgs ####
 
@@ -50,7 +51,8 @@ RUN git clone https://github.com/nighthawkcoders/pages_python /app
 
 #### START pip install dependencies ####
  
-RUN pip install --no-cache-dir -r requirements.txt && pip3 install gunicorn
+RUN pip install --no-cache-dir -r requirements.txt && \
+    pip3 install gunicorn
 
 #### END pip install ####
 
@@ -65,6 +67,7 @@ CMD [ "gunicorn", "main:app" ]
 
 # All done! :D 
 ```
+* Tip: Putting multiple commands into one line can save space! You can put multiple commands in one line with `&&` or `;` after the command.
 
 ### Build the Docker Container, from the Dockerfile
 ```
