@@ -34,8 +34,7 @@ WORKDIR /app
 
 #### START apk update/install pkgs ####
 
-RUN apk update && apk upgrade
-RUN apk add musl-dev py-configobj py-pip python3-dev gcc linux-headers git curl gcc g++
+RUN apk update && apk upgrade && apk add --no-cache musl-dev py-configobj py-pip python3-dev gcc linux-headers git curl gcc g++
 
 #### END apk update/install pkgs ####
 
@@ -51,8 +50,7 @@ RUN git clone https://github.com/nighthawkcoders/pages_python /app
 
 #### START pip install dependencies ####
  
-RUN pip install --no-cache-dir -r requirements.txt
-RUN pip3 install gunicorn
+RUN pip install --no-cache-dir -r requirements.txt && pip3 install gunicorn
 
 #### END pip install ####
 
