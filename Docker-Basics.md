@@ -82,18 +82,22 @@ This is the same as typing: `docker run -i -t -d -p 8081:8080 ubuntu`.... long a
 
 ![](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/dockerPs.png)
 
-### Getting the container ID and stopping containers
+## Getting the container ID
 Running `docker ps` will show you your running containers, along with their container ID.
 ```
 docker ps
+```
 
+### Stopping containers
+When you want to stop a container, run `docker stop ` followed by the container's ID that you got when you ran `docker ps`.
+```
 docker stop <container ID>
 ```
 * replace "< container ID>" with the ID that you want to stop
 
 ![](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/dockerStop.png)
 
-### Attaching containers
+## Attaching containers
 If you exited or put a container in the background (with `-d`), you may need to back to that container.
 
 You can do that with `docker attach`, and will *attach* the container to your terminal. 
