@@ -53,9 +53,16 @@ You can do this with the `-d` option.
 ```
 docker run -it -d debian
 ```
+**HINT:** You can combine options into one option! 
+
+For example, you already combined `-i` and `-t` into `-it`, and you can combine that with `-d`, so a complete command could look like: `docker run -itdp 8081:8080 ubuntu`
+
+This is the same as typing: `docker run -i -t -d -p 8081:8080 ubuntu`.... long and messy, huh?
+
+
 ![](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/dockerPs.png)
 
-### Getting the container ID
+### Getting the container ID and stopping containers
 Running `docker ps` will show you your running containers, along with their container ID.
 ```
 docker ps
@@ -66,3 +73,11 @@ docker stop <container ID>
 
 ![](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/dockerStop.png)
 
+### Attaching containers
+If you exited or put a container in the background (with `-d`), you may need to back to that container.
+
+You can do that with `docker attach`, and will *attach* the container to your terminal. 
+
+```
+docker attach foo
+```
