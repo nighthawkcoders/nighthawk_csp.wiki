@@ -18,26 +18,26 @@ There are two customization to this process that are specific you your environme
 ### Make a Docker Run File: Dockerfile, customize Git location and Port binding to match your requirements.
 If you have ever made a Makefile, this is similar to that.
 
-NOTE: You should use the Ubuntu image (`ubuntu:latest`) instead of the Python image, because Ubuntu image is smaller. If you want to go SUPER small, use Alpine Linux image (which is 5 MB), but it uses a different package manager (uses apk instead of apt)
+NOTE: You should use the Alpine image (`alpine:latest`) instead of the Python image, because Alpine is super small (5 MB!!)
 
 **WARNING:** this Dockerfile template is still WIP, you will not be able to regularly update your git repo yet.
 
 ```
 # syntax=docker/dockerfile:1
 
-FROM ubuntu:latest
+FROM alpine:latest
 # This makes docker use this image for your container.
 
 WORKDIR /app
 # Change the WORKDIR if you want to change it, but /app works. 
 
 
-#### START apt update/install pkgs ####
+#### START apk update/install pkgs ####
 
-RUN apt-get update && apt-get upgrade -y
-RUN apt-get install -y python3 python3-pip git curl
+RUN apk update && apk upgrade
+RUN apk add musl-dev py-configobj py-pip python3-dev gcc linux-headers git curl gcc g++
 
-#### END apt update/install pkgs ####
+#### END apk update/install pkgs ####
 
 
 #### START cloning repository ####
@@ -104,7 +104,7 @@ ls /var/snap/docker/common/var-lib-docker/volumes/vol8081/_data
 curl -v http://0.0.0.0:8081
 ```
 
-### Look at Containers that are currently running.  Note, ff you don't see response from this command, try adding `-a` to the end, this will show the status of **all** containers, running or stopped.
+### Look at Containers that are currently running.  Note, if you don't see response from this command, try adding `-a` to the end, this will show the status of **all** containers, running or stopped.
 
 ```
 docker ps 
