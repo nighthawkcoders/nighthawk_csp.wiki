@@ -128,8 +128,7 @@ Running `df` will show you the storage usage on all your mounted disks.
 ```
 df
 ```
-* tip: if you want a cooler looking `df` output, install [duf](https://github.com/muesli/duf) with `sudo apt install duf` 
-
+* tip: if you want a cooler looking `df` output, install [duf](https://github.com/muesli/duf).
 ### Cleaning up images:
 NOTE: Quick reminder, you can see all your images by running:
 ```
