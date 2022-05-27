@@ -67,7 +67,7 @@ CMD [ "gunicorn", "main:app" ]
 
 # All done! :D 
 ```
-* Tip: Putting multiple commands into one line can save space! You can put multiple commands in one line with `&&` or `;` after the command.
+* Tip: Putting multiple commands into one line can save space! You can put multiple commands in one line with `&&` or `;` between the commands. If the one line becomes messy or long, use an escape character like `\` to put the other command on a "new" line. But the shell will just ignore the new line and run the command as if it was just a one liner.
 
 ### Build the Docker Container, from the Dockerfile
 ```
