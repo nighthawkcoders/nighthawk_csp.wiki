@@ -1,5 +1,25 @@
 # Your local, friendly and simplified Docker wiki.
 
+## Table of contents:
+<details> 
+
+[What is Docker?](https://github.com/nighthawkcoders/nighthawk_csp/wiki/Docker-Basics#what-is-docker)
+
+[What is a container?](https://github.com/nighthawkcoders/nighthawk_csp/wiki/Docker-Basics#what-is-a-container)
+
+[Basic Docker commands](https://github.com/nighthawkcoders/nighthawk_csp/wiki/Docker-Basics#what-is-docker)
+
+[Running containers](https://github.com/nighthawkcoders/nighthawk_csp/wiki/Docker-Basics#running-docker-containers)
+
+[Running a detached container](https://github.com/nighthawkcoders/nighthawk_csp/wiki/Docker-Basics#running-a-detached-container)
+
+[Getting a container's ID/Stopping a container](https://github.com/nighthawkcoders/nighthawk_csp/wiki/Docker-Basics#getting-the-container-id-and-stopping-containers)
+
+[Attaching a container](https://github.com/nighthawkcoders/nighthawk_csp/wiki/Docker-Basics#attaching-containers)
+
+</details>
+
+
 ## What is Docker?
 Docker is software to allow you to run services as containers. These containers are completely isolated from the host machine, but still tightly integrated with the host (as in you can interact with the container), they are extremely lightweight compared to virtual machines, and they are portable.
 
