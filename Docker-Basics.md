@@ -13,7 +13,9 @@
 
 [Running a detached container](https://github.com/nighthawkcoders/nighthawk_csp/wiki/Docker-Basics#running-a-detached-container)
 
-[Getting a container's ID/Stopping a container](https://github.com/nighthawkcoders/nighthawk_csp/wiki/Docker-Basics#getting-the-container-id-and-stopping-containers)
+[Getting a container's ID](https://github.com/nighthawkcoders/nighthawk_csp/wiki/Docker-Basics#getting-the-container-id)
+
+[Stopping a container](https://github.com/nighthawkcoders/nighthawk_csp/wiki/Docker-Basics#attaching-containers)
 
 [Attaching a container](https://github.com/nighthawkcoders/nighthawk_csp/wiki/Docker-Basics#attaching-containers)
 
