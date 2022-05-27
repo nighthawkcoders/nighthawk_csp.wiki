@@ -5,32 +5,32 @@ This guide will assume you are using Ubuntu as your Linux distro.
 
 If you are using a different distro, then look up the install instructions for your distro.
 ```
-sudo apt-get update; sudo apt-get upgrade -y
 # refresh/update your packages first
+sudo apt-get update; sudo apt-get upgrade -y
 
-sudo apt-get install ca-certificates curl gnupg lsb-release
 # install needed tools for docker
+sudo apt-get install ca-certificates curl gnupg lsb-release
 
-sudo mkdir -p /etc/apt/keyrings
 # makes a directory called "/etc/apt/keyrings"
+sudo mkdir -p /etc/apt/keyrings
 
-curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo gpg --dearmor -o /etc/apt/keyrings/docker.gpg
 # adds Docker's GPG key to the directory you just created
+curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo gpg --dearmor -o /etc/apt/keyrings/docker.gpg
 
+# adds Dockers repository
 echo \
   "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/docker.gpg] https://download.docker.com/linux/ubuntu \
   $(lsb_release -cs) stable" | sudo tee /etc/apt/sources.list.d/docker.list > /dev/null
-# adds Dockers repository
 
-sudo apt-get update
 # refresh your repositories and packages
+sudo apt-get update
 
-sudo apt-get install docker-ce docker-ce-cli containerd.io docker-compose-plugin
 # install Docker and its related tools
+sudo apt-get install docker-ce docker-ce-cli containerd.io docker-compose-plugin
 
-sudo usermod -aG docker $USER
 # adds your user to the docker group, so you wont need to prefix docker commands with "sudo"
 # log out and log back in again for it to take effect
+sudo usermod -aG docker $USER
 
 # done!
 ```
