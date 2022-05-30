@@ -17,7 +17,7 @@ NOTE: You should use the Alpine image (`alpine:latest`) instead of the Python im
 
 **WARNING:** this Dockerfile template is still WIP, you will not be able to regularly update your git repo yet.
 
-```docker
+```dockerfile
 FROM docker.io/python:3.9
 
 WORKDIR /app
