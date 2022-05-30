@@ -71,7 +71,7 @@ CMD [ "gunicorn", "main:app" ]
 
 ### Build the Docker Container, from the Dockerfile
 ```
-docker build --tag pages_python .
+docker build --tag python_app .
 ```
 This builds a docker image according to the Dockerfile that you just made. 
 
@@ -87,12 +87,12 @@ The ports 8081:8080 have been customized to expose docker run on 8081 even thoug
 
 Basic docker run...
 ```
-docker run -d -p 8081:8080 pages_python
+docker run -d -p 8081:8080 python_app
 ```
 
 Docker run with access to the disk volume, this is important for preserving database, uploads, etc. Here the name and mount are named after the port to maintain uniqueness on deployment system.  The second two commands are for inspection.
 ```
-docker run -d -p 8081:8080 --name dev8081 --mount source=vol8081,target=/app  pages_python
+docker run -d -p 8081:8080 --name dev8081 --mount source=vol8081,target=/app  python_app
 
 docker inspect dev8081
 
