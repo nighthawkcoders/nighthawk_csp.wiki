@@ -62,19 +62,19 @@ volumes:
        device: /home/ubuntu/dock.py/volumes
 ```
 
-```
+```bash
 curl -v http://0.0.0.0:8082
 ```
 
 ### Look at the Images that are created
 
-```
+```bash
 docker images
 ```
 
 ### Look at Containers that are currently running.  Note, if you don't see response from this command, try adding `-a` to the end, this will show the status of **all** containers, running or stopped.
 
-```
+```bash
 docker ps 
 ```
 
@@ -84,7 +84,7 @@ docker ps
 
 ### Stop the running Container, you will need to acquire "CONTAINER ID" from ps command.  Note, find the container in command you run.  The container in the image and below will not match your machine.
 
-```
+```bash
 docker stop 263115e0d692
 ```
 
@@ -93,19 +93,19 @@ When testing different docker images, storage can fill up quickly. Michael S log
 
 ### Checking disk usage:
 Running `df` will show you the storage usage on all your mounted disks.
-```
+```bash
 df
 ```
 * tip: if you want a cooler looking `df` output, install [duf](https://github.com/muesli/duf).
 ### Cleaning up images:
 NOTE: Quick reminder, you can see all your images by running:
-```
+```bash
 docker images
 ```
 
 You can remove images with `docker rmi`.  Note, you can delete multiple images at once. (eg: `docker rmi image1_foo image2_bar`). If docker complains that they can't be deleted, add the `-f` to end of command.  This option will  **f**orce it to delete. (eg: `docker rmi -f image1_foo`)
 
-```
+```bash
 docker rmi image1_foo image2_bar
 ```
 (Replace "`image1_foo`" for the image you want to remove. These will not match your system.)
@@ -113,7 +113,7 @@ docker rmi image1_foo image2_bar
 
 ### Cleaning up stopped containers:
 If you have stopped containers (but haven't been deleted), you can delete all stopped containers with:
-```
+```bash
 docker container prune
 ```
 **WARNING:** This will delete **ALL** stopped containers, so be careful.
