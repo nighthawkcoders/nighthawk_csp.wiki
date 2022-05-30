@@ -23,49 +23,23 @@ NOTE: You should use the Alpine image (`alpine:latest`) instead of the Python im
 **WARNING:** this Dockerfile template is still WIP, you will not be able to regularly update your git repo yet.
 
 ```
-# syntax=docker/dockerfile:1
-
-FROM alpine:latest
-# This makes docker use this image for your container.
+FROM docker.io/python:3.9
 
 WORKDIR /app
-# Change the WORKDIR if you want to change it, but /app works. 
 
-
-#### START apk update/install pkgs ####
-
-RUN apk update && apk upgrade && \
-    apk add --no-cache musl-dev py-configobj py-pip python3-dev gcc linux-headers git curl gcc g++
-
-#### END apk update/install pkgs ####
-
-
-#### START cloning repository ####
-
-## !! Replace the URL to YOUR repo !!
-## !! Change the directory if you changed it !!
+# --- [Install python and pip] ---
+RUN apt-get update && \
+apt-get install -y python3 python3-pip git
 RUN git clone https://github.com/nighthawkcoders/pages_python /app
 
-#### END cloning repo ####
-
-
-#### START pip install dependencies ####
- 
-RUN pip install --no-cache-dir -r requirements.txt && \
-    pip3 install gunicorn
-
-#### END pip install ####
-
-
-### START gunicorn config ####
+RUN pip install --no-cache-dir -r requirements.txt
+RUN pip3 install gunicorn
 
 ENV GUNICORN_CMD_ARGS="--workers=3 --bind=0.0.0.0:8080"
+
 EXPOSE 8080
+
 CMD [ "gunicorn", "main:app" ]
-
-#### END gunicorn config ####
-
-# All done! :D 
 ```
 * Tip: Putting multiple commands into one line can save space! You can put multiple commands in one line with `&&` or `;` between the commands. If the one line becomes messy or long, use an escape character like `\` to put the other command on a "new" line. But the shell will just ignore the new line and run the command as if it was just a one liner.
 
