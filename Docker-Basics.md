@@ -30,7 +30,7 @@ A [container](https://www.docker.com/resources/what-container/) is pretty much a
 
 The main difference between a virtual machine and a container is that containers are more lightweight than vm's. 
 
-They are able to accomplish this because they lack an [init system](https://wiki.archlinux.org/title/init), [daemons](https://itsfoss.com/linux-daemons/), they have absolutely no packages installed by default, and lack any other users (by default) besides root. 
+They are able to accomplish this because they lack an [init system](https://wiki.archlinux.org/title/init), [daemons](https://itsfoss.com/linux-daemons/), have a very minimal set of packages installed by default, and lack any other users (by default) besides root. 
 
 In addition to this, most containers have only **one** focus rather than multiple others, unlike their virtual machine counterparts. 
 
