@@ -1,10 +1,12 @@
 # Install docker on your EC2 machine or on your own machine
 
-## Installing Docker on Linux and EC2 Machines:
+## Installing Docker on Linux (the better operating system):
 This guide will assume you are using Ubuntu as your Linux distro.
 
+These steps will apply to AWS EC2 instance users.
+
 If you are using a different distro, then look up the install instructions for your distro.
-```
+```zsh
 # refresh/update your packages first
 sudo apt-get update; sudo apt-get upgrade -y
 
@@ -29,9 +31,8 @@ sudo apt-get update
 sudo apt-get install docker-ce docker-ce-cli containerd.io docker-compose-plugin
 
 # adds your user to the docker group, so you wont need to prefix docker commands with "sudo"
-# log out and log back in again for it to take effect
 sudo usermod -aG docker $USER
-
+##### LOG OUT AND LOG BACK IN AGAIN FOR IT TO TAKE EFFECT!!! #####
 # done!
 ```
 
@@ -51,7 +52,7 @@ This one is a bit more complicated, because Windows is not Unix based unlike Lin
 WSL (Windows Subsystem for Linux) is an amazing tool that allows you to run Linux commands on Windows systems!
 
 Open PowerShell __as admin__ and enter the following command:
-```
+```cmd
 wsl --install
 ```
 This will first install WSL, and then install Ubuntu as the default distro. 
@@ -65,5 +66,18 @@ Once rebooted, hit the meta key (the key that usually has the Windows logo on it
 
 This will bring up a window that looks similar to CMD (command prompt app).
 
-WIP
+It will prompt you for a username. Make sure the username is all lowercase.
+
+When it prompts you for your password, type it in. **Note that it will not show what you type for privacy/security reasons.**
+
+It will ask you to retype your password to make sure you didn't forget it.
+
+Done! 
+
+### Setting up Docker Desktop
+Head to: 
+
+https://docs.docker.com/desktop/windows/install/
+
+And follow the directions there.
 
