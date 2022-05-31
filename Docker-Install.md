@@ -43,7 +43,7 @@ https://docs.docker.com/desktop/mac/install/
 
 You can install the Docker Desktop app through there.
 
-Also I'm pretty sure there isn't the standalone Docker Engine (the one that lets you use Docker in the CLI), same thing for Windows users. Sorry :(
+Also I'm pretty sure there isn't the standalone Docker Engine (no GUI), same thing for Windows users. Sorry :(
 
 ## Installing Docker on Windows:
 This one is a bit more complicated, because Windows is not Unix based unlike Linux and Mac. Therefore you need to install a tool called WSL
