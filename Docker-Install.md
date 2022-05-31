@@ -3,7 +3,7 @@
 ## Installing Docker on Linux (the better operating system):
 This guide will assume you are using Ubuntu as your Linux distro.
 
-These steps will apply to AWS EC2 instance users.
+**These steps will apply to AWS EC2 instance users!**
 
 If you are using a different distro, then look up the install instructions for your distro.
 ```zsh
