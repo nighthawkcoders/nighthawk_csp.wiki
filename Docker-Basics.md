@@ -36,7 +36,7 @@ In addition to this, most containers have only **one** focus rather than multipl
 
 ## Docker basics
 These are commands that you will usually be using with Docker:
-```
+```sh
 docker help
 # shows Docker help menu
 
@@ -60,11 +60,11 @@ docker container ls
 To start a quick container you can run `docker run -it < image >` (replace "< image >" for the image you want to use)
 
 If you want Docker to remove the container after you are done using it, add the `--rm` option to it.
-```
+```sh
 docker run -it --rm debian
 ```
 When you want to get out of the container, type `exit` at the command prompt. 
-```
+```sh
 exit
 ```
 ![](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/dockerRunAndExit.png)
@@ -72,7 +72,7 @@ exit
 ### Running a detached container
 If you want to run a container but don't want it to hog your terminal, run it in detached mode.
 You can do this with the `-d` option.
-```
+```sh
 docker run -it -d debian
 ```
 **HINT:** You can combine options into one option! 
@@ -86,17 +86,17 @@ This is the same as typing: `docker run -i -t -d -p 8081:8080 ubuntu`.... long a
 
 ## Getting the container ID
 Running `docker ps` will show you your running containers, along with their container ID.
-```
+```sh
 docker ps
 ```
 If you don't see your container there, add the `-a` option to the previous command to show **a**ll containers, running or stopped.
-```
+```sh
 docker ps -a
 ```
 
 ## Stopping containers
 When you want to stop a container, run `docker stop ` followed by the container's ID that you got when you ran `docker ps`.
-```
+```sh
 docker stop <container ID>
 ```
 * replace "< container ID>" with the ID that you want to stop
@@ -108,6 +108,6 @@ If you exited or put a container in the background (with `-d`), you may need to 
 
 You can do that with `docker attach`, and will *attach* the container to your terminal. 
 
-```
+```sh
 docker attach foo
 ```
