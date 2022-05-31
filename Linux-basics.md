@@ -1,8 +1,36 @@
-### Your Linux wiki for any help you might need
+![tux <3](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/Tux.png) 
+
+### Your Linux wiki for any help you might need 
 
 ### If you need any help or have questions, talk to me on Discord, I'll be happy to help. :) Michael_Scopic.sh#0102
 
-## What is Linux? (Linux history)
-Linux is an operating system, like Windows and Mac OS. Linux is actually a bit newer than MS DOS and Macintosh, as it first appeared in 1991. Linus Torvalds, a Finnish student created the Linux kernel originally as a hobby. 
+## What is Linux?
+Linux is an operating system, like Windows and Mac OS. Linux is actually a bit newer than MS DOS and Macintosh, as it first appeared in 1991. Linus Torvalds, a Finnish student created the Linux kernel originally as a hobby, and Richard Stallman helped him create his hobby into a functional operating system, providing utilities and tools.
 
-WIP 
+### What is a kernel?
+A [kernel](https://en.wikipedia.org/wiki/Kernel_(operating_system)) is the heart of any operating system, and is the bridge between software and hardware. It controls hardware resources, I/O (Input/Output), network sockets, file systems, etc.
+
+### Linux history
+Linux came from Unix, which is an OS from ancient times. Unix was closed source, meaning that you couldn't look at the source code. Wanting a change, Richard Stallman created the [GNU Project](https://en.wikipedia.org/wiki/GNU_Project), which made free and open source software. But Stallman didn't have anything to run his software, and Linus didn't have anything to run on his new kernel; the perfect opportunity for collaboration. 
+
+And so the Linux that we know and love to this day was created.   
+
+## Absolute control in Linux
+Linux follows the FOSS (Free and Open Source Software) philosophy. "Free as in freedom." This philosophy gives users the freedom to do anything with software, which means Linux is fully controllable and extensible.
+  
+Linux is a very transparent and customizable operating system. It does not hide things from the user. (* ahem.. Apple and Microsoft. *) 
+
+This allows you to control every aspect of the operating system, from using different software to using different init systems, to different kernels, to different desktop environments. You want to get rid of your bootloader? Go for it. (Don't do this.) Want to remove *everything* in your filesystem? Sure. (Don't do this either.) Now compare that to Windows, which doesn't even let you uninstall the slow Edge browser it ships with. 
+
+This level of customizability allows users to make their desktop look like eye candy. This is known as "ricing" in the Linux community. If you want to check some of it out, look at [r/unixporn](https://reddit.com/r/unixporn) on Reddit (no, it's not actual porn, don't worry).
+
+Because Linux is community ran and open source, Linux is very stable and secure. You would think that because someone is able to look at the source code, there would be more viruses for it, but ironically this makes it more secure because people are able to review the code and patch vulnerabilities. Now, Linux isn't **immune** to viruses and malware, but there aren't that many viruses made for Linux.
+
+Linux also focuses on user privacy. Most Linux distros (short for distribution), barely has any (if any) telemetry or spyware, unlike Windows and Mac OS. (Very few distros do have telemetry/spyware, like LinuxFX and some other sketchy distros). Tails Linux is a Linux distro that focuses solely on privacy, and aims to keep the user as anonymous as possible by putting all of the network traffic through Tor.  
+
+## The Linux shell
+The shell/CLI is what Linux is most known for. The CLI (Command Line Interface) allows a user to enter commands that the computer recognizes. The CLI is very efficient, focused and fast. The shell is software that translates commands typed at a terminal into something the computer knows, just like programming language interpreters/compilers. When using EC2 in AWS, you use the CLI. 
+
+New users to Linux are often scared by the terminal, but it is very easy to learn and grow to love. The syntax is very simple and makes sense. When I (Michael S) first started using Linux, I would try to avoid the terminal if possible, but now I use the terminal as much as I can. 
+
+Knowing how to work in a terminal is extremely useful and may even save you hours of banging your head on the table, or could even save you your data! 
