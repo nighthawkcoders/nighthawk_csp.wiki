@@ -62,6 +62,11 @@ volumes:
        device: /home/ubuntu/dock.py/volumes
 ```
 
+To run docker compose and build the above...
+```console
+docker-compose up -d
+```
+
 ```console
 curl -v http://0.0.0.0:8082
 ```
