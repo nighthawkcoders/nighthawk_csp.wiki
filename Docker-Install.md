@@ -62,7 +62,7 @@ This will first install WSL, and then install Ubuntu as the default distro.
 You should reboot after this command completes successfully.
 
 ### Setting up Ubuntu for WSL
-Once rebooted, hit the meta key (the key that usually has the Windows logo on it) and search for "ubuntu". It should show you an app called "Ubuntu"
+Once rebooted, hit the super key (the key that usually has the Windows logo on it) and search for "ubuntu". It should show you an app called "Ubuntu"
 
 This will bring up a window that looks similar to CMD (command prompt app).
 
