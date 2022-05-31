@@ -43,8 +43,8 @@ docker help
 docker images
 # shows your images
 
-docker rmi <image>
-# removes an image (replace "<image>" for the image you want to remove)
+docker rmi image_foo
+# removes an image (replace "image_foo" for the image you want to remove)
 
 docker ps
 # shows status of running containers
@@ -57,7 +57,7 @@ docker container ls
 ```
 
 ## Running Docker containers
-To start a quick container you can run `docker run -it < image >` (replace "< image >" for the image you want to use)
+To start a quick container you can run `docker run -it image_foo` (replace "image_foo" for the image you want to use)
 
 If you want Docker to remove the container after you are done using it, add the `--rm` option to it.
 ```sh
@@ -97,9 +97,9 @@ docker ps -a
 ## Stopping containers
 When you want to stop a container, run `docker stop ` followed by the container's ID that you got when you ran `docker ps`.
 ```sh
-docker stop <container ID>
+docker stop image_foo
 ```
-* replace "< container ID>" with the ID that you want to stop
+* replace "image_foo" with the ID that you want to stop
 
 ![](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/dockerStop.png)
 
@@ -109,5 +109,5 @@ If you exited or put a container in the background (with `-d`), you may need to 
 You can do that with `docker attach`, and will *attach* the container to your terminal. 
 
 ```sh
-docker attach foo
+docker attach image_foo
 ```
