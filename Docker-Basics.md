@@ -97,9 +97,9 @@ docker ps -a
 ## Stopping containers
 When you want to stop a container, run `docker stop ` followed by the container's ID that you got when you ran `docker ps`.
 ```console
-docker stop image_foo
+docker stop 7d579c28
 ```
-* replace "image_foo" with the ID that you want to stop
+* replace "7d579c28" with the ID that you want to stop. This will not match your system.
 
 ![](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/dockerStop.png)
 
