@@ -67,24 +67,49 @@ To run docker compose and build the above...
 docker-compose up -d
 ```
 
+Test to see if Home Page html is fetched from server
 ```console
 curl -v http://0.0.0.0:8082
 ```
 
-### Look at the Images that are created
-
+Review images created
 ```console
 docker images
 ```
 
-### Look at Containers that are currently running.  Note, if you don't see response from this command, try adding `-a` to the end, this will show the status of **all** containers, running or stopped.
-
+Image list sample output
 ```console
-docker ps 
+REPOSITORY     TAG       IMAGE ID       CREATED        SIZE
+python_appv1   latest    c91a5a8e0c9d   40 hours ago   998MB
+python         3.9       8bb7b6ec5b8e   6 days ago     914MB
+``` 
+
+Review "docker" processes
+```console
+docker ps
 ```
 
-### The "docker ps" will share docker processes as follows
-![$ docker ps](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/dockerPs.png)
+Docker process list sample output
+```console
+CONTAINER ID   IMAGE          COMMAND               CREATED        STATUS        PORTS                                       NAMES
+1889f38fc1f1   python_appv1   "gunicorn main:app"   40 hours ago   Up 40 hours   0.0.0.0:8082->8080/tcp, :::8082->8080/tcp   dockpy_web_1
+```
+
+Review "docker-compose" process (you must be in the directory of yaml file)
+```console
+docker-compose ps
+```
+
+Docker Compose process list sample output
+```console
+    Name            Command        State                    Ports                  
+-----------------------------------------------------------------------------------
+dockpy_web_1   gunicorn main:app   Up      0.0.0.0:8082->8080/tcp,:::8082->8080/tcp
+```
+
+
+----------  Need to focus rest of this document on updates, managing data, etc.  -----------------
+
 
 
 ### Stop the running Container, you will need to acquire "CONTAINER ID" from ps command.  Note, find the container in command you run.  The container in the image and below will not match your machine.
