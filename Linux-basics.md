@@ -60,7 +60,7 @@ sudo apt install [package]
 # ex: sudo apt install neofetch
 ```
 
-Basic commands in any Linux distro:
+## Basic commands in any Linux distro:
 ```
 nano [path/to/file]
 # OR
