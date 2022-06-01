@@ -34,3 +34,29 @@ The shell/CLI is what Linux is most known for. The CLI (Command Line Interface) 
 New users to Linux are often scared by the terminal, but it is very easy to learn and grow to love. The syntax is very simple and makes sense. When I (Michael S) first started using Linux, I would try to avoid the terminal if possible, but now I use the terminal as much as I can. 
 
 Knowing how to work in a terminal is extremely useful and may even save you hours of banging your head on the table, or could even save you your data! 
+
+## Basic Linux commands in Debian/Ubuntu
+* Hint: You can run `man [command]` with any command that you want to know about (eg: `man apt`). This will open the manual page for a command.
+
+* Hint: You can also run `[command] --help` to show the help menu of a command. (eg: `apt --help'
+ 
+```sh
+sudo [command]
+# allows a user to run a command as root. 
+
+apt [options] [subcommands]
+# Debian/Ubuntu's package manager
+
+sudo apt update
+# updates your package repositories
+
+sudo apt upgrade
+# upgrades all your packages that you have installed
+
+nano [path/to/file]
+# OR
+vim [path/to/file]
+# edits a file
+# Tip: Type in ':wq' to [w]rite and [q]uit vim. Alternatively, you can type ':q!' to just quit vim. 
+
+```
