@@ -41,10 +41,6 @@ Knowing how to work in a terminal is extremely useful and may even save you hour
 * Hint: You can also run `[command] --help` to show the help menu of a command. (eg: `apt --help`)
  
 ```sh
-sudo [command]
-# allows a user to run a command as root. 
-# ex: sudo echo "hello"
-
 apt [options] [subcommands]
 # Debian/Ubuntu's package manager
 # ex: apt list
@@ -61,7 +57,11 @@ sudo apt install [package]
 ```
 
 ## Basic commands in any Linux distro:
-```
+```sh
+sudo [command]
+# allows a user to run a command as root. 
+# ex: sudo echo "hello"
+
 nano [path/to/file]
 # OR
 vim [path/to/file]
