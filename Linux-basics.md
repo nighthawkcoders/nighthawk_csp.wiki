@@ -38,7 +38,7 @@ Knowing how to work in a terminal is extremely useful and may even save you hour
 ## Basic Linux commands in Debian/Ubuntu
 * Hint: You can run `man [command]` with any command that you want to know about (eg: `man apt`). This will open the manual page for a command.
 
-* Hint: You can also run `[command] --help` to show the help menu of a command. (eg: `apt --help'
+* Hint: You can also run `[command] --help` to show the help menu of a command. (eg: `apt --help`)
  
 ```sh
 sudo [command]
