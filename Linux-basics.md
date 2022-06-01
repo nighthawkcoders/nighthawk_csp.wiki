@@ -43,9 +43,11 @@ Knowing how to work in a terminal is extremely useful and may even save you hour
 ```sh
 sudo [command]
 # allows a user to run a command as root. 
+# ex: sudo echo "hello"
 
 apt [options] [subcommands]
 # Debian/Ubuntu's package manager
+# ex: apt list
 
 sudo apt update
 # updates your package repositories
@@ -53,10 +55,54 @@ sudo apt update
 sudo apt upgrade
 # upgrades all your packages that you have installed
 
+sudo apt install [package]
+# installs a package
+# ex: sudo apt install neofetch
+```
+
+Basic commands in any Linux distro:
+```
 nano [path/to/file]
 # OR
 vim [path/to/file]
 # edits a file
-# Tip: Type in ':wq' to [w]rite and [q]uit vim. Alternatively, you can type ':q!' to just quit vim. 
+# ex: vim .bashrc
+# ex: nano .bashrc
+# Tip: Type in ':wq' to [w]rite and [q]uit in vim. Alternatively, you can type ':q!' to just quit vim. 
+
+cd [/path/to/directory]
+# [c]hanges [d]irectory to a directory
+# ex: cd .config/neofetch
+# tip: running 'cd' without any arguments will change directory to your home directory (/home/$USER/)
+
+chown [arguments] [user:group] [file or directory]
+# [ch]anges [own]er of a file or directory
+# ex: sudo chown -R michael:michael yay-git/
+
+clear
+# clears your terminal
+
+rm [options] [file or directory]
+# [r]e[m]oves a file or directory. 
+# note: you need to run 'rm -rf [directory' to remove a directory that isn't empty
+# ex: rm -rf test/
+# ex: rm test.txt
+
+mv [options] [file or directory]
+# [m]o[v]es or renames a file/directory
+# ex: mv test test-renamed     # this renames a file/directory in the same directory 
+# ex: mv test.sh ~    # moves 'test.sh' to the user's home directory ('~' is the same as '/home/$USER')
+
+cp [options] [file or directory]
+# this [c]o[p]ies a file or directory
+# ex: cp test-dir/ path/to/new/dir
+
+ls [options] [directory]
+# [l]i[s]ts files in a directory
+# adding the '-A' option to ls lets you view hidden files
+# ex: ls -A
+# ex: ls /etc
+
+```
 
 ```
