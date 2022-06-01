@@ -102,7 +102,33 @@ ls [options] [directory]
 # adding the '-A' option to ls lets you view hidden files
 # ex: ls -A
 # ex: ls /etc
-
 ```
 
-```
+## Unix filesystem hierarchy 
+![](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/unix.png)
+
+Unix like systems follow something called the "Unix filesystem hierarchy". This means that all directories are neatly organized.
+
+Everything starts from the root directory, or `/`. 
+
+`/bin`: where all of your binaries exist. Running `pwd` executes the pwd binary in `/bin`.
+
+`/dev`: where every device is attached. In Unix, everything is a file. 
+
+`/etc`: where system-wide configuration files are. 
+
+`/home`: the home directory for system users. The home directory for the user "steve" would be `/home/steve`.
+
+`/lib`: where the libraries are for binaries and functions.
+  
+`/mnt`: for mounting drives or other media.
+
+`/proc`: this directory doesn't actually exist. It is a virtual directory. You should not need to go to here.
+
+`/root`: the home directory for the root user.
+
+`/sbin`: binaries that only the root can use. You can run these binaries by prefixing any command in `/sbin` with `sudo`.
+
+`/tmp`: temporary directory that is wiped upon reboot.
+
+`/usr`: user binaries, libraries, and configuration.
