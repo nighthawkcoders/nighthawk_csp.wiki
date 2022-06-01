@@ -84,7 +84,7 @@ clear
 
 rm [options] [file or directory]
 # [r]e[m]oves a file or directory. 
-# note: you need to run 'rm -rf [directory' to remove a directory that isn't empty
+# note: you need to run 'rm -rf [directory]' to remove a directory that isn't empty
 # ex: rm -rf test/
 # ex: rm test.txt
 
