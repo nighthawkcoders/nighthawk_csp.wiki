@@ -5,7 +5,7 @@
 ### If you need any help or have questions, talk to me on Discord, I'll be happy to help. :) Michael_Scopic.sh#0102
 
 ## What is Linux?
-Linux is an operating system, like Windows and Mac OS. Linux is actually a bit newer than MS DOS and Macintosh, as it first appeared in 1991. Linus Torvalds, a Finnish student created the Linux kernel originally as a hobby, and Richard Stallman helped him create his hobby into a functional operating system, providing utilities and tools.
+Linux is an operating system, like Windows and Mac OS. Linux is actually a bit newer than MS DOS and Macintosh (not the modern Mac OS), as it first appeared in 1991. Linus Torvalds, a Finnish student created the Linux kernel originally as a hobby, and Richard Stallman helped him create his hobby into a functional operating system, providing utilities and tools.
 
 ### What is a kernel?
 A [kernel](https://en.wikipedia.org/wiki/Kernel_(operating_system)) is the heart of any operating system, and is the bridge between software and hardware. It controls hardware resources, I/O (Input/Output), network sockets, file systems, etc.
