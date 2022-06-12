@@ -1,7 +1,5 @@
 # Docker Procedures
-**THIS PROCESS IS EXPERIMENTAL!**  However, it seems very promising.  The concept is to build Dockerfile (container) and docker-compose.yml (driver or make file). In the yaml file, there is a volume setup to manage persistent data.
-
-**If you need help for anything (either Docker or Linux related), ask Michael Sanborn for help. I'm never on Slack, so DM me on Discord:** Michael_Scopic.sh#0102
+The concept is to build Dockerfile (container) and docker-compose.yml (driver or make file). In the yaml file, there is a volume setup to manage persistent data.
 
 ### Read our Docker wiki before doing this, you will understand stuff better
 https://github.com/nighthawkcoders/nighthawk_csp/wiki/Docker-Basics
