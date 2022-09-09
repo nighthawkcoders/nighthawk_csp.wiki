@@ -115,6 +115,27 @@ chmod [arguments] [permissions] [file or directory]
 # ex: chmod +x test.sh       # makes the file executable
 # ex: chmod -R 777 test/     # gives all permissions to everything in 'test/'  
 ```
+Misc.
+```sh
+echo [arguments]
+# does the same thing as 'print()' in python, useful for putting words/lines in a file without using vim or nano
+# ex: echo hello world!
+# ex: echo "appending this line to a file" >> test.txt
+# ex: echo "overwriting a file with this line" > test.txt
+# ex: echo *        # does the same thing as 'ls'
+
+grep [options] [pattern] [source file]
+# searches for a pattern in a file
+# ex: grep "hello world!" test.txt              # tries to find 'hello world!' in 'test.txt' 
+# ex: cat test.txt | grep "hello world!"        # does the same thing as above, but we can use 'cat' to provide the input to grep with the use of '|'
+
+clear
+# clears the terminal
+# you can also clear the terminal by hitting <ctrl> + <l>    (that's L, not an i)
+
+
+
+```
 
 ## Unix filesystem hierarchy 
 ![](https://github.com/nighthawkcoders/nighthawk_csp/blob/master/static/assets/unix.png)
