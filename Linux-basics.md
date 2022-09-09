@@ -35,7 +35,7 @@ New users to Linux are often scared by the terminal, but it is very easy to lear
 
 Knowing how to work in a terminal is extremely useful and may even save you hours of banging your head on the table, or could even save you your data! 
 
-## Basic Linux commands in Debian/Ubuntu
+## Package management in Debian/Ubuntu
 * Hint: You can run `man [command]` with any command that you want to know about (eg: `man apt`). This will open the manual page for a command.
 
 * Hint: You can also run `[command] --help` to show the help menu of a command. (eg: `apt --help`)
@@ -45,15 +45,15 @@ apt [options] [subcommands]
 # Debian/Ubuntu's package manager
 # ex: apt list
 
-sudo apt update
+sudo apt update [options]
 # updates your package repositories
 
-sudo apt upgrade
+sudo apt upgrade [options]
 # upgrades all your packages that you have installed
 
-sudo apt install [package]
+sudo apt install [options] [package]
 # installs a package
-# ex: sudo apt install neofetch
+# ex: sudo apt install -y neofetch
 ```
 
 ## Basic commands in any Linux distro:
@@ -61,7 +61,9 @@ sudo apt install [package]
 sudo [command]
 # allows a user to run a command as root. 
 # ex: sudo echo "hello"
-
+```
+Editing files
+```sh
 nano [path/to/file]
 # OR
 vim [path/to/file]
@@ -70,17 +72,16 @@ vim [path/to/file]
 # ex: nano .bashrc
 # Tip: Type in ':wq' to [w]rite and [q]uit in vim. Alternatively, you can type ':q!' to just quit vim. 
 
+cat [/path/to/file]
+# Prints out the contents of a file as stdout (standard output)
+# ex: cat .bashrc
+```
+Interacting with files and directories
+```sh
 cd [/path/to/directory]
 # [c]hanges [d]irectory to a directory
 # ex: cd .config/neofetch
 # tip: running 'cd' without any arguments will change directory to your home directory (/home/$USER/)
-
-chown [arguments] [user:group] [file or directory]
-# [ch]anges [own]er of a file or directory
-# ex: sudo chown -R michael:michael yay-git/
-
-clear
-# clears your terminal
 
 rm [options] [file or directory]
 # [r]e[m]oves a file or directory. 
@@ -93,8 +94,8 @@ mv [options] [file or directory]
 # ex: mv test test-renamed     # this renames a file/directory in the same directory 
 # ex: mv test.sh ~    # moves 'test.sh' to the user's home directory ('~' is the same as '/home/$USER')
 
-cp [options] [file or directory]
-# this [c]o[p]ies a file or directory
+cp [options] [source] [destination]
+# [c]o[p]y a file or directory
 # ex: cp test-dir/ path/to/new/dir
 
 ls [options] [directory]
@@ -102,6 +103,17 @@ ls [options] [directory]
 # adding the '-A' option to ls lets you view hidden files
 # ex: ls -A
 # ex: ls /etc
+```
+Changing permissions for files/directories
+```sh
+chown [arguments] [user:group] [file or directory]
+# [ch]anges [own]er of a file or directory
+# ex: sudo chown -R michael:michael yay-git/
+
+chmod [arguments] [permissions] [file or directory]
+# [ch]ange [mod]ifcations of a file or directory
+# ex: chmod +x test.sh       # makes the file executable
+# ex: chmod -R 777 test/     # gives all permissions to everything in 'test/'  
 ```
 
 ## Unix filesystem hierarchy 
