@@ -8,7 +8,7 @@
 Linux is an operating system, like Windows and Mac OS. Linux is actually a bit newer than MS DOS and Macintosh (not the modern Mac OS), as it first appeared in 1991. Linus Torvalds, a Finnish student created the Linux kernel originally as a hobby, and Richard Stallman helped him create his hobby into a functional operating system, providing utilities and tools.
 
 ### What is a kernel?
-A [kernel](https://en.wikipedia.org/wiki/Kernel_(operating_system)) is the heart of any operating system, and is the bridge between software and hardware. It controls hardware resources, I/O (Input/Output), network sockets, file systems, etc.
+A [kernel](https://en.wikipedia.org/wiki/Kernel_(operating_system)) is the heart of any operating system, __and is the bridge between software and hardware.__ It controls hardware resources, I/O (Input/Output), network sockets, file systems, etc. 
 
 ### Linux history
 Linux came from Unix, which is an OS from ancient times. Unix was closed source, meaning that you couldn't look at the source code. Wanting a change, Richard Stallman created the [GNU Project](https://en.wikipedia.org/wiki/GNU_Project), which made free and open source software. But Stallman didn't have anything to run his software, and Linus didn't have anything to run on his new kernel; the perfect opportunity for collaboration. 
