@@ -61,6 +61,11 @@ sudo apt install [options] [package]
 sudo [command]
 # allows a user to run a command as root. 
 # ex: sudo echo "hello"
+
+uname [options]
+# Shows info about your Linux system, like your running kernel
+# ex: uname -r  # Prints your kernel
+# ex: uname -a  # Prints all info
 ```
 Editing files
 ```sh
@@ -117,12 +122,14 @@ chmod [arguments] [permissions] [file or directory]
 ```
 Misc.
 ```sh
-echo [arguments]
+echo [arguments] [message/input]
 # does the same thing as 'print()' in python, useful for putting words/lines in a file without using vim or nano
+# adding the -e option allows echo to interpret escape characters like '\n'
 # ex: echo hello world!
 # ex: echo "appending this line to a file" >> test.txt
 # ex: echo "overwriting a file with this line" > test.txt
 # ex: echo *        # does the same thing as 'ls'
+# ex: echo -e "Hello World!\n"
 
 grep [options] [pattern] [source file]
 # searches for a pattern in a file
